@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "n": 1,
- "lead": "Uma regra nova limita o uso do dinheiro que entra à noite, Brasil e Estados Unidos voltam a conversar, uma semana cheia de lançamentos de IA e a brasileira que saiu dos bancos para liderar produto no Canva.",
+ "lead": "Brasil e Estados Unidos voltam a conversar, uma semana cheia de lançamentos de IA, a brasileira que saiu dos bancos para liderar produto no Canva e uma regra nova que limita o uso do dinheiro que entra à noite.",
  "next": "Os textos marcados como íntegra são da Agência Brasil, que permite a reprodução com citação da fonte. Os demais foram escritos para a revista a partir das fontes citadas. Fotos da Agência Brasil e de órgãos públicos, com crédito em cada uma.",
  "sections": [
   {
@@ -1220,6 +1220,244 @@
       {
        "t": "Coursera, AI Fluency for Builders",
        "u": "https://www.coursera.org/learn/ai-fluency-for-builders"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto, UX e carreira",
+   "intro": "Mulheres que lideram, o mercado em números e uma técnica para usar já.",
+   "items": [
+    {
+     "kind": "Mulher de produto",
+     "capa": true,
+     "lead": true,
+     "title": "Do banco digital ao Canva: a brasileira que lidera produto para o mundo",
+     "img": {
+      "src": "img/2026-12-23/criar.png",
+      "alt": "Ilustração abstrata de uma tela em branco com formas coloridas sendo montadas por um cursor",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Gabriela Belo Soares lidera produto globalmente no Canva desde outubro de 2025, com um time de 30 pessoas. O trabalho dela é adaptar a ferramenta para cada mercado e colocar a IA dentro da experiência. O caminho até lá passou longe de ser uma linha reta.",
+      {
+       "steps": [
+        "Começou com **produtos físicos**, na Kibon.",
+        "Passou quatro anos na **consultoria BCG**, desenhando fluxos para bancos digitais.",
+        "Fez **MBA em Berkeley**, na Califórnia, para aprender a construir produtos digitais.",
+        "Entrou no **Google** em 2018, em operações e estratégia, e virou líder de estratégia de produto.",
+        "Chegou ao **Canva**, onde junta estratégia e criação."
+       ]
+      },
+      "Duas escolhas dela valem estudo. A primeira é colocar a **IA por trás das ferramentas que já existem**, em vez de criar um botão novo para tudo. A segunda é tratar adaptação local como produto: no Brasil, segundo maior mercado do Canva em usuários, isso significou aceitar Pix e criar modelos para WhatsApp.",
+      "E o conselho para outras mulheres é direto: peça mais. Mais salário, mais responsabilidade, mais mentoria, mais promoção."
+     ],
+     "src": [
+      {
+       "t": "Forbes Brasil, por Mariana Krunfli",
+       "u": "https://forbes.com.br/carreira/2026/09/a-brasileira-que-lidera-a-expansao-global-do-canva-na-era-da-ia/"
+      }
+     ]
+    },
+    {
+     "kind": "Giro carreira",
+     "title": "Mulheres, IA e trabalho em quatro notícias",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Um agente para discordar da chefe",
+         "t": "Paula Bellizia, vice-presidente da AWS na América Latina, criou uma IA que questiona as decisões dela. A palavra final continua sendo humana.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/tecnologia/paula-bellizia-aws-ia-trabalho/"
+          }
+         ],
+         "full": {
+          "integral": false,
+          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
+          "body": [
+           "Paula Bellizia é vice-presidente da Amazon Web Services para a América Latina. No dia a dia, ela usa agentes de IA, e um deles tem uma função pouco comum: questionar as ideias dela. O julgamento final continua sendo dela.",
+           {
+            "h": "O caminho até aqui"
+           },
+           "Ela se formou em processamento de dados e começou como programadora na Whirlpool, criando soluções para o marketing. Gostou da área, pediu uma chance à diretora Rosângela Almeida e mudou de lado. Chama aquilo de “a maior oportunidade da minha vida”.",
+           "Mais tarde, à frente de uma linha global de refrigeradores, viu na Índia uma geladeira que fazia gelo sozinha e quis levar a ideia ao Brasil. O presidente da empresa perguntou quanto ela confiava nos números. Ela apostou o próprio emprego, e bateu a meta.",
+           "No Ebanx, onde presidiu pagamentos globais, ficou fora de uma decisão sobre a própria área. Em vez de reagir na hora, esperou. Segue até hoje o conselho de dormir sobre o assunto antes de dar um retorno.",
+           {
+            "h": "Para guardar"
+           },
+           "Começou técnica, pediu para mudar e levou o repertório junto. E usa a IA para ouvir um contraponto, não um elogio."
+          ]
+         }
+        },
+        {
+         "h": "Líderes mulheres usam mais IA",
+         "t": "Entre quem lidera, 58% das mulheres usam IA várias vezes ao dia, contra 47% dos homens. Entre analistas, porém, 17% delas se sentem despreparadas, contra 9% deles.",
+         "src": [
+          {
+           "t": "InfoMoney",
+           "u": "https://www.infomoney.com.br/carreira/mulheres-homens-preparo-inteligencia-artificial-trabalho/"
+          }
+         ],
+         "full": {
+          "integral": false,
+          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
+          "body": [
+           "A pesquisa Cultura na Prática, do Instituto QualiBest para o iFood, foi reprocessada por gênero e cargo. O resultado muda conforme o degrau.",
+           {
+            "h": "Na liderança"
+           },
+           {
+            "list": [
+             "58% das mulheres usam IA várias vezes ao dia, contra 47% dos homens.",
+             "53% delas se sentem totalmente preparadas, contra 36% deles.",
+             "72% dizem que a empresa incentiva e oferece as ferramentas, contra 61%."
+            ]
+           },
+           {
+            "h": "Entre analistas e especialistas"
+           },
+           "O uso é quase igual: 39% das mulheres e 37% dos homens. Mas 17% delas se sentem pouco ou nada preparadas, contra 9% deles. Ou seja, elas usam tanto quanto e confiam menos.",
+           {
+            "h": "O que pode explicar"
+           },
+           "A reportagem traz uma pista de outro estudo, da MIT Sloan Management Review Brasil: só 7% das empresas oferecem treinamento estruturado em IA para todos. Sem formação, cada pessoa mede o próprio preparo sozinha. O texto não informa o tamanho da amostra do levantamento do iFood, então vale tratar os números como sinal, e não como sentença."
+          ]
+         }
+        },
+        {
+         "h": "No topo da IA, só 13% são mulheres",
+         "t": "O número é de um estudo do LinkedIn com 15 mil empresas de IA em 27 países, sobre cargos executivos.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/carreira/lideranca-feminina-em-ia-chega-a-apenas-13-segundo-estudo-do-linkedin-entenda-o-impacto-no-setor/"
+          }
+         ],
+         "full": {
+          "integral": false,
+          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
+          "body": [
+           "Mulheres ocupam 13% dos cargos executivos em empresas de inteligência artificial. O número é de um levantamento do LinkedIn com cerca de 15 mil companhias em 27 países. Fora da IA, a fatia sobe para perto de 19%. Entre todos os funcionários do setor, elas são 27%.",
+           "Sarah Steinberg, do LinkedIn, resume o risco: “A economia da IA corre o risco de ser moldada sem as perspectivas e o talento de metade da força de trabalho.”",
+           {
+            "h": "Não é só representação"
+           },
+           "Equipes parecidas demais deixam passar problemas parecidos. A reportagem cita estereótipos em imagens geradas, distorções em seleção de pessoas e desigualdade em análises automáticas de crédito. Esse último exemplo toca direto quem trabalha em banco.",
+           "Entre as referências citadas estão Daniela Amodei, cofundadora da Anthropic, e Fei-Fei Li, da World Labs."
+          ]
+         }
+        },
+        {
+         "h": "Quem faz UX quase sempre já tem IA à mão",
+         "t": "Em pesquisa com 521 profissionais, mais de 99% têm acesso. Os freios são outros: qualidade, para 54%, e privacidade, para metade.",
+         "src": [
+          {
+           "t": "Nielsen Norman Group (em inglês)",
+           "u": "https://www.nngroup.com/articles/ai-in-ux-survey-26/"
+          }
+         ],
+         "full": {
+          "integral": false,
+          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
+          "body": [
+           "O Nielsen Norman Group ouviu 521 profissionais de UX entre agosto e setembro. Quase todos têm acesso à IA no trabalho, mas o entusiasmo é morno: nota média de 3,57 em 5.",
+           {
+            "h": "Onde ajuda e onde não ajuda"
+           },
+           "Ela economiza tempo em quase tudo, sobretudo em código e pesquisa de mesa. Serve menos onde há gente envolvida: 61% nunca usaram IA para entrevistar usuários, e 51% nunca usaram para testar um desenho com eles.",
+           {
+            "h": "O que trava"
+           },
+           {
+            "list": [
+             "Qualidade do resultado: 54%.",
+             "Segurança e privacidade: 50%.",
+             "Falta de tempo para aprender: 36%.",
+             "Falta de treinamento: 23%."
+            ]
+           },
+           {
+            "h": "A recomendação mais útil"
+           },
+           "Parar de medir se as pessoas usam IA, e medir se o trabalho chega melhor e mais rápido a quem usa o produto. O tempo que uma pessoa economiza pode virar trabalho de conferência para outra.",
+           "A amostra é de quem quis responder, e tinha só 21 pessoas de produto. Serve como termômetro, não como censo."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "De PO para PM",
+     "title": "Fazer ficou fácil. Difícil é o cliente usar, e saber quanto cobrar",
+     "body": [
+      "A Endeavor Brasil ouviu 124 empresas em crescimento acelerado. Metade já colocou IA no centro do produto. Mas, desse grupo de 62, só 20 repensaram o preço. E metade das empresas não mede o impacto da IA.",
+      {
+       "nums": [
+        [
+         "62",
+         "de 124 empresas têm IA no centro do produto"
+        ],
+        [
+         "20",
+         "dessas 62 mudaram a forma de cobrar"
+        ],
+        [
+         "50%",
+         "não medem o impacto da IA"
+        ]
+       ]
+      },
+      "“Construir com agentes ficou fácil. A disputa agora é fazer o cliente usar de verdade e acertar o modelo de cobrança”, resume Maria Teresa Fornea, da Endeavor. Tiago Dalvi, fundador da Olist, completa: “O lojista não quer aprender IA. Quer a rotina resolvida.”",
+      "É aqui que a diferença entre PO e PM aparece. Os títulos variam de empresa para empresa, mas, em geral, a PO garante que a coisa certa seja bem construída. A PM responde antes: qual problema vale resolver, para quem, e como saberemos que deu certo?",
+      "Dá para começar sem mudar de cargo. Em cada item do backlog, escreva uma linha com o resultado esperado e o número que deve mudar."
+     ],
+     "src": [
+      {
+       "t": "CNN Brasil, com dados da Endeavor",
+       "u": "https://cnnbrasil.com.br/economia/money/inteligencia-artificial/50-das-scale-ups-brasileiras-ja-tem-ia-no-centro-do-produto-mas-so-1-em-cada-3-repensou-quanto-cobrar"
+      }
+     ]
+    },
+    {
+     "kind": "Técnica de UX",
+     "title": "Service blueprint: o mapa que junta criatividade e operação",
+     "img": {
+      "src": "img/2026-12-23/blueprint.png",
+      "alt": "Diagrama com quatro faixas: cliente, linha de frente, bastidor e apoio, ligadas por setas, com um ponto de espera marcado no bastidor",
+      "credit": "Ilustração da revista",
+      "cap": "Exemplo fictício de uma TED devolvida"
+     },
+     "body": [
+      "O mapa de jornada mostra o que o cliente vive. O **service blueprint** mostra também os bastidores: o que precisa acontecer para aquilo funcionar. Para produto cheio de processo manual, é uma das ferramentas mais úteis do design.",
+      "Sarah Gibbons, do Nielsen Norman Group, organiza o trabalho em cinco passos:",
+      {
+       "steps": [
+        "**Buscar apoio** de outras áreas, porque ninguém enxerga o processo inteiro sozinho.",
+        "**Definir o objetivo**: um cenário e um tipo de cliente.",
+        "**Juntar pesquisa**, conversando com quem executa.",
+        "**Mapear**: ações do cliente, linha de frente, bastidor e apoio.",
+        "**Refinar e distribuir**, para o mapa virar decisão."
+       ]
+      },
+      "Enquanto mapeia, marque cada espera, cópia manual e pergunta sem resposta. É ali que mora a oportunidade."
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group, passo a passo (em inglês)",
+       "u": "https://www.nngroup.com/articles/5-steps-service-blueprinting/"
+      },
+      {
+       "t": "Nielsen Norman Group, definição (em inglês)",
+       "u": "https://www.nngroup.com/articles/service-blueprints-definition/"
       }
      ]
     }
@@ -2664,244 +2902,6 @@
       {
        "t": "CNN Brasil, Mastercard",
        "u": "https://www.cnnbrasil.com.br/economia/money/negocios/mastercard-anuncia-que-fez-transacoes-em-tempo-real-com-agentes-de-ia-no-itau-e-santander/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "produto",
-   "name": "Produto, UX e carreira",
-   "intro": "Mulheres que lideram, o mercado em números e uma técnica para usar já.",
-   "items": [
-    {
-     "kind": "Mulher de produto",
-     "capa": true,
-     "lead": true,
-     "title": "Do banco digital ao Canva: a brasileira que lidera produto para o mundo",
-     "img": {
-      "src": "img/2026-12-23/criar.png",
-      "alt": "Ilustração abstrata de uma tela em branco com formas coloridas sendo montadas por um cursor",
-      "credit": "Ilustração da revista",
-      "cap": ""
-     },
-     "body": [
-      "Gabriela Belo Soares lidera produto globalmente no Canva desde outubro de 2025, com um time de 30 pessoas. O trabalho dela é adaptar a ferramenta para cada mercado e colocar a IA dentro da experiência. O caminho até lá passou longe de ser uma linha reta.",
-      {
-       "steps": [
-        "Começou com **produtos físicos**, na Kibon.",
-        "Passou quatro anos na **consultoria BCG**, desenhando fluxos para bancos digitais.",
-        "Fez **MBA em Berkeley**, na Califórnia, para aprender a construir produtos digitais.",
-        "Entrou no **Google** em 2018, em operações e estratégia, e virou líder de estratégia de produto.",
-        "Chegou ao **Canva**, onde junta estratégia e criação."
-       ]
-      },
-      "Duas escolhas dela valem estudo. A primeira é colocar a **IA por trás das ferramentas que já existem**, em vez de criar um botão novo para tudo. A segunda é tratar adaptação local como produto: no Brasil, segundo maior mercado do Canva em usuários, isso significou aceitar Pix e criar modelos para WhatsApp.",
-      "E o conselho para outras mulheres é direto: peça mais. Mais salário, mais responsabilidade, mais mentoria, mais promoção."
-     ],
-     "src": [
-      {
-       "t": "Forbes Brasil, por Mariana Krunfli",
-       "u": "https://forbes.com.br/carreira/2026/09/a-brasileira-que-lidera-a-expansao-global-do-canva-na-era-da-ia/"
-      }
-     ]
-    },
-    {
-     "kind": "Giro carreira",
-     "title": "Mulheres, IA e trabalho em quatro notícias",
-     "body": [
-      {
-       "giro": [
-        {
-         "h": "Um agente para discordar da chefe",
-         "t": "Paula Bellizia, vice-presidente da AWS na América Latina, criou uma IA que questiona as decisões dela. A palavra final continua sendo humana.",
-         "src": [
-          {
-           "t": "Exame",
-           "u": "https://exame.com/tecnologia/paula-bellizia-aws-ia-trabalho/"
-          }
-         ],
-         "full": {
-          "integral": false,
-          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
-          "body": [
-           "Paula Bellizia é vice-presidente da Amazon Web Services para a América Latina. No dia a dia, ela usa agentes de IA, e um deles tem uma função pouco comum: questionar as ideias dela. O julgamento final continua sendo dela.",
-           {
-            "h": "O caminho até aqui"
-           },
-           "Ela se formou em processamento de dados e começou como programadora na Whirlpool, criando soluções para o marketing. Gostou da área, pediu uma chance à diretora Rosângela Almeida e mudou de lado. Chama aquilo de “a maior oportunidade da minha vida”.",
-           "Mais tarde, à frente de uma linha global de refrigeradores, viu na Índia uma geladeira que fazia gelo sozinha e quis levar a ideia ao Brasil. O presidente da empresa perguntou quanto ela confiava nos números. Ela apostou o próprio emprego, e bateu a meta.",
-           "No Ebanx, onde presidiu pagamentos globais, ficou fora de uma decisão sobre a própria área. Em vez de reagir na hora, esperou. Segue até hoje o conselho de dormir sobre o assunto antes de dar um retorno.",
-           {
-            "h": "Para guardar"
-           },
-           "Começou técnica, pediu para mudar e levou o repertório junto. E usa a IA para ouvir um contraponto, não um elogio."
-          ]
-         }
-        },
-        {
-         "h": "Líderes mulheres usam mais IA",
-         "t": "Entre quem lidera, 58% das mulheres usam IA várias vezes ao dia, contra 47% dos homens. Entre analistas, porém, 17% delas se sentem despreparadas, contra 9% deles.",
-         "src": [
-          {
-           "t": "InfoMoney",
-           "u": "https://www.infomoney.com.br/carreira/mulheres-homens-preparo-inteligencia-artificial-trabalho/"
-          }
-         ],
-         "full": {
-          "integral": false,
-          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
-          "body": [
-           "A pesquisa Cultura na Prática, do Instituto QualiBest para o iFood, foi reprocessada por gênero e cargo. O resultado muda conforme o degrau.",
-           {
-            "h": "Na liderança"
-           },
-           {
-            "list": [
-             "58% das mulheres usam IA várias vezes ao dia, contra 47% dos homens.",
-             "53% delas se sentem totalmente preparadas, contra 36% deles.",
-             "72% dizem que a empresa incentiva e oferece as ferramentas, contra 61%."
-            ]
-           },
-           {
-            "h": "Entre analistas e especialistas"
-           },
-           "O uso é quase igual: 39% das mulheres e 37% dos homens. Mas 17% delas se sentem pouco ou nada preparadas, contra 9% deles. Ou seja, elas usam tanto quanto e confiam menos.",
-           {
-            "h": "O que pode explicar"
-           },
-           "A reportagem traz uma pista de outro estudo, da MIT Sloan Management Review Brasil: só 7% das empresas oferecem treinamento estruturado em IA para todos. Sem formação, cada pessoa mede o próprio preparo sozinha. O texto não informa o tamanho da amostra do levantamento do iFood, então vale tratar os números como sinal, e não como sentença."
-          ]
-         }
-        },
-        {
-         "h": "No topo da IA, só 13% são mulheres",
-         "t": "O número é de um estudo do LinkedIn com 15 mil empresas de IA em 27 países, sobre cargos executivos.",
-         "src": [
-          {
-           "t": "Exame",
-           "u": "https://exame.com/carreira/lideranca-feminina-em-ia-chega-a-apenas-13-segundo-estudo-do-linkedin-entenda-o-impacto-no-setor/"
-          }
-         ],
-         "full": {
-          "integral": false,
-          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
-          "body": [
-           "Mulheres ocupam 13% dos cargos executivos em empresas de inteligência artificial. O número é de um levantamento do LinkedIn com cerca de 15 mil companhias em 27 países. Fora da IA, a fatia sobe para perto de 19%. Entre todos os funcionários do setor, elas são 27%.",
-           "Sarah Steinberg, do LinkedIn, resume o risco: “A economia da IA corre o risco de ser moldada sem as perspectivas e o talento de metade da força de trabalho.”",
-           {
-            "h": "Não é só representação"
-           },
-           "Equipes parecidas demais deixam passar problemas parecidos. A reportagem cita estereótipos em imagens geradas, distorções em seleção de pessoas e desigualdade em análises automáticas de crédito. Esse último exemplo toca direto quem trabalha em banco.",
-           "Entre as referências citadas estão Daniela Amodei, cofundadora da Anthropic, e Fei-Fei Li, da World Labs."
-          ]
-         }
-        },
-        {
-         "h": "Quem faz UX quase sempre já tem IA à mão",
-         "t": "Em pesquisa com 521 profissionais, mais de 99% têm acesso. Os freios são outros: qualidade, para 54%, e privacidade, para metade.",
-         "src": [
-          {
-           "t": "Nielsen Norman Group (em inglês)",
-           "u": "https://www.nngroup.com/articles/ai-in-ux-survey-26/"
-          }
-         ],
-         "full": {
-          "integral": false,
-          "by": "Análise completa, escrita para a revista a partir das fontes citadas.",
-          "body": [
-           "O Nielsen Norman Group ouviu 521 profissionais de UX entre agosto e setembro. Quase todos têm acesso à IA no trabalho, mas o entusiasmo é morno: nota média de 3,57 em 5.",
-           {
-            "h": "Onde ajuda e onde não ajuda"
-           },
-           "Ela economiza tempo em quase tudo, sobretudo em código e pesquisa de mesa. Serve menos onde há gente envolvida: 61% nunca usaram IA para entrevistar usuários, e 51% nunca usaram para testar um desenho com eles.",
-           {
-            "h": "O que trava"
-           },
-           {
-            "list": [
-             "Qualidade do resultado: 54%.",
-             "Segurança e privacidade: 50%.",
-             "Falta de tempo para aprender: 36%.",
-             "Falta de treinamento: 23%."
-            ]
-           },
-           {
-            "h": "A recomendação mais útil"
-           },
-           "Parar de medir se as pessoas usam IA, e medir se o trabalho chega melhor e mais rápido a quem usa o produto. O tempo que uma pessoa economiza pode virar trabalho de conferência para outra.",
-           "A amostra é de quem quis responder, e tinha só 21 pessoas de produto. Serve como termômetro, não como censo."
-          ]
-         }
-        }
-       ]
-      }
-     ],
-     "src": []
-    },
-    {
-     "kind": "De PO para PM",
-     "title": "Fazer ficou fácil. Difícil é o cliente usar, e saber quanto cobrar",
-     "body": [
-      "A Endeavor Brasil ouviu 124 empresas em crescimento acelerado. Metade já colocou IA no centro do produto. Mas, desse grupo de 62, só 20 repensaram o preço. E metade das empresas não mede o impacto da IA.",
-      {
-       "nums": [
-        [
-         "62",
-         "de 124 empresas têm IA no centro do produto"
-        ],
-        [
-         "20",
-         "dessas 62 mudaram a forma de cobrar"
-        ],
-        [
-         "50%",
-         "não medem o impacto da IA"
-        ]
-       ]
-      },
-      "“Construir com agentes ficou fácil. A disputa agora é fazer o cliente usar de verdade e acertar o modelo de cobrança”, resume Maria Teresa Fornea, da Endeavor. Tiago Dalvi, fundador da Olist, completa: “O lojista não quer aprender IA. Quer a rotina resolvida.”",
-      "É aqui que a diferença entre PO e PM aparece. Os títulos variam de empresa para empresa, mas, em geral, a PO garante que a coisa certa seja bem construída. A PM responde antes: qual problema vale resolver, para quem, e como saberemos que deu certo?",
-      "Dá para começar sem mudar de cargo. Em cada item do backlog, escreva uma linha com o resultado esperado e o número que deve mudar."
-     ],
-     "src": [
-      {
-       "t": "CNN Brasil, com dados da Endeavor",
-       "u": "https://cnnbrasil.com.br/economia/money/inteligencia-artificial/50-das-scale-ups-brasileiras-ja-tem-ia-no-centro-do-produto-mas-so-1-em-cada-3-repensou-quanto-cobrar"
-      }
-     ]
-    },
-    {
-     "kind": "Técnica de UX",
-     "title": "Service blueprint: o mapa que junta criatividade e operação",
-     "img": {
-      "src": "img/2026-12-23/blueprint.png",
-      "alt": "Diagrama com quatro faixas: cliente, linha de frente, bastidor e apoio, ligadas por setas, com um ponto de espera marcado no bastidor",
-      "credit": "Ilustração da revista",
-      "cap": "Exemplo fictício de uma TED devolvida"
-     },
-     "body": [
-      "O mapa de jornada mostra o que o cliente vive. O **service blueprint** mostra também os bastidores: o que precisa acontecer para aquilo funcionar. Para produto cheio de processo manual, é uma das ferramentas mais úteis do design.",
-      "Sarah Gibbons, do Nielsen Norman Group, organiza o trabalho em cinco passos:",
-      {
-       "steps": [
-        "**Buscar apoio** de outras áreas, porque ninguém enxerga o processo inteiro sozinho.",
-        "**Definir o objetivo**: um cenário e um tipo de cliente.",
-        "**Juntar pesquisa**, conversando com quem executa.",
-        "**Mapear**: ações do cliente, linha de frente, bastidor e apoio.",
-        "**Refinar e distribuir**, para o mapa virar decisão."
-       ]
-      },
-      "Enquanto mapeia, marque cada espera, cópia manual e pergunta sem resposta. É ali que mora a oportunidade."
-     ],
-     "src": [
-      {
-       "t": "Nielsen Norman Group, passo a passo (em inglês)",
-       "u": "https://www.nngroup.com/articles/5-steps-service-blueprinting/"
-      },
-      {
-       "t": "Nielsen Norman Group, definição (em inglês)",
-       "u": "https://www.nngroup.com/articles/service-blueprints-definition/"
       }
      ]
     }
