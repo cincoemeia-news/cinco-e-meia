@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Achados da Cinco e Meia</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Literata:opsz,wght@7..72,400;7..72,650&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<style>
+:root{color-scheme:light;--bege:#f8f2e9;--papel:#fffdf9;--manteiga:#f8df97;--rosa:#f5bfcb;--menta:#b7e1cb;--pessego:#f4c0a0;--tinta:#4a4039;--suave:#6f6057;--linha:#e2d6c5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bege);color:var(--tinta);font:18px/1.6 Literata,Georgia,serif;overflow-x:clip}
+nav,.ui,.bt{font-family:'DM Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;text-wrap:balance;margin:0}
+img{display:block;width:100%;height:auto}p{margin:0}a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.in{max-width:1160px;margin:auto;padding-inline:20px}
+nav{background:var(--tinta);display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:6px 8px}nav::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--papel);text-decoration:none;font-size:16px;font-weight:500;line-height:24px;padding:10px 14px;border-radius:12px}nav a[aria-current]{background:var(--menta);color:var(--tinta)}
+header{background:#f3ece1 radial-gradient(#d8c9b5 1.3px,transparent 1.5px) 0 0/22px 22px}
+header .in{padding-top:30px}
+h1{font-size:clamp(66px,14vw,150px);font-weight:400;line-height:.86;letter-spacing:-.045em;margin-bottom:18px}
+.cena{max-width:980px;margin:6px auto 0}
+.selo{display:inline-block;border:1px solid var(--tinta);font-size:14px;font-weight:500;line-height:1.3;padding:5px 11px;border-radius:9px;text-decoration:none}main{padding-top:14px}#aviso{padding-bottom:10px}
+section{padding-block:22px 34px}
+h2{font-size:clamp(38px,5.4vw,62px);font-weight:400;line-height:1;letter-spacing:-.03em;margin-bottom:20px}
+figure{margin:0 0 20px}figure img{aspect-ratio:3/1;object-fit:cover;border-radius:24px}.f-leitores{object-position:50% 20%}figcaption{font-size:14px;line-height:1.4;color:var(--suave);margin-top:6px}
+.lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+article{background:var(--papel);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.foto{position:relative;background:var(--cor);height:230px;display:grid;place-items:center;padding:34px 14px 12px}.foto img{height:184px;object-fit:contain}
+.loja{position:absolute;top:12px;left:12px;background:var(--papel);font-size:14px;font-weight:500;line-height:1.3;padding:4px 11px;border-radius:9px}
+.cred{position:absolute;right:12px;bottom:8px;font-size:12px;line-height:1.3;background:var(--papel);padding:2px 8px;border-radius:7px}
+.txt{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+h3{font-size:27px;line-height:1.06;letter-spacing:-.015em}.quem{font-size:15px;line-height:1.4;color:var(--suave)}.bom{font-size:16px;font-weight:700;line-height:1.35}.txt>p:not(.ui){font-size:17px;line-height:1.45}
+ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}li{background:color-mix(in srgb,var(--cor) 45%,var(--papel));border-radius:9px;padding:4px 10px;font-size:14px;line-height:1.35}
+.preco{margin-top:auto;padding-top:8px}.preco strong{display:block;font-size:34px;line-height:1.05;letter-spacing:-.03em;font-weight:700}.preco small{display:block;font-size:15px;font-weight:500;letter-spacing:0}.preco span{display:block;font-size:14px;line-height:1.4;color:var(--suave);margin-top:4px}
+.bt{text-align:center;display:flex;align-items:center;justify-content:center;min-height:50px;padding:8px 14px;border-radius:14px;background:var(--tinta);color:var(--papel);font-size:16px;font-weight:500;line-height:1.25;text-decoration:none}.bt:hover{background:#2f2823}
+@media(min-width:1000px){.seis{grid-template-columns:repeat(3,minmax(0,1fr))}.cinco{grid-template-columns:repeat(6,minmax(0,1fr))}.cinco article{grid-column:span 2}.cinco article:nth-child(n+4),.dez article:nth-child(n+7){grid-column:span 3}.dez{grid-template-columns:repeat(6,minmax(0,1fr))}.dez article{grid-column:span 2}.sete{grid-template-columns:repeat(12,minmax(0,1fr))}.sete article{grid-column:span 4}.sete article:nth-child(n+4){grid-column:span 3}}
+footer{background:var(--tinta);color:var(--papel);padding-block:34px;font-size:16px;margin-top:20px}footer p{max-width:46em}footer p+p{margin-top:10px}
+@media(max-width:560px){figure img{aspect-ratio:16/9}.in{padding-inline:16px}}
+</style></head><body>
+<nav aria-label="Páginas da revista" id="nav"></nav>
+<header><div class="in"><h1>achados</h1><a class="selo ui" href="#aviso">Publicidade</a>
+<img class="cena" src="arte/cena.webp" width="1500" height="680" alt="Luminária, pilha de livros, leitor digital, fone de ouvido e caneca de café, em 3D"></div></header>
+<main class="in"><div id="grupos"></div></main>
+<footer class="ui"><div class="in"><div id="aviso"></div><p>As indicações ficam só nesta página. Os links de afiliada não entram nas notícias.</p><p>As fotos das seções são ilustrativas, e os desenhos dos cards são nossos. Nenhum dos dois mostra o produto exato. Preço, estoque e prazo são os da loja, na hora da compra.</p></div></footer>
+<script>
+{
+const exemplo=false;
+const produtos=[
+ {grupo:'Leitores digitais',marca:'Amazon',nome:'Kindle, linha 2026',bom:'Para começar a ler mais',specs:['Tela de 6 polegadas','16 GB','Mais fino que o anterior'],txt:'O mais simples da família, leve de levar na bolsa e sem as notificações do celular.',arte:'leitor',cor:'menta',loja:'amazon',asin:'B0G4SL3W21'},
+ {grupo:'Leitores digitais',marca:'Amazon',nome:'Kindle Paperwhite, linha 2026',bom:'Para quem lê todo dia',specs:['Tela de 7 polegadas','16 GB','Resiste à água','Luz de tom ajustável'],txt:'Tela maior e luz que fica mais amarelada, boa para ler antes de o dia clarear.',arte:'paperwhite',cor:'manteiga',loja:'amazon',asin:'B0GV5VHTL6'},
+ {grupo:'Leitores digitais',marca:'Amazon',nome:'Kindle Paperwhite, 12ª geração',bom:'Para quem lê todo dia',specs:['Tela de 7 polegadas','16 GB','Resiste à água (IPX8)','Bateria de até 12 semanas, segundo a Amazon'],txt:'Uma tela sem reflexo, feita só para ler, que aguenta a piscina e passa semanas longe da tomada. É a linha de 2024.',arte:'paperwhite',cor:'menta',loja:'ml',link:'https://meli.la/19z14yC'},
+ {grupo:'Leitores digitais',marca:'Bigme',nome:'Bigme B6',bom:'Para quem quer cor e aplicativos',specs:['Tela colorida de 6 polegadas','64 GB','Android 14','176 g'],txt:'Um leitor de papel eletrônico em cores que instala aplicativos de leitura pela loja do Google. O ponto fraco é a bateria, e ele não resiste à água.',arte:'bigme',cor:'rosa',loja:'ml',link:'https://meli.la/1jENNND'},
+ {grupo:'Leitores digitais',marca:'Rakuten Kobo',nome:'Kobo Clara BW',bom:'Para quem não quer depender da Amazon',specs:['Tela de 6 polegadas','16 GB','Resiste à água','Abre EPUB direto'],txt:'Leve, resistente à água e aberto a livros comprados em várias lojas.',arte:'kobo',cor:'pessego',loja:'amazon',asin:'B0CZXYV8GT'},
+ {grupo:'Livros',marca:'Marty Cagan',nome:'Inspirado',bom:'Para quem é PO e quer pensar como PM',specs:['Em português','368 páginas','Alta Books'],txt:'Como times de tecnologia descobrem o que vale a pena construir antes de gastar meses construindo.',arte:'livro1',cor:'rosa',loja:'ml',link:'https://meli.la/2vFXuNs'},
+ {grupo:'Livros',marca:'Teresa Torres',nome:'Continuous Discovery Habits',bom:'Para conversar com clientes toda semana',specs:['Em inglês'],txt:'Um método para ligar cada ideia a um resultado, de uma referência entre as mulheres de produto.',arte:'livro2',cor:'manteiga',loja:'amazon',asin:'1736633309'},
+ {grupo:'Livros',marca:'Steve Krug',nome:'Não me faça pensar',bom:'Para começar em UX',specs:['Em português','Alta Books'],txt:'Usabilidade explicada de um jeito leve: se a pessoa precisa parar para entender a tela, ela ainda não está pronta.',arte:'livro3',cor:'pessego',loja:'ml',link:'https://meli.la/21Ejdcf'},
+ {grupo:'Livros',marca:'Don Norman',nome:'O design do dia a dia',bom:'Para olhar os objetos de outro jeito',specs:['Em português','Edição revista e ampliada','Rocco'],txt:'Por que a gente empurra uma porta que é de puxar, e o que isso ensina sobre qualquer produto.',arte:'livro4',cor:'menta',loja:'ml',link:'https://meli.la/1CozFLZ'},
+ {grupo:'Livros',marca:'Melissa Perri',nome:'Escaping the Build Trap',bom:'Para sair da fábrica de entregas',specs:['Em inglês',"O'Reilly"],txt:'O que muda quando o time deixa de contar entregas e passa a olhar o valor que gerou.',arte:'livro5',cor:'rosa',loja:'amazon',asin:'149197379X'},
+ {grupo:'Livros',marca:'Cole Nussbaumer Knaflic',nome:'Storytelling com dados',bom:'Para apresentar números sem perder a sala',specs:['Em português','Alta Books'],txt:'Como limpar um gráfico e contar uma história com ele. Útil já na próxima reunião.',arte:'livro6',cor:'pessego',loja:'amazon',asin:'8550804681'},
+ {grupo:'Livros',marca:'Jon Yablonski',nome:'Leis da psicologia aplicadas a UX',bom:'Para justificar decisões de tela',specs:['Em português','2ª edição'],txt:'Princípios da psicologia que explicam por que algumas telas parecem fáceis e outras cansam.',arte:'livro7',cor:'menta',loja:'amazon',asin:'857522915X'},
+ {grupo:'Livros',marca:'Ethan Mollick',nome:'Cointeligência',bom:'Para trabalhar com IA no dia a dia',specs:['Em português','Intrínseca'],txt:'Um jeito prático de pensar a inteligência artificial como colega de trabalho, com limites e tudo.',arte:'livro8',cor:'manteiga',loja:'amazon',asin:'8551013157'},
+ {grupo:'Livros',marca:'Marty Cagan e Chris Jones',nome:'Empoderado',bom:'Para quem lidera ou quer liderar produto',specs:['Em português','432 páginas','Alta Books'],txt:'Como a liderança dá contexto e autonomia para o time resolver problemas, em vez de só entregar uma lista de funcionalidades.',arte:'livro9',cor:'pessego',loja:'ml',link:'https://meli.la/2x1M6k9'},
+ {grupo:'Livros',marca:'Jake Knapp',nome:'Sprint',bom:'Para testar uma ideia em uma semana',specs:['Em português','Intrínseca'],txt:'O método usado no Google para sair de um problema, montar um protótipo e testar com gente de verdade em cinco dias.',arte:'livro10',cor:'menta',loja:'ml',link:'https://meli.la/2pSHZ9e'},
+ {grupo:'Para ouvir',marca:'JBL',nome:'Fone Tune 770NC',bom:'Para se concentrar no escritório cheio',specs:['Sem fio','Cancelamento de ruído'],txt:'Também serve para ouvir um podcast de produto no caminho.',arte:'fone',cor:'manteiga',loja:'amazon',asin:'B09CYX92NB'},
+ {grupo:'Para ouvir',marca:'Samsung',nome:'Galaxy Buds3 FE',bom:'Para quem usa celular Samsung',specs:['Sem fio','Cancelamento de ruído','Cinza'],txt:'Fones pequenos, que vão no bolso dentro do próprio estojo.',arte:'buds',cor:'menta',loja:'amazon',asin:'B0FS82QQN2'},
+ {grupo:'Para ouvir',marca:'Sony',nome:'Fone WH-CH720N',bom:'Para se concentrar no escritório cheio',specs:['Cancelamento de ruído','Até 35 h com o cancelamento ligado','192 g','Bluetooth 5.2'],txt:'Leve no ouvido e com bateria para a semana de trabalho. Bom para reunião, foco e podcast no caminho.',arte:'fone2',cor:'pessego',loja:'ml',link:'https://meli.la/2mr4tFE'},
+ {grupo:'Para ouvir',marca:'Amazon',nome:'Echo Dot, geração mais recente',bom:'Para acordar às 5h30 sem o celular',specs:['Caixa de som','Alexa','Verde agave'],txt:'Alarme, música e lembretes por voz, com o celular longe da cama.',arte:'caixinha',cor:'rosa',loja:'amazon',asin:'B0GMKRHV4N'},
+ {grupo:'Para ouvir',marca:'Amazon',nome:'Echo Dot, 5ª geração',bom:'Para ouvir notícias enquanto o café passa',specs:['Alexa','Alto-falante de 1,73 polegada','Sensor de temperatura'],txt:'Caixinha com assistente de voz para música, alarme e casa conectada. Não tem entrada auxiliar.',arte:'caixinha2',cor:'manteiga',loja:'ml',link:'https://meli.la/2AEJL8S'},
+ {grupo:'Para a mesa',marca:'Logitech',nome:'Teclado Pebble Keys 2 K380s',bom:'Para quem alterna entre aparelhos',specs:['Bluetooth','Teclado em português','Rosa'],txt:'Pequeno, troca entre computador, tablet e celular sem parear tudo de novo.',arte:'teclado',cor:'rosa',loja:'amazon',asin:'B0HHPRQ4DT'},
+ {grupo:'Para a mesa',marca:'Logitech',nome:'Teclado Pebble Keys 2 K380s, grafite',bom:'Para quem alterna entre aparelhos',specs:['Bluetooth','Compacto','Grafite'],txt:'Pequeno, troca entre computador, tablet e celular sem parear tudo de novo.',arte:'teclado2',cor:'menta',loja:'ml',link:'https://meli.la/1a7wZQ2'},
+ {grupo:'Para a mesa',marca:'Logitech',nome:'Mouse Pebble 2 M350s',bom:'Para reunião com microfone aberto',specs:['Bluetooth','Clique silencioso','Rosa'],txt:'Fininho, serve para as duas mãos e combina com o teclado da mesma linha.',arte:'mouse',cor:'manteiga',loja:'amazon',asin:'B0CJ39K8FH'},
+ {grupo:'Para a mesa',marca:'Logitech',nome:'Mouse MX Anywhere 3S, grafite',bom:'Para quem trabalha cada dia em um lugar',specs:['Até 3 aparelhos por Bluetooth','Até 70 dias de bateria','Cliques silenciosos','USB-C'],txt:'Cabe na bolsa, funciona até em mesa de vidro e não faz barulho na reunião.',arte:'mouse2',cor:'pessego',loja:'ml',link:'https://meli.la/1ULzuJ9'},
+ {grupo:'Para a mesa',marca:'Logitech',nome:'Webcam Brio 100',bom:'Para melhorar a imagem nas chamadas',specs:['Full HD','Microfone embutido','Tampa de privacidade'],txt:'Corrige a luz sozinha e fecha a lente quando a reunião acaba.',arte:'webcam',cor:'pessego',loja:'amazon',asin:'B0CJRWFRK8'},
+ {grupo:'Para a mesa',marca:'UGREEN',nome:'Hub USB-C 5 em 1',bom:'Para notebook com poucas entradas',specs:['HDMI 4K','3 portas USB','USB-C de 100 W para carregar'],txt:'Um cabo só para ligar monitor, mouse e carregador. O notebook precisa ter USB-C com saída de vídeo.',arte:'hub',cor:'menta',loja:'ml',link:'https://meli.la/12aYM4A'},
+ {grupo:'Para a mesa',marca:'Anker',nome:'Bateria portátil 10.000 mAh, 30 W',bom:'Para não depender de tomada',specs:['Até 30 W','Cabo USB-C integrado','Também tem USB-C e USB-A'],txt:'O cabo já vem preso na bateria, então é uma coisa a menos para esquecer em casa.',arte:'bateria',cor:'rosa',loja:'ml',link:'https://meli.la/2LRynGe'},
+];
+const u='https://unsplash.com/photos/',fotos={
+ 'Leitores digitais':['leitores','Leitor digital ao lado de uma xícara de café','Adryanto Suryo',u+'a-tablet-and-a-cup-of-coffee-Y-l8j8na0TQ'],
+ 'Livros':['livros','Caderno aberto, livros e um vaso de flores sobre a mesa','Ayako',u+'white-book-on-brown-wooden-table-HBEDoPQM6jM'],
+ 'Para ouvir':['ouvir','Fone de ouvido bege sobre um livro aberto','An Nhien',u+'cream-colored-headphones-resting-on-an-open-book-BShMIbt__LM'],
+ 'Para a mesa':['mesa','Mesa branca com monitor, teclado, mouse e uma planta','Teddy GR',u+'a-computer-monitor-sitting-on-top-of-a-white-desk-gVpXbCGG6jI']};
+const abre=g=>{const f=fotos[g];return f?`<figure><img src="arte/foto-${f[0]}.webp" class="f-${f[0]}" alt="${esc(f[1])}" width="1400" height="787" loading="lazy"><figcaption class="ui">Foto ilustrativa: <a href="${f[3]}" target="_blank" rel="noopener">${esc(f[2])}, Unsplash</a></figcaption></figure>`:''};
+const idAmazon='mimartins0b-20';
+const destino=p=>p.loja==='amazon'?`https://www.amazon.com.br/dp/${p.asin}/ref=nosim?tag=${idAmazon}`:p.link;
+const comPreco=['ml','shopee'];
+const lojas={ml:'no Mercado Livre',shopee:'na Shopee',amazon:'na Amazon'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=i=>document.getElementById(i),site='https://cincoemeia-news.github.io/cinco-e-meia/';
+$('nav').innerHTML=`<a href="${site}">Voltar à revista</a>`+'<a href="#" aria-current="page">Achados</a>';
+$('aviso').innerHTML='<p>Esta página tem links de afiliada. Se você comprar por eles, a revista recebe uma comissão da loja.</p>'+(produtos.some(p=>p.loja==='amazon')?'<p>Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas.</p>':'');
+const real=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+const quando=d=>{const f=o=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',...o}).format(new Date(d));return `${f({day:'2-digit',month:'2-digit'})} às ${f({hour:'2-digit',minute:'2-digit'})}`};
+const vale=p=>comPreco.includes(p.loja)&&p.preco>0&&Date.now()-new Date(p.visto)<864e5;
+const valor=p=>vale(p)?`<div class="preco ui"><strong>${p.apartir?'<small>a partir de</small> ':''}${real.format(p.preco)}</strong><span>Visto em ${quando(p.visto)}. Pode mudar na loja.</span></div>`:exemplo&&comPreco.includes(p.loja)?'<div class="preco ui"><strong>R$ 000,00</strong><span>Valor de exemplo. Aqui entram o dia e a hora da consulta.</span></div>':'<div class="preco"></div>';
+$('grupos').innerHTML=[...new Set(produtos.map(p=>p.grupo))].map(g=>`<section><h2>${esc(g)}</h2>${abre(g)}<div class="lista ${{5:'cinco',6:'seis',7:'sete',10:'dez'}[produtos.filter(p=>p.grupo===g).length]||''}">${produtos.filter(p=>p.grupo===g).map(p=>`<article style="--cor:var(--${p.cor})"><div class="foto"><span class="loja ui">${lojas[p.loja].replace(/^n[ao] /,'')}</span><img src="${p.foto?esc(p.foto):`arte/${p.arte}.webp`}" alt="" width="560" height="480" loading="lazy">${p.foto?`<a class="cred ui" href="${esc(p.fonte)}" target="_blank" rel="noopener">Foto: ${esc(p.credito)}</a>`:''}</div><div class="txt"><p class="quem ui">${esc(p.marca)}</p><h3>${esc(p.nome)}</h3><p class="bom ui">${esc(p.bom)}</p><p>${esc(p.txt)}</p><ul class="ui">${p.specs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${valor(p)}<a class="bt" href="${esc(destino(p))}" target="_blank" rel="sponsored nofollow noopener">${vale(p)||exemplo&&comPreco.includes(p.loja)?'Comprar':'Ver preço'} ${lojas[p.loja]}</a></div></article>`).join('')}</div></section>`).join('');
+}
+</script></body></html>

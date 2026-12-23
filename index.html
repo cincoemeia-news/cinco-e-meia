@@ -160,7 +160,7 @@ let atual='';
 // Páginas lado a lado
 const P=$('paginas'),pags=()=>[...P.children],suave=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 let pag=0,indo=null;
-const ACHADOS=false;
+const ACHADOS=true;
 const marca=n=>{pag=n;const l=[...$('nav').children];l.forEach((a,k)=>k===n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   const a=l[n];if(a)$('nav').scrollTo({left:a.offsetLeft-$('nav').offsetLeft-($('nav').clientWidth-a.offsetWidth)/2,behavior:suave()});
   $('ant').disabled=n===0;$('seg').disabled=n>=pags().length-1};
