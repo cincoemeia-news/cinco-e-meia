@@ -6,8 +6,10 @@
 <meta name="theme-color" content="#f8f2e9">
 <meta property="og:title" content="Cinco e Meia"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
 <meta property="og:description" content="Revista diária de tecnologia, IA, produto e finanças, pronta às 5h30.">
-<meta property="og:url" content="https://cincoemeia-news.github.io/cinco-e-meia/">
+<meta property="og:site_name" content="Cinco e Meia">
 <meta property="og:image" content="https://cincoemeia-news.github.io/cinco-e-meia/arte/compartilhar.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Capa da Cinco e Meia: despertador marcando 5h30, quadro de tarefas, xícara de café e gráfico.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="arte/icone.png"><link rel="apple-touch-icon" href="arte/icone.png"><link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Literata:opsz,wght@7..72,400;7..72,650&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
@@ -154,9 +156,10 @@ let atual='';
 // Páginas lado a lado
 const P=$('paginas'),pags=()=>[...P.children],suave=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 let pag=0,indo=null;
+const ACHADOS=false;
 const marca=n=>{pag=n;const l=[...$('nav').children];l.forEach((a,k)=>k===n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   const a=l[n];if(a)$('nav').scrollTo({left:a.offsetLeft-$('nav').offsetLeft-($('nav').clientWidth-a.offsetWidth)/2,behavior:suave()});
-  $('ant').disabled=n===0;$('seg').disabled=n>=l.length-1};
+  $('ant').disabled=n===0;$('seg').disabled=n>=pags().length-1};
 const grava=(h,novo)=>{try{history[novo?'pushState':'replaceState'](null,'',h==='capa'?location.pathname+location.search:'#'+h)}catch{}};
 // Vai a uma página (#ia) ou a um texto dentro dela (#ia-2)
 const vai=(id,{anima=true,novo=false}={})=>{const el=document.getElementById(id||'capa'),p=el?.closest('.pag');if(!p)return false;
@@ -180,7 +183,7 @@ const show=async d=>{
   const fim=k=>{const p=abas[k+1];return (p?`<a class="prox" ${cor(p.id)} href="#${esc(p.id)}"><span><span class="ui">Próxima página</span><strong>${esc(p.name)}</strong></span>${arte(p.id)}</a>`:`<a class="prox" style="--cor:var(--menta)" href="#capa"><span><span class="ui">Fim da edição</span><strong>Voltar à capa</strong></span></a>`)+rodape};
   $('fimcapa').innerHTML=fim(0);
   $('idx').innerHTML=e.sections.map(s=>`<a class="ui" ${cor(s.id)} href="#${esc(s.id)}">${arte(s.id)}${esc(s.name)}</a>`).join('');
-  $('nav').innerHTML=abas.map(s=>`<a ${s.id==='capa'?'style="--cor:var(--bege)"':cor(s.id)} href="#${esc(s.id)}">${esc(s.name)}</a>`).join('');
+  $('nav').innerHTML=abas.map(s=>`<a ${s.id==='capa'?'style="--cor:var(--bege)"':cor(s.id)} href="#${esc(s.id)}">${esc(s.name)}</a>`).join('')+(ACHADOS?'<a href="achados/">Achados</a>':'');
   $('destaques').innerHTML=e.sections.flatMap(s=>s.items.map((a,k)=>({s,a,k}))).filter(x=>x.a.capa&&okImg(x.a.img)).slice(0,5).map(({s,a,k})=>`<a ${cor(s.id)} href="#${esc(s.id)}-${k}">${pic(a.img)}<span class="tag ui">${esc(s.name)}</span><strong>${esc(a.title)}</strong></a>`).join('');
   document.querySelectorAll('section.pag').forEach(x=>x.remove());
   P.insertAdjacentHTML('beforeend',e.sections.map((s,n)=>`<section class="pag" tabindex="-1" id="${esc(s.id)}" aria-label="${esc(s.name)}" ${cor(s.id)}><div class="hd"><div class="in"><div><h2>${esc(s.name)}</h2><p>${t(s.intro)}</p></div>${arte(s.id)}</div></div><div class="in itens">${s.items.map((a,k)=>{const id=`${esc(s.id)}-${k}`;return `<article id="${id}" class="${a.lead&&okImg(a.img)?'foto1':a.body.length===1&&a.body[0].giro?'largo':''}"><div class="cab"><div class="tt"><span class="tag ui">${esc(a.kind)}</span><h3>${esc(a.title)}</h3></div>${fig(a.img)}</div><div class="corpo">${a.body.map(block).join('')}${a.src?.length?`<p class="src ui">Fontes: ${links(a.src)}</p>`:''}${full(a,a.title)}<div class="acoes"><button class="cheio" data-link="${id}" data-t="${esc(a.title)}">Compartilhar</button><button data-i="${texts.push(plain(a))-1}">Copiar texto</button></div></div></article>`}).join('')}</div>${fim(n+1)}</section>`).join(''));
