@@ -38,7 +38,11 @@ h1{font-size:clamp(66px,14vw,164px);font-weight:400;line-height:.86;letter-spaci
 /* Cada seção é uma página: o dedo passa para o lado, e cada página rola para baixo */
 #paginas{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}#paginas::-webkit-scrollbar,#nav::-webkit-scrollbar{display:none}
 .pag{flex:0 0 100%;height:100%;overflow:hidden auto;scroll-snap-align:start;scroll-snap-stop:always;position:relative}.pag:focus,.pag:focus-visible{outline:none}.dica .pc{display:inline}.dica .cel{display:none}
-.prox{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;background:var(--cor);padding:26px max(20px,calc((100% - 1120px)/2))}.prox strong{display:block;font:400 clamp(32px,5vw,54px)/1.02 Newsreader,serif;letter-spacing:-.03em}.prox img{flex:none;width:104px}
+.virar{display:grid}.virar a{display:flex;align-items:center;gap:18px;text-decoration:none;padding:26px max(20px,calc((100% - 1120px)/2))}.virar strong{display:block;font:400 clamp(32px,5vw,54px)/1.04 Newsreader,serif;letter-spacing:-.03em}.virar img{flex:none;width:96px;margin-left:auto}
+.seta{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--tinta);color:var(--papel);transition:transform .2s}.seta svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.prox{background:var(--cor);justify-content:space-between}.prox img+.seta{margin-left:0}.prox:hover .seta{transform:translateX(6px)}.ante{background:var(--papel)}.virar .ante{padding-block:16px}.ante .seta{width:46px;height:46px;background:none;color:var(--tinta);border:2px solid var(--tinta)}.ante .seta svg{width:22px;height:22px}.ante:hover .seta{transform:translateX(-4px)}
+@media(max-width:480px){.prox img{display:none}}
+@media(prefers-reduced-motion:reduce){.seta{transition:none}}
 .dica{font-size:16px;color:var(--suave);margin:12px 0 0}
 .destaques{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;padding-block:44px 54px}
 .destaques a{text-decoration:none}.destaques a:hover strong{text-decoration:underline;text-decoration-thickness:1.5px}
@@ -79,7 +83,7 @@ dl{margin:0 0 1em}dl div{padding:11px 0;border-top:1px solid var(--linha);displa
 .txt{max-width:41em;padding-top:24px}.txt h5{font:500 32px/1.08 Newsreader,serif;letter-spacing:-.02em;margin:0 0 12px}.giro .txt h4{font:700 19px/1.3 'DM Sans',sans-serif;letter-spacing:0;margin:1.5em 0 .45em}.txt .by{font-size:15px;line-height:1.5;color:var(--suave)}
 .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.acoes textarea{width:100%;height:180px;font:16px/1.5 Literata,serif;padding:12px;border:1.5px solid var(--tinta);border-radius:12px;background:var(--papel);color:var(--tinta)}
 .cheio{background:var(--tinta);color:var(--papel)}.cheio:hover{background:#2f2823}
-footer{background:var(--tinta);color:var(--papel);padding-block:36px;font-size:16px}footer p{max-width:46em}
+footer{color:var(--suave);padding-block:12px 24px;font-size:14px;line-height:1.5}footer p{max-width:46em}
 #msg{padding-block:50px}
 @media(max-width:900px){.destaques{grid-template-columns:repeat(2,minmax(0,1fr))}.foto1{grid-template-columns:minmax(0,1fr)}.foto1 figure,.foto1 .tt{grid-row:auto}.foto1 .corpo{columns:1}.idx{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}.largo{padding-inline:0}.in{padding-inline:16px}.idx img{width:84px}.idx a{padding:10px 14px 14px;font-size:17px}.destaques{gap:22px 14px;padding-block:28px 38px}.destaques strong{font-size:20px}dl div{grid-template-columns:minmax(0,1fr);gap:2px}.itens{padding-block:20px 42px;gap:18px}}
@@ -179,8 +183,10 @@ const show=async d=>{
   $('when').textContent=`${day(e.date)}, nº ${e.n}. ${mins(main)} min de leitura`;
   $('lead').textContent=e.lead;texts=[];
   const abas=[{id:'capa',name:'Capa'},...e.sections];
-  const rodape=`<footer><div class="in"><p>Textos escritos com o Claude, uma inteligência artificial, a partir das fontes ligadas em cada um. Resumos podem conter erros: abra a fonte antes de usar um dado no trabalho ou publicar.</p><p>${esc(e.next)}</p></div></footer>`;
-  const fim=k=>{const p=abas[k+1];return (p?`<a class="prox" ${cor(p.id)} href="#${esc(p.id)}"><span><span class="ui">Próxima página</span><strong>${esc(p.name)}</strong></span>${arte(p.id)}</a>`:`<a class="prox" style="--cor:var(--menta)" href="#capa"><span><span class="ui">Fim da edição</span><strong>Voltar à capa</strong></span></a>`)+rodape};
+  const rodape=`<footer><div class="in"><p>Textos autorais da Cinco e Meia, feitos a partir das fontes citadas em cada um. Resumos podem conter erros.</p></div></footer>`;
+  const seta=d=>`<span class="seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${d}"/></svg></span>`,ir=seta('M4 12h16M13 5l7 7-7 7'),volta=seta('M20 12H4M11 5l-7 7 7 7');
+  const fim=k=>{const p=abas[k+1],a=abas[k-1];return rodape+`<nav class="virar" aria-label="Virar a página">`+(p?`<a class="prox" ${cor(p.id)} href="#${esc(p.id)}"><span><span class="ui">Próxima página</span><strong>${esc(p.name)}</strong></span>${arte(p.id)}${ir}</a>`:`<a class="prox" style="--cor:var(--menta)" href="#capa"><span><span class="ui">Você chegou ao fim da edição</span><strong>Voltar à capa</strong></span>${volta}</a>`)
+    +(a?`<a class="ante ui" href="#${esc(a.id)}">${volta}<span>Página anterior: ${esc(a.name)}</span></a>`:'')+'</nav>'};
   $('fimcapa').innerHTML=fim(0);
   $('idx').innerHTML=e.sections.map(s=>`<a class="ui" ${cor(s.id)} href="#${esc(s.id)}">${arte(s.id)}${esc(s.name)}</a>`).join('');
   $('nav').innerHTML=abas.map(s=>`<a ${s.id==='capa'?'style="--cor:var(--bege)"':cor(s.id)} href="#${esc(s.id)}">${esc(s.name)}</a>`).join('')+(ACHADOS?'<a href="achados/">Achados</a>':'');
