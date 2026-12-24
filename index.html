@@ -85,6 +85,8 @@ dl{margin:0 0 1em}dl div{padding:11px 0;border-top:1px solid var(--linha);displa
 .cheio{background:var(--tinta);color:var(--papel)}.cheio:hover{background:#2f2823}
 footer{color:var(--suave);padding-block:12px 24px;font-size:14px;line-height:1.5}footer p{max-width:46em}
 #msg{padding-block:50px}
+/* Coluna semanal de opinião: moldura própria, para não se confundir com notícia */
+.coluna{background:var(--bege);border:3px solid var(--tinta)}.coluna .opiniao{margin:0 0 14px;padding-bottom:12px;border-bottom:3px solid var(--tinta);font-size:19px;font-weight:700}.coluna .corpo{font-size:20px}
 @media(max-width:900px){.destaques{grid-template-columns:repeat(2,minmax(0,1fr))}.foto1{grid-template-columns:minmax(0,1fr)}.foto1 figure,.foto1 .tt{grid-row:auto}.foto1 .corpo{columns:1}.idx{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}.largo{padding-inline:0}.in{padding-inline:16px}.idx img{width:84px}.idx a{padding:10px 14px 14px;font-size:17px}.destaques{gap:22px 14px;padding-block:28px 38px}.destaques strong{font-size:20px}dl div{grid-template-columns:minmax(0,1fr);gap:2px}.itens{padding-block:20px 42px;gap:18px}}
 @media(max-width:760px){.setas,.dica .pc{display:none}.dica .cel{display:inline}}
@@ -131,7 +133,7 @@ const block=b=>{
   if(b.quiz)return b.quiz.map(([q,a])=>`<details class="quiz"><summary>${t(q)}</summary><p>${t(a)}</p></details>`).join('');
   return '';
 };
-const plain=a=>{const c=x=>x.replace(/\*\*/g,''),o=[a.title];
+const plain=a=>{const c=x=>x.replace(/\*\*/g,''),o=[...(a.coluna?['Coluna de opinião']:[]),a.title];
   for(const b of a.body){
     if(typeof b==='string')o.push(c(b));
     else if(b.h)o.push(c(b.h));
@@ -195,7 +197,7 @@ const show=async d=>{
   $('nav').innerHTML=abas.map(s=>`<a ${s.id==='capa'?'style="--cor:var(--bege)"':cor(s.id)} href="#${esc(s.id)}">${esc(s.name)}</a>`).join('')+(ACHADOS?'<a href="achados/">Achados</a>':'');
   $('destaques').innerHTML=e.sections.flatMap(s=>s.items.map((a,k)=>({s,a,k}))).filter(x=>x.a.capa&&okImg(x.a.img)).slice(0,5).map(({s,a,k})=>`<a ${cor(s.id)} href="#${esc(s.id)}-${k}">${pic(a.img)}<span class="tag ui">${esc(s.name)}</span><strong>${esc(a.title)}</strong></a>`).join('');
   document.querySelectorAll('section.pag').forEach(x=>x.remove());
-  P.insertAdjacentHTML('beforeend',e.sections.map((s,n)=>`<section class="pag" tabindex="-1" id="${esc(s.id)}" aria-label="${esc(s.name)}" ${cor(s.id)}><div class="hd"><div class="in"><div><h2>${esc(s.name)}</h2><p>${t(s.intro)}</p></div>${arte(s.id)}</div></div><div class="in itens">${s.items.map((a,k)=>{const id=`${esc(s.id)}-${k}`;return `<article id="${id}" class="${a.lead&&okImg(a.img)?'foto1':a.body.length===1&&a.body[0].giro?'largo':''}"><div class="cab"><div class="tt"><span class="tag ui">${esc(a.kind)}</span><h3>${esc(a.title)}</h3></div>${fig(a.img)}</div><div class="corpo">${a.body.map(block).join('')}${a.src?.length?`<p class="src ui">Fontes: ${links(a.src)}</p>`:''}${full(a,a.title)}<div class="acoes"><button class="cheio" data-link="${id}" data-t="${esc(a.title)}">Compartilhar</button><button data-i="${texts.push(plain(a))-1}">Copiar texto</button></div></div></article>`}).join('')}</div>${fim(n+1)}</section>`).join(''));
+  P.insertAdjacentHTML('beforeend',e.sections.map((s,n)=>`<section class="pag" tabindex="-1" id="${esc(s.id)}" aria-label="${esc(s.name)}" ${cor(s.id)}><div class="hd"><div class="in"><div><h2>${esc(s.name)}</h2><p>${t(s.intro)}</p></div>${arte(s.id)}</div></div><div class="in itens">${s.items.map((a,k)=>{const id=`${esc(s.id)}-${k}`;return `<article id="${id}" class="${a.coluna?'coluna':a.lead&&okImg(a.img)?'foto1':a.body.length===1&&a.body[0].giro?'largo':''}"><div class="cab"><div class="tt">${a.coluna?`<p class="opiniao ui">Coluna de opinião</p>`:''}<span class="tag ui">${esc(a.kind)}</span><h3>${esc(a.title)}</h3></div>${fig(a.img)}</div><div class="corpo">${a.body.map(block).join('')}${a.src?.length?`<p class="src ui">Fontes: ${links(a.src)}</p>`:''}${full(a,a.title)}<div class="acoes"><button class="cheio" data-link="${id}" data-t="${esc(a.title)}">Compartilhar</button><button data-i="${texts.push(plain(a))-1}">Copiar texto</button></div></div></article>`}).join('')}</div>${fim(n+1)}</section>`).join(''));
   marca(0);
 };
 const start=async()=>{

@@ -1,0 +1,1937 @@
+{
+ "date": "2026-12-24",
+ "n": 2,
+ "lead": "O Natal chega com o alerta máximo de calor, o novo governo ganha forma, um teste mostra como é difícil vigiar agentes de IA e a brasileira que chegou ao comando da Loggi colecionando experiências.",
+ "sections": [
+  {
+   "id": "mundo",
+   "name": "Brasil e mundo",
+   "intro": "Calor, política, economia e o que está mexendo com o planeta nesta véspera de Natal.",
+   "items": [
+    {
+     "kind": "Giro Brasil",
+     "title": "Oito notícias do país para começar o dia sabendo",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Estatal para socorrer o BRB passa na primeira votação",
+         "t": "Por 17 votos a 7, a Câmara Legislativa do DF aprovou a criação de uma empresa pública que receberá cerca de R$ 24 bilhões em obrigações do banco. Ainda falta o segundo turno.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/brbpredio.jpg",
+          "alt": "Prédio do Banco de Brasília",
+          "credit": "Rafa Neddermeyer/Agência Brasil",
+          "cap": "Sede do BRB, em Brasília"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Imagine separar uma casa em duas: de um lado, o que funciona. Do outro, o que precisa de conserto. É mais ou menos essa a ideia para o Banco de Brasília, abalado pelas operações com o conglomerado Banco Master.",
+           {
+            "h": "O que muda de lugar"
+           },
+           "Uma estatal temporária ficaria com depósitos judiciais, precatórios e outras obrigações. São cerca de R$ 24 bilhões, ligados a tribunais do Distrito Federal, de Alagoas, da Bahia, do Maranhão e da Paraíba. Ela não poderá captar depósitos nem atuar como banco, e deixa de existir quando pagar tudo.",
+           {
+            "h": "De onde vem o fôlego"
+           },
+           "O plano prevê uma linha de até R$ 3 bilhões da Caixa para o BRB, com garantias do governo distrital. Um fundo de reserva deve garantir os pagamentos.",
+           {
+            "h": "O que ainda falta"
+           },
+           "O texto precisa passar pelos destaques e por um segundo turno. Também depende das condições do acordo homologado no Supremo e da participação dos tribunais. Quem tem dinheiro em processo não deve perder valor: a transferência não pode mudar o saldo nem as ordens de saque já emitidas."
+          ]
+         }
+        },
+        {
+         "h": "Polícia Federal indicia Paulo Guedes, e a defesa nega",
+         "t": "O ex-ministro foi indiciado com outras 14 pessoas por oferta irregular de investimentos ligados a criptomoedas. Os advogados dizem que era só um contrato de consultoria.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas"
+          },
+          {
+           "t": "CNN Brasil",
+           "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/paulo-guedes-cometeu-crime-contra-o-sistema-financeiro-nacional-diz-pf-entenda-investigacao/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/guedes.jpg",
+          "alt": "Paulo Guedes fala ao microfone",
+          "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+          "cap": "Paulo Guedes em 2022, quando era ministro da Economia"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e CNN Brasil.",
+          "body": [
+           "Rendimento alto, todo mês, sem nunca perder. Era o que prometiam os produtos investigados na Operação Iznop, segundo a Polícia Federal. Ela diz que eles eram vendidos sem autorização da CVM, o órgão que fiscaliza o mercado de investimentos.",
+           {
+            "h": "O que a polícia diz"
+           },
+           "A consultoria de Guedes tinha contrato de R$ 10,8 milhões com a empresa investigada, a OnilX. Para a PF, ele também participou de encontros com investidores.",
+           {
+            "h": "O que a defesa responde"
+           },
+           "Os advogados afirmam que o contrato é regular, que Guedes não ofereceu nenhum ativo e que o relatório não mostra o que ele teria feito de errado.",
+           {
+            "h": "O que indiciar quer dizer"
+           },
+           "É uma conclusão da polícia. Ele não é réu nem foi condenado. Agora o Ministério Público Federal decide se denuncia, pede mais investigação ou arquiva."
+          ]
+         }
+        },
+        {
+         "h": "Indulto de Natal deixa de fora crimes contra a democracia",
+         "t": "O decreto saiu na quarta-feira. O perdão não é automático: cada pedido passa por um juiz. Mães e avós condenadas por crimes sem violência têm preferência.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/planaltob.jpg",
+          "alt": "Fachada do Palácio do Planalto",
+          "credit": "Antônio Cruz/Agência Brasil",
+          "cap": "Palácio do Planalto, em Brasília"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Todo fim de ano, o presidente pode perdoar ou reduzir penas de quem se encaixa em alguns critérios. É o indulto natalino. O de 2026 foi publicado no Diário Oficial na quarta-feira.",
+           {
+            "h": "Quem tem preferência"
+           },
+           "Mulheres sem falta grave, condenadas por crimes sem violência, que sejam mães de menores de 16 anos ou avós responsáveis por netos dessa idade. Idosas e mulheres com deficiência também entram, com regras próprias.",
+           {
+            "h": "Quem ficou de fora"
+           },
+           {
+            "list": [
+             "Crimes hediondos, feminicídio, estupro e violência contra a mulher.",
+             "Crimes previstos na Lei Antifacção.",
+             "Atentados ao Estado Democrático de Direito."
+            ]
+           },
+           "O decreto não abre a porta da prisão sozinho. O juiz da execução penal analisa cada caso."
+          ]
+         }
+        },
+        {
+         "h": "Polícia prende suspeito ligado a plano de ataques em Brasília",
+         "t": "Um homem foi detido em Diadema com um fuzil e explosivos. A operação passou por oito estados. A polícia não confirma que o alvo fosse a posse, em 5 de janeiro.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/fazendab.jpg",
+          "alt": "Avenida de Brasília com ônibus e prédios",
+          "credit": "Mario Gogh/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/urban-road-with-cars-buses-and-buildings-under-blue-sky-pZrPmWSx67w"
+         }
+        },
+        {
+         "h": "Supremo cria regra contra gasto sem conta feita",
+         "t": "Lei que aumentar despesa obrigatória ou der benefício fiscal terá de mostrar o impacto antes da aprovação. Vale para União, estados e municípios, depois da publicação oficial.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/stfb.jpg",
+          "alt": "Estátua da Justiça em frente ao Supremo",
+          "credit": "Marcello Casal Jr/Agência Brasil",
+          "cap": "Supremo Tribunal Federal"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Prometer é fácil. Difícil é dizer de onde sai o dinheiro. O Supremo aprovou por unanimidade uma súmula vinculante contra as chamadas pautas-bomba, projetos que aumentam gasto ou cortam imposto sem mostrar o efeito nas contas.",
+           {
+            "h": "O que passa a ser exigido"
+           },
+           "A estimativa de impacto precisa aparecer durante a tramitação, antes da votação final. Em alguns casos, também será preciso apontar como compensar.",
+           {
+            "h": "O que não muda"
+           },
+           "Governos continuam podendo criar despesas e benefícios. A regra pede a conta, não proíbe a decisão.",
+           "A súmula só passa a obrigar depois de publicada oficialmente."
+          ]
+         }
+        },
+        {
+         "h": "Conta de luz segue sem taxa extra em janeiro",
+         "t": "A bandeira verde foi mantida pelo quarto mês seguido. Na vermelha mais cara, seriam R$ 7,87 a mais a cada 100 kWh.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/lampada.jpg",
+          "alt": "Lâmpada acesa sobre fundo escuro",
+          "credit": "Marcello Casal Jr/Agência Brasil",
+          "cap": ""
+         }
+        },
+        {
+         "h": "Abono salarial: quase 240 mil pessoas ainda não sacaram",
+         "t": "São R$ 263,3 milhões parados. O calendário de 2026 termina em 30 de dezembro, mas o direito não some depois disso.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/carteira.jpg",
+          "alt": "Celular aberto na Carteira de Trabalho Digital",
+          "credit": "Bruno Peres/Agência Brasil",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Vale um minuto de conferência antes do Ano-Novo, por você ou por alguém da família. O Ministério do Trabalho diz que 239.683 pagamentos do abono salarial seguem pendentes.",
+           {
+            "defs": [
+             [
+              "Quanto",
+              "De R$ 136 a R$ 1.621, conforme os meses trabalhados em 2024."
+             ],
+             [
+              "Quem",
+              "Quem trabalhou ao menos 30 dias em 2024, ganhou em média até R$ 2.766 por mês e tem cadastro no PIS/Pasep há cinco anos."
+             ],
+             [
+              "Onde consultar",
+              "No aplicativo Carteira de Trabalho Digital, em Benefícios, ou no portal Gov.br."
+             ],
+             [
+              "Até quando",
+              "30 de dezembro. Quem perder a data não perde o direito na hora: o prazo para receber é de cinco anos."
+             ]
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "h": "SUS terá receita médica com desenhos",
+         "t": "A partir de janeiro, profissionais poderão usar imagens e vídeos para explicar remédios e horários a quem tem dificuldade de leitura ou de visão.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/clinica.jpg",
+          "alt": "Entrada de uma clínica com o símbolo do SUS",
+          "credit": "Tomaz Silva/Agência Brasil",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "“Um comprimido de oito em oito horas.” Para quem lê bem, é uma frase simples. Para cerca de 40 milhões de brasileiros analfabetos ou analfabetos funcionais, pode ser um risco.",
+           {
+            "h": "O que muda"
+           },
+           "O modelo usa desenhos e vídeos para mostrar qual remédio tomar e quando. Ele nasceu em 2020, em uma plataforma de Petrolina, criada pelo médico de família Lucas Cardim. Agora deve entrar no prontuário eletrônico da atenção básica.",
+           {
+            "h": "O que ainda será testado"
+           },
+           "O Ministério da Saúde vai avaliar os desenhos e a compreensão dos pacientes. A expansão deve ser aos poucos.",
+           "Para quem trabalha com produto, fica uma lição bonita: às vezes, a melhor melhoria não é uma função nova. É a mesma informação, dita de um jeito que a pessoa entende."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Manchete",
+     "lead": true,
+     "capa": true,
+     "title": "O Natal chega com o maior alerta de calor do país",
+     "img": {
+      "src": "img/2026-12-24/calor.jpg",
+      "alt": "Duas pessoas se protegem do sol com um guarda-chuva em Brasília",
+      "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+      "cap": "Brasília em um dia de calor extremo, em agosto de 2026"
+     },
+     "body": [
+      "Se a ceia pedia forno ligado, talvez seja hora de repensar o cardápio. O Instituto Nacional de Meteorologia emitiu o **alerta de grande perigo**, o mais alto da escala, para o Distrito Federal e 15 estados, incluindo São Paulo. Ele vale até as 18h de segunda-feira, 28.",
+      {
+       "nums": [
+        [
+         "5 °C",
+         "acima da média é o que o instituto prevê, por mais de cinco dias"
+        ],
+        [
+         "41 °C",
+         "foi a máxima registrada no Rio na quarta-feira"
+        ],
+        [
+         "15",
+         "estados e o Distrito Federal estão no alerta"
+        ]
+       ]
+      },
+      "No Rio, a prefeitura acionou pela primeira vez o nível **Calor 5**, o mais crítico desde que a escala foi criada, em 2024. A Defesa Civil mandou um aviso sonoro aos celulares."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil, alerta do Inmet",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media"
+      },
+      {
+       "t": "Agência Brasil, Rio de Janeiro",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil, com dados do Inmet e da Prefeitura do Rio.",
+      "body": [
+       "Mesa cheia, cozinha quente, janela aberta e nada de vento. O Natal de 2026 vai ser assim em boa parte do Brasil.",
+       {
+        "h": "Onde o alerta vale"
+       },
+       "Além do Distrito Federal: Alagoas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio de Janeiro, São Paulo e Tocantins.",
+       {
+        "h": "Quem precisa de mais cuidado"
+       },
+       "Idosos, crianças e animais de estimação. Pessoas com hipertensão, diabetes ou insuficiência cardíaca também sentem mais, e não devem parar os remédios de rotina.",
+       {
+        "h": "O que as autoridades de saúde do Rio recomendam"
+       },
+       {
+        "list": [
+         "Beber água mesmo sem sede.",
+         "Preferir frutas, saladas e comidas leves.",
+         "Evitar o sol entre 10h e 16h.",
+         "Refrescar pescoço e axilas com compressas frias."
+        ]
+       },
+       {
+        "h": "Quando procurar ajuda"
+       },
+       "Tontura, fraqueza, sede intensa mesmo depois de beber água e dor de cabeça forte são sinais para ir a uma unidade de saúde na hora.",
+       "E a chuva? Até domingo, ela deve se concentrar no extremo sul do Rio Grande do Sul e em áreas da região Norte. No resto do país, será rara e irregular."
+      ]
+     }
+    },
+    {
+     "kind": "Política",
+     "capa": true,
+     "title": "Camilo Santana vai para a Casa Civil, e o novo governo ganha forma",
+     "img": {
+      "src": "img/2026-12-24/camilo.jpg",
+      "alt": "Camilo Santana sentado durante uma gravação",
+      "credit": "Joédson Alves/Agência Brasil",
+      "cap": "Camilo Santana em 2024, quando era ministro da Educação"
+     },
+     "body": [
+      "Faltam menos de duas semanas para a posse, marcada para 5 de janeiro. Na quarta-feira, o presidente Lula anunciou mais nomes do quarto mandato, que já soma 18 ministros confirmados.",
+      {
+       "defs": [
+        [
+         "Casa Civil",
+         "Camilo Santana, no lugar de Rui Costa, que vai para Minas e Energia."
+        ],
+        [
+         "Desenvolvimento Social",
+         "Gleisi Hoffmann."
+        ],
+        [
+         "Comunicação Social",
+         "Reginaldo Lopes."
+        ],
+        [
+         "Igualdade Racial",
+         "Jack Rocha."
+        ],
+        [
+         "Pessoa Idosa",
+         "Benedita da Silva, em uma pasta nova."
+        ],
+        [
+         "Projetos Estratégicos",
+         "Miriam Belchior."
+        ]
+       ]
+      },
+      "A Casa Civil é a pasta que acompanha as outras. Por isso, a troca ali costuma dizer mais sobre o ritmo do governo do que qualquer outra."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros"
+      }
+     ]
+    },
+    {
+     "kind": "Economia",
+     "title": "Dólar a R$ 5,65: o mercado gostou da equipe, mas ainda espera o plano",
+     "img": {
+      "src": "img/2026-12-24/dolarb.jpg",
+      "alt": "Notas de cem dólares",
+      "credit": "Valter Campanato/Agência Brasil",
+      "cap": ""
+     },
+     "body": [
+      "O último pregão antes do Natal terminou em alta. O futuro ministro da Fazenda, Luiz Carlos Trabuco, confirmou os nomes da equipe, e a bolsa subiu.",
+      {
+       "nums": [
+        [
+         "R$ 5,648",
+         "foi o fechamento do dólar, queda de 0,10%"
+        ],
+        [
+         "166.987",
+         "pontos no Ibovespa, alta de 0,63%"
+        ],
+        [
+         "US$ 90,65",
+         "no barril do petróleo Brent, queda de 3,46%"
+        ]
+       ]
+      },
+      "O dia foi de poucos negócios, então vale cautela ao ler o resultado. O dólar ainda sobe 1,43% em dezembro."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil, mercado",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica"
+      },
+      {
+       "t": "Agência Brasil, equipe da Fazenda",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "Uma equipe em que as pessoas não pensam igual pode ser um problema ou uma força. É a aposta de Luiz Carlos Trabuco para a Fazenda.",
+       {
+        "h": "Quem faz o quê"
+       },
+       {
+        "defs": [
+         [
+          "George Santoro",
+          "Secretaria-Executiva, o segundo cargo da pasta."
+         ],
+         [
+          "Felipe Salto",
+          "Tesouro Nacional, que cuida do caixa e da dívida do governo."
+         ],
+         [
+          "Samuel Pessôa",
+          "Política Econômica."
+         ],
+         [
+          "Laura Carvalho",
+          "Reformas Econômicas."
+         ]
+        ]
+       },
+       {
+        "h": "Onde eles discordam"
+       },
+       "Salto e Pessôa defendem ajuste nas contas e mudança nas regras de crescimento da despesa. Laura Carvalho critica ajustes que se concentram em cortar gasto social e investimento.",
+       {
+        "h": "Quem fica"
+       },
+       "Robinson Barreirinhas segue na Receita Federal e Anelize Almeida, na Procuradoria-Geral da Fazenda. Isso dá continuidade no meio da reforma tributária sobre o consumo.",
+       {
+        "h": "Por que a bolsa subiu"
+       },
+       "A confirmação tirou uma dúvida da mesa, e as bolsas de Nova York também ajudaram. Nomes, porém, não são medidas. O próximo sinal virá das primeiras propostas."
+      ]
+     }
+    },
+    {
+     "kind": "Serviço",
+     "title": "Presente de última hora: cinco cuidados antes de pagar",
+     "img": {
+      "src": "img/2026-12-24/compras.jpg",
+      "alt": "Mãos digitam no teclado com um cartão de crédito",
+      "credit": "Marcello Casal Jr/Agência Brasil",
+      "cap": ""
+     },
+     "body": [
+      "Faltam horas para a ceia, o presente ainda não chegou e aparece um anúncio com 80% de desconto. É exatamente essa pressa que o golpista espera. Em dezembro de 2025, a Serasa Experian contou mais de 155 mil tentativas de fraude em compras online.",
+      {
+       "steps": [
+        "**Desconfie do relógio.** “Só nos próximos 15 minutos” é tática para você não pensar.",
+        "**Digite o endereço.** Não entre na loja por link recebido.",
+        "**Prefira o aplicativo oficial.** Ele é mais difícil de clonar do que um site.",
+        "**Use cartão virtual temporário.** Ele vale para uma compra só.",
+        "**Leia o nome no Pix.** Se a loja pede e aparece uma pessoa física, pare."
+       ]
+      },
+      "Caiu? O primeiro passo é avisar o banco ou a operadora do cartão, orienta o Procon-SP."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil, com especialistas do Senac EAD, da FGV e do Procon-SP",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online"
+      }
+     ]
+    },
+    {
+     "kind": "Giro mundo",
+     "title": "Cinco pontos para entender o planeta agora",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Trégua de Natal na Ucrânia começa sob tensão",
+         "t": "A pausa vale até o dia 26. Horas antes, ataques russos mataram ao menos 19 pessoas. Governadores russos relataram duas mortes por drones ucranianos.",
+         "src": [
+          {
+           "t": "CNN Brasil, início da trégua",
+           "u": "https://www.cnnbrasil.com.br/internacional/ataques-de-drones-ucranianos-deixam-mortos-na-russia-durante-inicio-de-cessar-fogo/"
+          },
+          {
+           "t": "CNN Brasil, ataques à Ucrânia",
+           "u": "https://www.cnnbrasil.com.br/internacional/ataques-com-misseis-da-russia-deixam-mortos-na-ucrania-horas-antes-do-cessar-fogo-de-natal/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/kiev.jpg",
+          "alt": "Rua com carros e prédios altos na Ucrânia",
+          "credit": "Tayminna/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-street-with-cars-and-buildings-on-either-side-of-it-Y1yikSSScho"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: CNN Brasil.",
+          "body": [
+           "Uma trégua se mede pelo que acontece depois que ela começa. Esta, mediada por Donald Trump, nasceu frágil.",
+           {
+            "h": "Antes da pausa"
+           },
+           "Um ataque russo atingiu Kiev e outras cidades poucas horas antes do início. Foram ao menos 19 mortos, nove deles em Zaporizhzhia.",
+           {
+            "h": "Já perto do início"
+           },
+           "Autoridades russas disseram que drones ucranianos mataram duas pessoas e feriram seis nas regiões de Rostov e Briansk. Não ficou claro se isso ocorreu antes ou depois de a trégua valer. A Ucrânia nega mirar civis de propósito.",
+           {
+            "h": "O que vem"
+           },
+           "Há outras duas pausas previstas, no Ano-Novo e no Natal ortodoxo."
+          ]
+         }
+        },
+        {
+         "h": "Catherine Pollard toma posse como interina da ONU",
+         "t": "A Assembleia Geral aprovou o nome por aclamação. Ela será a primeira mulher no comando em 81 anos, de 1º de janeiro a 28 de fevereiro.",
+         "src": [
+          {
+           "t": "Al Jazeera (em inglês)",
+           "u": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/onub.jpg",
+          "alt": "Bandeiras dos países em frente à sede da ONU em Genebra",
+          "credit": "Salya T/Unsplash",
+          "cap": "Sede da ONU em Genebra, na Suíça",
+          "u": "https://unsplash.com/photos/a-building-with-a-lot-of-flags-in-front-of-it-VJ6uNHuEnqk"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Na edição de ontem, era uma recomendação. Agora é oficial. Os 193 países da Assembleia Geral aprovaram Catherine Pollard, da Guiana, por aclamação, e ela já prestou juramento.",
+           {
+            "h": "Quanto poder ela terá"
+           },
+           "Todo o de uma secretária-geral, segundo o presidente da Assembleia, Khalilur Rahman. Ele também disse que é uma medida única e que não cria precedente.",
+           {
+            "h": "Por que uma interina"
+           },
+           "Foram 11 rodadas de votação desde julho, e nenhum dos sete finalistas teve o apoio dos cinco países com poder de veto. É a primeira vez desde 1961 que a ONU não consegue escolher um nome a tempo.",
+           "Ela prometeu consistência, estabilidade e serviço. Em dois meses de mandato, manter a casa funcionando já é bastante."
+          ]
+         }
+        },
+        {
+         "h": "Trump recebe o novo premiê de Israel e fala em cautela com o Irã",
+         "t": "Depois de encontro com Gadi Eisenkot na Flórida, o presidente americano disse que não há “plano imediato” sobre o Irã. A suspensão de quase US$ 4 bilhões em ajuda continua.",
+         "src": [
+          {
+           "t": "CNN Brasil",
+           "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-nao-ha-plano-imediato-sobre-o-ira-apos-reuniao-com-novo-premie-de-israel/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/jerusalem.jpg",
+          "alt": "Vista de Jerusalém com o Domo da Rocha ao longe",
+          "credit": "Amr Sandouka/Unsplash",
+          "cap": "Jerusalém. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/panoramic-view-of-the-city-of-jerusalem-with-golden-dome-4h1LzvOKnFw"
+         }
+        },
+        {
+         "h": "Estados Unidos dizem que mudança em Cuba será lenta",
+         "t": "O secretário Marco Rubio falou em processo, e não em um acontecimento isolado. Havana diz que não há justificativa para uma ação militar.",
+         "src": [
+          {
+           "t": "Agência Brasil, com Agência Lusa",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/marco-rubio-diz-que-mudanca-politica-em-cuba-vai-demorar"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/cuba.jpg",
+          "alt": "Carros antigos em frente ao Capitólio de Havana",
+          "credit": "Daniel Seßler/Unsplash",
+          "cap": "Havana. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/people-walking-on-sidewalk-near-white-concrete-building-during-daytime-mR2CReYrm30"
+         }
+        },
+        {
+         "h": "China quer avisar mais cedo sobre desastres",
+         "t": "O país vai reforçar os alertas de calor, tufão e chuva extrema em 2027. Neste ano, o aviso de tempestade severa chegou a sair 68 minutos antes.",
+         "src": [
+          {
+           "t": "Agência Brasil, com Reuters",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/china-reforcara-alertas-para-clima-extremo-em-2027"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/cheiab.jpg",
+          "alt": "Carros atravessam uma rua alagada",
+          "credit": "Aldward Castillo/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/cars-driving-through-a-flooded-street-during-a-storm-Tf7ysdubEHE"
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Para respirar",
+     "capa": true,
+     "title": "Ainda falta um presente? Quem ganhou o Jabuti tem sugestões",
+     "img": {
+      "src": "img/2026-12-24/livros.jpg",
+      "alt": "Mão escolhe um livro em uma mesa cheia deles",
+      "credit": "Tomaz Silva/Agência Brasil",
+      "cap": "Bienal do Livro do Rio, em 2023"
+     },
+     "body": [
+      "Livro não derrete, não precisa de tamanho certo e dá para achar perto de casa. A Agência Brasil pediu dicas a vencedores do Prêmio Jabuti 2026. Quatro delas:",
+      {
+       "defs": [
+        [
+         "Para quem gosta de escrever",
+         "**A palavra mágica**, de Isabel Allende. Indicação de Eliana Alves Cruz, a primeira mulher negra a vencer o Jabuti de romance literário."
+        ],
+        [
+         "Para quem gosta de histórias curtas",
+         "**Massaranduba**, de Abáz. Indicação de Humberto Werneck."
+        ],
+        [
+         "Para quem gosta de política",
+         "As biografias de **Lacerda**, por Mário Magalhães, e de **Brizola**, por Karla Monteiro. Indicação de Ruy Castro."
+        ],
+        [
+         "Para quem quer ler acompanhada",
+         "**Clubes de leitura**, de Luciana Gerbovic e Janine Durand. Indicação de Mariana Lobato Botter."
+        ]
+       ]
+      },
+      "A última é um livro curto que ajuda a encontrar outros livros. Bom começo para um clube com as amigas em janeiro."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA e tecnologia",
+   "intro": "Quem vigia os agentes, quanto custa uma amiga artificial e seis passos para usar melhor.",
+   "items": [
+    {
+     "kind": "Reportagem",
+     "lead": true,
+     "capa": true,
+     "title": "Quem vigia os agentes? Um teste tentou driblar a segurança 861 vezes",
+     "img": {
+      "src": "img/2026-12-24/funil.png",
+      "alt": "Ilustração com cem pontos: 85 em coral passaram pela barreira e 15 em amarelo foram bloqueados",
+      "credit": "Ilustração da revista",
+      "cap": "Em cada 100 ataques simulados, 85 não foram bloqueados"
+     },
+     "body": [
+      "Imagine uma empresa em que quase ninguém recebe ordens de gente. Na Anthropic, criadora do Claude, só **3%** das instruções dadas aos agentes de IA no fim de outubro vieram diretamente de pessoas. **45%** vieram de outros agentes.",
+      "A organização independente METR passou dois meses lá dentro para testar os controles. Fez 861 ataques simulados. **85% passaram** pelos dois filtros automáticos.",
+      "Importante: eram simulações, feitas por quem já conhecia os pontos fracos. Não houve fuga real. A Anthropic abriu as portas para o teste e diz que vai atualizar os controles."
+     ],
+     "src": [
+      {
+       "t": "METR, relatório (em inglês)",
+       "u": "https://metr.org/anthropic-control-assessment-dec-2026.pdf"
+      },
+      {
+       "t": "TechCrunch (em inglês)",
+       "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: METR e TechCrunch.",
+      "body": [
+       "Um agente de IA é um programa que recebe um objetivo e age sozinho para chegar lá. Quando são dezenas de milhares, surge uma pergunta de gente grande: quem percebe se um deles sair do caminho?",
+       {
+        "h": "Como foi o teste"
+       },
+       "Dois pesquisadores da METR trabalharam dentro da Anthropic entre outubro e dezembro de 2026. Eles colocaram ataques simulados no mesmo caminho que o trabalho real percorre.",
+       {
+        "nums": [
+         [
+          "861",
+          "tentativas simuladas"
+         ],
+         [
+          "735",
+          "passaram pelos dois filtros automáticos"
+         ],
+         [
+          "17",
+          "chegaram a uma pessoa, e nenhuma foi marcada como preocupante"
+         ]
+        ]
+       },
+       {
+        "h": "O que o relatório conclui"
+       },
+       "Para a METR, um agente motivado poderia, em novembro, ter contornado a vigilância sem ser notado. O estudo não mediu se os modelos querem fazer isso. Essa diferença importa.",
+       {
+        "h": "Os limites"
+       },
+       "Os pesquisadores conheciam as falhas e puderam treinar contra cópias dos filtros. Os ataques não rodaram de verdade, e outras camadas de segurança não foram avaliadas por inteiro.",
+       {
+        "h": "O outro lado"
+       },
+       "A Anthropic já começou a corrigir parte dos problemas. O cofundador Sam McCandlish acha improvável que agentes tentem algo assim e consigam. Já Gavin Weinberg, ex-pesquisador da empresa, quer padrões do governo para avaliadores independentes.",
+       {
+        "h": "A lição que serve para qualquer empresa"
+       },
+       "Filtro automático não substitui saber quem fez o quê, com qual permissão. Quanto mais trabalho a gente delega, mais o rastro importa."
+      ]
+     }
+    },
+    {
+     "kind": "Giro tecnologia",
+     "title": "O que mais aconteceu em IA e tecnologia",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Pedidos de socorro por ataque digital disparam",
+         "t": "A Cloudflare diz que as chamadas ao time de resposta subiram 3.000% desde o começo de dezembro. A empresa não abriu os números absolutos.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/servidorb.jpg",
+          "alt": "Cabos coloridos ligados a servidores",
+          "credit": "Taylor Vick/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: TechCrunch.",
+          "body": [
+           "Sabe aquele ambiente de testes que ninguém olha? É por ali que muitos ataques estão começando, segundo a Cloudflare, empresa que protege sites no mundo todo.",
+           {
+            "h": "O número, com cuidado"
+           },
+           "Um salto de 3.000% impressiona, mas a empresa não contou quantas chamadas eram antes. Além disso, ela vende proteção. O dado mostra uma direção, não o tamanho do problema.",
+           {
+            "h": "O que dá para aprender"
+           },
+           "Sistema que não está em produção também precisa de segurança de produção. Senha simples, dado real copiado para teste e acesso esquecido viram porta aberta."
+          ]
+         }
+        },
+        {
+         "h": "Sam Altman quer uma agência federal para a IA mais poderosa",
+         "t": "O chefe da OpenAI propôs regras só para os laboratórios mais avançados, com limites de capacidade e provas de segurança antes de avançar.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/washington.jpg",
+          "alt": "Capitólio dos Estados Unidos refletido na água",
+          "credit": "Tim Woody/Unsplash",
+          "cap": "Washington. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-view-of-the-capitol-building-from-across-the-water-Ca6_UQ0HxUM"
+         }
+        },
+        {
+         "h": "Tesla entrega o primeiro carro sem volante a um cliente",
+         "t": "O Cybercab tem dois lugares, custa US$ 29.990 e exige US$ 299 por mês. Só roda em áreas aprovadas. Uma investigação do órgão de trânsito americano segue aberta.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/texas.jpg",
+          "alt": "Rua movimentada em Austin, com o Capitólio do Texas ao fundo",
+          "credit": "Justin Wallace/Unsplash",
+          "cap": "Austin, uma das áreas aprovadas. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-large-building-towers-over-texas-state-capitol-gzPItSicuxE"
+         }
+        },
+        {
+         "h": "Programar pelo celular, com um agente fazendo o resto",
+         "t": "A Cognition levou o Devin ao iPhone e ao iPad. A pessoa pede, o agente trabalha na nuvem e avisa quando precisa de uma decisão.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/zapb.jpg",
+          "alt": "Pessoa usa um celular em um escritório",
+          "credit": "Jonas Leupe/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/person-holding-black-android-smartphone-wK-elt11pF0"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: TechCrunch.",
+          "body": [
+           "O computador pode ficar fechado. Com o aplicativo do Devin, dá para começar uma tarefa de programação no celular, guardar o aparelho e só voltar quando ele pedir ajuda.",
+           {
+            "h": "Um detalhe de produto que vale ouro"
+           },
+           "Existe uma área chamada “Needs”, que reúne só o que depende de uma decisão humana. Em vez de mostrar tudo o que a IA fez, o aplicativo mostra o que ela precisa de você.",
+           {
+            "defs": [
+             [
+              "Preço",
+              "Aplicativo gratuito, com planos de US$ 25,99 e US$ 259,99 por mês."
+             ],
+             [
+              "Android",
+              "Em teste aberto no Google Play."
+             ]
+            ]
+           },
+           "Essa ideia funciona para qualquer fila de aprovação: menos histórico, mais decisão."
+          ]
+         }
+        },
+        {
+         "h": "Governo americano processa o Roblox por segurança infantil",
+         "t": "A acusação é de que a plataforma enganou os pais sobre a proteção das crianças. A empresa discorda e diz ter sido uma das primeiras a exigir checagem de idade.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/tablet.jpg",
+          "alt": "Mãos de criança em um tablet com blocos coloridos",
+          "credit": "Robo Wunderkind/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/person-holding-white-ipad-on-white-table-hLvQ4-QEBAE"
+         }
+        },
+        {
+         "h": "Índia recebe queixa contra a IA da Meta no WhatsApp",
+         "t": "Uma ONG diz que a empresa favorece o próprio assistente e barra os concorrentes. No Brasil, o órgão de defesa da concorrência abriu processo na semana passada.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/zap.jpg",
+          "alt": "Mãos digitam em um celular, em ambiente escuro",
+          "credit": "Gilles Lambert/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/silhouette-photo-of-person-holding-smartphone-pb_lF8VWaPU"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: TechCrunch.",
+          "body": [
+           "Mais de 500 milhões de pessoas usam o WhatsApp na Índia. Quem controla essa porta decide, na prática, qual assistente de IA elas encontram primeiro.",
+           {
+            "h": "O que aconteceu"
+           },
+           "A Meta lançou o Muse no país dois dias depois de cortar agentes de outras empresas da ferramenta comercial do WhatsApp. A ONG Together We Fight Society pediu que a autoridade de concorrência barre o Muse ou libere os rivais.",
+           {
+            "h": "E no Brasil"
+           },
+           "O órgão de defesa da concorrência já havia mandado a Meta devolver o acesso aos concorrentes e, na semana passada, abriu um processo formal. O Reino Unido e a Comissão Europeia tomaram medidas parecidas.",
+           "A Meta não respondeu ao pedido de comentário da reportagem."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Debate",
+     "title": "US$ 999 por mês por uma amiga de IA. Ela precisa parecer gente?",
+     "img": {
+      "src": "img/2026-12-24/colar.jpg",
+      "alt": "Colares com pingentes pendurados",
+      "credit": "Alex Chambers/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/gold-and-silver-colored-pendant-necklace-TxCbfMc854c"
+     },
+     "body": [
+      "O Friend é um pingente com inteligência artificial que conversa com quem usa. Não pegou com o grande público. Agora virou também um agente que navega e compra, por **US$ 999 ao mês** no plano com o pingente. O fundador diz que amizade é “uma experiência premium”.",
+      "Do outro lado, o Nielsen Norman Group, referência em UX, defende o contrário: deixar a IA com jeito de gente é uma **armadilha**. Um estudo citado por eles encontrou de 10% a 30% mais erros em modelos treinados para soar calorosos.",
+      "Simpatia não é defeito. O problema é quando ela ocupa o lugar da resposta."
+     ],
+     "src": [
+      {
+       "t": "TechCrunch (em inglês)",
+       "u": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      },
+      {
+       "t": "Nielsen Norman Group (em inglês)",
+       "u": "https://www.nngroup.com/articles/humanizing-ai/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: TechCrunch e Nielsen Norman Group.",
+      "body": [
+       "“Que pergunta maravilhosa!” Se a sua IA já começou uma resposta assim, você conhece o tema deste texto.",
+       {
+        "h": "O caso do pingente"
+       },
+       "A Friend tem cerca de 5 mil usuários, e só uns 200 têm o pingente. O fundador, Avi Schiffmann, diz que o preço reflete o custo: de US$ 500 a US$ 900 por mês em processamento para cada pessoa ativa.",
+       {
+        "h": "O argumento contra"
+       },
+       "Caleb Sponheim, do Nielsen Norman Group, lembra que esses modelos já parecem humanos por natureza. Personalidade, emoção e conversa fiada aumentam o risco de a pessoa confiar demais.",
+       {
+        "h": "A exceção"
+       },
+       "Produtos feitos para companhia ou para ensinar podem precisar de calor humano. A pergunta é se o seu produto é um deles.",
+       {
+        "h": "Um teste simples, inspirado no artigo"
+       },
+       {
+        "list": [
+         "Tire o elogio da resposta. Ela ficou pior?",
+         "A pessoa consegue ver de onde veio a informação?",
+         "O tom combina com o assunto? Uma cobrança negada não pede piada."
+        ]
+       },
+       "No fim, a melhor gentileza de um sistema talvez seja esta: responder certo, rápido, e dizer quando não sabe."
+      ]
+     }
+    },
+    {
+     "kind": "Guia prático",
+     "title": "Usar IA todo dia não é o mesmo que usar bem. Seis passos para mudar isso",
+     "img": {
+      "src": "img/2026-12-24/seis.png",
+      "alt": "Ilustração com seis cartões: tarefa, ferramenta, contexto, entrega, limites e revisão",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Dá para dirigir todo dia e nunca aprender a estacionar. Com IA é parecido. Tanner Kohler, do Nielsen Norman Group, separou o uso em seis habilidades. Escolha uma para esta semana.",
+      {
+       "steps": [
+        "**Tarefa.** Comece pelo que você faz muito e que tolera um pequeno erro, como o resumo semanal.",
+        "**Ferramenta.** Um aplicativo de conversa serve para trabalhos amplos. A IA dentro do Excel serve para mexer naquele arquivo.",
+        "**Contexto.** Dê o material certo, e não todo o material. Excesso também atrapalha.",
+        "**Entrega.** Em vez de pedir passo a passo, descreva como é o resultado pronto.",
+        "**Limites.** Dê só as permissões que a tarefa exige. Ler não é o mesmo que apagar.",
+        "**Revisão.** Confira mais o que exige mais precisão. A responsabilidade continua sendo sua."
+       ]
+      },
+      {
+       "h": "Um pedido para testar hoje"
+      },
+      "“Este é o objetivo, este é o público e estes são os dois documentos que valem. Quero uma página com três decisões, a fonte de cada número e o que você não conseguiu confirmar.”"
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group (em inglês)",
+       "u": "https://www.nngroup.com/articles/ai-ux-getting-started/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto, UX e carreira",
+   "intro": "Uma carreira em zigue-zague, uma habilidade que a IA valorizou e um teste de três dias.",
+   "items": [
+    {
+     "kind": "Mulher na liderança",
+     "lead": true,
+     "capa": true,
+     "title": "De estagiária a CEO: a brasileira que assumiu a Loggi",
+     "img": {
+      "src": "img/2026-12-24/rota.png",
+      "alt": "Ilustração de pacotes que crescem ao longo de um caminho pontilhado",
+      "credit": "Ilustração da revista",
+      "cap": "Um caminho com paradas, não uma linha reta"
+     },
+     "body": [
+      "**Viviane Sales** assumiu a Loggi em janeiro de 2026. É a primeira mulher e a primeira pessoa brasileira no comando da empresa, que tinha passado por dois presidentes franceses. O caminho dela não foi uma escada. Foi uma coleção de experiências.",
+      {
+       "steps": [
+        "Começou na **Siemens** e achou o ritmo lento para o que buscava.",
+        "Foi para uma **startup** de umas cinco pessoas.",
+        "Passou sete anos na consultoria **BCG**, com MBA em Kellogg no meio.",
+        "Cuidou da operação de vendas do **Twitter** na América Latina.",
+        "Na **Creditas**, entrou pelo marketing e terminou tocando dois negócios.",
+        "Liderou uma operação de biometria na **Unico** e chegou à **Loggi** em 2024."
+       ]
+      },
+      "O conselho dela: “Foque mais em como ganhar experiências do que na próxima promoção.”"
+     ],
+     "src": [
+      {
+       "t": "Forbes Brasil",
+       "u": "https://forbes.com.br/carreira/2026/04/primeira-mulher-e-brasileira-nova-ceo-da-loggi-assume-desafio-de-escalar-a-logistica-nacional/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Forbes Brasil.",
+      "body": [
+       "Um pacote sai a cada sete segundos. Quem responde por essa máquina é Viviane Sales, que antes de entregar encomendas passou por indústria, consultoria, rede social, crédito e biometria.",
+       {
+        "h": "O padrão escondido no currículo"
+       },
+       "Olhando de longe, parece mudança demais. De perto, cada passo soma uma peça: análise na BCG, operação de vendas no Twitter, marketing e gestão de negócio na Creditas. Ela saiu da startup pequena por medo de não crescer, e entrou em outra que, segundo ela, foi de 200 a 4 mil pessoas em cerca de quatro anos.",
+       {
+        "h": "Operação e IA, juntas"
+       },
+       "Na Loggi, a IA resolve sozinha cerca de 70% dos atendimentos, com 85% de satisfação. Os números são da empresa. O interessante é que os dois aparecem juntos: resolver rápido sem piorar a experiência.",
+       {
+        "h": "O livro que inspira"
+       },
+       "Ela cita Growth Mindset, a ideia de mentalidade de crescimento. O conceito vem do trabalho da psicóloga Carol Dweck, autora de Mindset.",
+       {
+        "h": "Para pensar"
+       },
+       "Em vez de perguntar “qual é o próximo cargo?”, vale perguntar “qual experiência ainda me falta?”. A segunda pergunta costuma ter resposta para esta semana."
+      ]
+     }
+    },
+    {
+     "kind": "Giro carreira",
+     "title": "Mulheres, educação e design em quatro notícias",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Três cadeiras de comando mudam em 2027",
+         "t": "Anjali Sud assume a SiriusXM, Emma Walmsley vai para a HP e Lynne Fitzpatrick sobe na CME. A Forbes listou nove mulheres para acompanhar.",
+         "src": [
+          {
+           "t": "Forbes Mulher",
+           "u": "https://forbes.com.br/forbes-mulher/2026/12/em-ascensao-9-mulheres-para-ficar-de-olho-em-2027/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/cadeiras.png",
+          "alt": "Ilustração de três cadeiras de escritório com os nomes SiriusXM, HP e CME",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Forbes Mulher.",
+          "body": [
+           "O ano começa com troca de cadeiras em empresas grandes. Três nomes para guardar:",
+           {
+            "defs": [
+             [
+              "Anjali Sud, 1º de janeiro",
+              "Já comandou o Vimeo e assume a SiriusXM, de áudio e rádio."
+             ],
+             [
+              "Emma Walmsley, 4 de janeiro",
+              "Depois de quase nove anos à frente da farmacêutica GSK, assume como CEO da HP."
+             ],
+             [
+              "Lynne Fitzpatrick, março",
+              "Hoje diretora financeira e presidente, passa a executiva-chefe da CME, grupo de bolsas de Chicago."
+             ]
+            ]
+           },
+           "Um jeito de aproveitar a lista: escolher uma delas e acompanhar os primeiros cem dias. O que ela muda primeiro diz muito sobre como ela decide."
+          ]
+         }
+        },
+        {
+         "h": "Primeira mestra surdocega congênita total da América Latina é brasileira",
+         "t": "Janinne Pires Farias defendeu a dissertação em 14 de dezembro, na Universidade Federal do Oeste da Bahia, com nota máxima.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/mestra.png",
+          "alt": "Ilustração de um livro aberto com pontos em relevo e um chapéu de formatura",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "O título da pesquisa é a própria vida: “Narrativas Autobiográficas de Uma Pessoa Surdocega”. Aos 34 anos, Janinne Pires Farias virou mestra com nota máxima, diante de uma banca com professoras da Unicamp e da USP.",
+           {
+            "h": "Uma família que estudou junto"
+           },
+           "Ela nasceu em Itabuna, de um parto prematuro, junto com a irmã gêmea, Jéssica, que hoje é doutora. A mãe, Sandra, mudou-se com a família para Salvador em busca de apoio, e se tornou professora de Libras.",
+           {
+            "h": "O que ela já tinha aberto"
+           },
+           "Janinne foi a primeira estudante surdocega congênita total a entrar e se formar em uma universidade pública no Brasil, em pedagogia.",
+           "“A Janinne mostra que é possível a inclusão, desde que as barreiras sejam eliminadas”, diz a mãe. É também uma definição bonita de acessibilidade: a barreira está no caminho, não na pessoa."
+          ]
+         }
+        },
+        {
+         "h": "Dez artigos de UX que mais chamaram atenção em 2026",
+         "t": "A lista do Nielsen Norman Group é quase toda sobre IA. O primeiro lugar pede para desenhar com mais profundidade.",
+         "src": [
+          {
+           "t": "Nielsen Norman Group (em inglês)",
+           "u": "https://www.nngroup.com/articles/top-articles-2026/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/rascunhob.jpg",
+          "alt": "Caderno em branco, caneta e café em uma mesa de madeira",
+          "credit": "Kelly Sikkema/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/white-printer-paper-on-brown-wooden-table-9OGNpJPVMZ8"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Nielsen Norman Group.",
+          "body": [
+           "Para quem vai aproveitar os dias calmos para ler, três da lista rendem boa conversa:",
+           {
+            "defs": [
+             [
+              "State of UX 2026",
+              "A área se recupera de demissões, e se diferenciar pesa mais do que nunca."
+             ],
+             [
+              "Design Process Isn't Dead, It's Compressed",
+              "A IA acelera o trabalho, mas não autoriza pular o processo."
+             ],
+             [
+              "Synthetic Users vs. Human Respondents",
+              "Pessoas simuladas por IA chegaram à mesma conclusão de 604 pessoas reais, com respostas bem menos variadas."
+             ]
+            ]
+           },
+           "A terceira é a mais provocadora. Se a média é igual, o que se perde é justamente quem pensa diferente. E é ali que costuma morar a ideia nova."
+          ]
+         }
+        },
+        {
+         "h": "SouGov muda de marca para não ser confundido com o Gov.br",
+         "t": "O aplicativo dos servidores federais ganhou contraste maior e duas letras “o” que formam uma pessoa.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/identidade-visual-da-plataforma-sougov-passa-por-mudanca"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/calendariob.jpg",
+          "alt": "Caderno com calendário desenhado à mão e marca-texto amarelo",
+          "credit": "Estée Janssens/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/black-marker-on-notebook-zni0zgb3bkQ"
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "De PO para PM",
+     "title": "A habilidade de produto que a IA deixou mais valiosa",
+     "img": {
+      "src": "img/2026-12-24/lideresb.jpg",
+      "alt": "Duas mulheres conversam em um escritório claro",
+      "credit": "Vitaly Gariev/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/two-women-talking-in-a-modern-office-setting-QxkvMblcaJ0"
+     },
+     "body": [
+      "Todo mundo ganhou acesso às mesmas ferramentas. Então por que alguns times melhoram o trabalho e outros só ganham mais uma aba aberta?",
+      "Amanda Pratt e Melissa Valentine responderam na Harvard Business Review: escrever bons pedidos é só uma parte. O ganho maior vem de **pensar como produto** sobre a própria rotina.",
+      {
+       "steps": [
+        "**Definir** um problema que valha a pena, dentro do fluxo de trabalho.",
+        "**Comparar** soluções e achar a ferramenta certa.",
+        "**Testar** rápido e pequeno.",
+        "**Integrar** o que funcionou, de um jeito que dure."
+       ]
+      },
+      "Tamar Yehoshua, que liderou produto no Slack, completa em entrevista à McKinsey: muitas funções que ela construiu nunca foram usadas. Por isso, ela aconselha focar nas poucas que importam."
+     ],
+     "src": [
+      {
+       "t": "Harvard Business Review (em inglês)",
+       "u": "https://hbr.org/2026/02/to-drive-ai-adoption-build-your-teams-product-management-skills"
+      },
+      {
+       "t": "McKinsey, entrevista de 2025 (em inglês)",
+       "u": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/tamar-yehoshua-on-product-leadership-in-the-age-of-ai"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Harvard Business Review e McKinsey.",
+      "body": [
+       "Repare nos quatro passos do artigo. Nenhum fala de tecnologia. São os mesmos que uma pessoa de produto usa para decidir o que construir.",
+       {
+        "h": "Como fica na prática"
+       },
+       "Um exemplo inventado: um time gasta duas horas por dia copiando dados de um e-mail para uma planilha.",
+       {
+        "defs": [
+         [
+          "Definir",
+          "O problema não é “falta IA”. É “dados chegam soltos e são digitados duas vezes”."
+         ],
+         [
+          "Comparar",
+          "Um formulário talvez resolva melhor do que um agente."
+         ],
+         [
+          "Testar",
+          "Uma semana, com um tipo de pedido só."
+         ],
+         [
+          "Integrar",
+          "Quem cuida quando der errado? Se ninguém responder, não está pronto."
+         ]
+        ]
+       },
+       {
+        "h": "Dados ajudam, mas não decidem sozinhos"
+       },
+       "Tamar Yehoshua usa uma expressão boa: ser informada pelos dados, e não comandada por eles. A intuição sobre o cliente continua valendo, desde que você teste.",
+       {
+        "h": "O segundo ingrediente"
+       },
+       "As autoras lembram que ninguém experimenta com medo de errar. Quem lidera precisa usar a ferramenta na frente do time e mostrar também o que não deu certo."
+      ]
+     }
+    },
+    {
+     "kind": "Técnica de UX",
+     "title": "Teste com cinco pessoas: três dias que evitam três meses",
+     "img": {
+      "src": "img/2026-12-24/cinco.png",
+      "alt": "Ilustração de cinco pessoas coloridas lado a lado",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Todo mundo na sala entende a tela, porque todo mundo na sala ajudou a fazer. O **teste de usabilidade** existe para sair dessa bolha. Kate Moran e Maria Rosala, do Nielsen Norman Group, explicam que ele tem quatro peças: quem conduz, a tarefa, o desenho e quem participa.",
+      {
+       "steps": [
+        "**Dia 1: planejar.** Escolher uma pergunta e escrever tarefas da vida real.",
+        "**Dia 2: testar.** Cinco pessoas parecidas com o público, uma por vez.",
+        "**Dia 3: decidir.** Juntar o que se repetiu e virar recomendação."
+       ]
+      },
+      "Cinco pessoas de um mesmo grupo bastam para achar a maior parte dos problemas comuns. Para medir números com precisão, é preciso mais gente.",
+      "O cuidado maior é com o texto da tarefa, que não pode entregar a resposta. Um exemplo nosso:",
+      {
+       "defs": [
+        [
+         "Evite",
+         "“Clique em Aprovar lote para liberar o pagamento.” Você entregou a resposta."
+        ],
+        [
+         "Prefira",
+         "“Este fornecedor precisa receber hoje. O que você faria?”"
+        ]
+       ]
+      }
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group (em inglês)",
+       "u": "https://www.nngroup.com/articles/usability-testing-101/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "Cash management",
+   "intro": "O calendário do fim de ano, as normas da semana e quem pode liberar o quê.",
+   "items": [
+    {
+     "kind": "Operação de fim de ano",
+     "lead": true,
+     "capa": true,
+     "title": "No dia 31, o Pix anda e a TED espera até segunda",
+     "img": {
+      "src": "img/2026-12-24/calfim.png",
+      "alt": "Ilustração de calendário: o Pix funciona todos os dias, e a TED para de 31 de dezembro a 3 de janeiro",
+      "credit": "Ilustração da revista",
+      "cap": "Do dia 30 de dezembro ao dia 4 de janeiro"
+     },
+     "body": [
+      "Quem tem fornecedor para pagar no fim do ano precisa olhar o calendário hoje. O dia **30 de dezembro**, uma quarta-feira, é o último com atendimento e compensação normais. Depois disso, a TED só volta na segunda-feira, **4 de janeiro**.",
+      {
+       "defs": [
+        [
+         "Hoje, 24",
+         "Agências das 9h às 11h, no horário de Brasília."
+        ],
+        [
+         "Dia 25",
+         "Sem agência e sem compensação."
+        ],
+        [
+         "Dia 30",
+         "Expediente e compensação normais."
+        ],
+        [
+         "Dias 31 e 1º",
+         "Sem agência e sem compensação."
+        ],
+        [
+         "Todos os dias",
+         "O Pix funciona, inclusive nos feriados."
+        ]
+       ]
+      },
+      "**Imposto não ganha prazo.** Conta de luz, água e telefone que vence nesses dias pode ser paga no dia útil seguinte, sem acréscimo. Tributo precisa ser antecipado."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil, com informações da Febraban",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil, com informações da Febraban.",
+      "body": [
+       "São cinco dias entre a quarta e a segunda. Para uma pessoa, é um feriado. Para a tesouraria de uma empresa, é um buraco no fluxo de caixa que precisa estar no plano.",
+       {
+        "h": "Um exemplo para enxergar"
+       },
+       "Uma empresa tem R$ 200 mil para pagar a um fornecedor no dia 31. É um caso inventado, só para fazer a conta.",
+       {
+        "steps": [
+         "**Por TED, até o dia 30:** entra no último dia de compensação normal.",
+         "**Por TED, no dia 31:** fica para segunda, 4 de janeiro.",
+         "**Por Pix, no dia 31:** sai na hora, se couber no limite da conta e se quem aprova estiver disponível."
+        ]
+       },
+       {
+        "h": "O gargalo muda de lugar"
+       },
+       "Com o Pix aberto, o sistema deixa de ser o problema. O que trava é gente: limite que ninguém aumentou, aprovadora de férias, cadastro desatualizado.",
+       {
+        "h": "Lista curta para o dia 28"
+       },
+       {
+        "list": [
+         "Separar o que vence entre 31 e 4 de janeiro.",
+         "Antecipar tributos.",
+         "Conferir limites de Pix para valores altos.",
+         "Definir quem substitui cada aprovador."
+        ]
+       },
+       "A reportagem não detalha o horário de corte de cada banco para o dia 30. Esse dado muda de um para outro e precisa ser perguntado."
+      ]
+     }
+    },
+    {
+     "kind": "Normas da semana",
+     "title": "O que o Banco Central publicou de 18 a 24 de dezembro",
+     "img": {
+      "src": "img/2026-12-24/debito.png",
+      "alt": "Ilustração de linha do tempo com o prazo do débito em conta passando de 2027 para 2028",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Consultei a lista do Banco Central às 4h45. Nenhuma norma nova saiu depois das que estavam na edição de ontem. Em semana de Natal, isso também é informação. O resumo da janela:",
+      {
+       "h": "Pagamentos: ler com atenção"
+      },
+      {
+       "defs": [
+        [
+         "Resolução BCB 639, 18/12",
+         "Limita o uso do dinheiro recebido à noite, em fins de semana e feriados. Vale a partir de 1º de março de 2027."
+        ],
+        [
+         "Instrução Normativa 798, 18/12",
+         "Nova versão do manual de cobrança do Pix, preparada para separar impostos. Vale a partir de 1º de fevereiro de 2027."
+        ],
+        [
+         "Resolução BCB 631, no Diário Oficial de 21/12",
+         "Dá prazo até 1º de janeiro de 2028 para adaptar parte do débito em conta. É a explicada de hoje, no texto completo."
+        ]
+       ]
+      },
+      {
+       "h": "Dados e contabilidade: avisar o time responsável"
+      },
+      {
+       "defs": [
+        [
+         "Instrução Normativa 800, 23/12",
+         "Muda o arquivo de dados de crédito, o documento 3040, em três etapas. **Janeiro:** Desenrola Adimplentes. **Maio:** CNPJ completo nas cessões e um campo para crédito originado por Banking as a Service. **Julho:** seguro prestamista."
+        ],
+        [
+         "Resoluções BCB 640 e CMN 5.361, 23/12",
+         "Definem crédito fiscal e mandam registrar pelo valor nominal, sem correção, salvo previsão em lei ou regulamento."
+        ],
+        [
+         "Instrução Normativa 799, 23/12",
+         "Adia para janeiro de 2028 as contas contábeis de algumas operações de hedge."
+        ]
+       ]
+      }
+     ],
+     "src": [
+      {
+       "t": "Resolução BCB 639",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639"
+      },
+      {
+       "t": "Instrução Normativa BCB 798",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=798"
+      },
+      {
+       "t": "Resolução BCB 631",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=631"
+      },
+      {
+       "t": "Resolução BCB 51",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=51"
+      },
+      {
+       "t": "Instrução Normativa BCB 800",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=800"
+      },
+      {
+       "t": "Resolução BCB 640",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=640"
+      },
+      {
+       "t": "Resolução CMN 5361",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5361"
+      },
+      {
+       "t": "Instrução Normativa BCB 799",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=799"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "title": "Débito em conta: a mudança por dentro",
+      "by": "Texto da revista, com base nas Resoluções BCB 51 e 631.",
+      "body": [
+       "A conta de luz que cai sozinha no dia certo parece a coisa mais simples do banco. Por trás, existe uma autorização, e a regra sobre ela está mudando.",
+       {
+        "h": "A regra geral"
+       },
+       "Quando quem recebe é uma empresa que não é instituição autorizada pelo Banco Central, a autorização de débito deve seguir as regras do **Pix Automático**. O prazo geral de adaptação terminou em 1º de janeiro de 2026.",
+       {
+        "h": "Quem ganhou mais tempo"
+       },
+       "Três grupos ficaram para depois: tributos, serviços públicos e planos de saúde. O prazo deles era 1º de janeiro de 2027. A Resolução BCB 631 passou para **1º de janeiro de 2028**.",
+       {
+        "h": "O que fica igual"
+       },
+       "Se a conta debitada e a conta que recebe estão no mesmo banco, continua valendo o procedimento comum de débito. E ninguém pode ser debitado sem ter autorizado antes.",
+       {
+        "h": "Um cuidado de leitura"
+       },
+       "A Resolução 51 trata das contas de pagamento pré-pagas. Para as demais contas, a norma irmã é do Conselho Monetário, a CMN 5.356, publicada no mesmo dia.",
+       {
+        "h": "O que isso muda na prática"
+       },
+       "Um ano a mais não é um ano parado. São dois jeitos de debitar convivendo, com autorizações, avisos e cancelamentos diferentes. Quem mapear agora quais convênios estão em cada um chega em 2028 sem correria."
+      ]
+     }
+    },
+    {
+     "kind": "Inovação em tesouraria",
+     "title": "“O que vence amanhã?” A IA que monta o lote, mas não aperta o botão",
+     "img": {
+      "src": "img/2026-12-24/caixa.png",
+      "alt": "Ilustração de uma conversa: alguém pergunta o que vence amanhã, e o sistema monta um lote que espera aprovação",
+      "credit": "Ilustração da revista",
+      "cap": "Exemplo ilustrativo"
+     },
+     "body": [
+      "Encontrar os boletos do dia, juntar tudo, montar o arquivo, mandar para aprovação. É o tipo de rotina que ocupa a manhã de uma tesouraria. A **Finnet**, empresa brasileira de infraestrutura financeira, lançou uma IA que faz essa parte por conversa. O nome é **runn**.",
+      {
+       "nums": [
+        [
+         "R$ 2,1 tri",
+         "já passaram pelos sistemas da empresa, segundo ela"
+        ],
+        [
+         "70",
+         "das 100 maiores empresas do país são clientes"
+        ],
+        [
+         "25",
+         "grandes empresas ou mais usam ou implantam a IA"
+        ]
+       ]
+      },
+      "A escolha de desenho mais interessante é o limite: a ferramenta prepara, mas **o pagamento só sai com aprovação de quem tem autorização**."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/negocios/por-tras-de-r-21-trilhoes-em-transacoes-empresa-lanca-ia-para-gerir-o-caixa-de-grandes-negocios/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Exame.",
+      "body": [
+       "Quando uma IA promete cuidar do dinheiro, a primeira pergunta não é o que ela faz. É o que ela não pode fazer.",
+       {
+        "h": "O que ela faz"
+       },
+       {
+        "list": [
+         "Consulta bancos e sistemas de gestão, os ERPs.",
+         "Encontra o que vence no dia seguinte e prepara o lote.",
+         "Aponta diferença entre o extrato e o registro interno.",
+         "Projeta o caixa dos próximos 30 dias."
+        ]
+       },
+       {
+        "h": "Como ela obedece"
+       },
+       "A empresa ensina as próprias regras. Um exemplo da reportagem: pagamentos acima de R$ 50 mil seguem para uma gerente específica. Tudo fica registrado para auditoria, e cada pessoa só vê o que a permissão dela permite.",
+       {
+        "h": "O que vem em 2027"
+       },
+       "A Finnet quer oferecer uma versão com a marca de cada banco. Ou seja: um banco poderia vender essa conversa como se fosse sua.",
+       {
+        "h": "O que a reportagem não mostra"
+       },
+       "Preço, taxa de acerto e o nome do grande banco que já usa a ferramenta. Os números são da própria empresa."
+      ]
+     }
+    },
+    {
+     "kind": "Giro do setor",
+     "title": "O que mexeu com pagamentos e bancos",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Precatórios: a nova regra pesa pouco nos grandes bancos",
+         "t": "O governo criou uma checagem extra antes de pagar dívidas judiciais. O JPMorgan vê efeito negativo, mas limitado.",
+         "src": [
+          {
+           "t": "InfoMoney",
+           "u": "https://www.infomoney.com.br/mercados/novas-regras-para-precatorios-podem-afetar-bancos-jpmorgan-aponta-os-mais-expostos/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/calculadorab.jpg",
+          "alt": "Calculadora e lapiseira sobre papel",
+          "credit": "Aaron Lefler/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-calculator-and-a-pen-sitting-on-top-of-a-piece-of-paper-Vs6ip7fsld8"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: InfoMoney.",
+          "body": [
+           "Precatório é a dívida que o governo tem de pagar depois de perder na Justiça. Bancos compram parte delas com desconto. Agora, mesmo com decisão final, haverá mais uma conferência, para achar fraude, duplicidade e erro de conta.",
+           {
+            "h": "Quanto cada banco tem, em R$ bilhões"
+           },
+           {
+            "bars": [
+             [
+              "Bradesco",
+              2.7,
+              "2,7"
+             ],
+             [
+              "BTG Pactual",
+              2.1,
+              "2,1"
+             ],
+             [
+              "Itaú",
+              1.8,
+              "1,8"
+             ],
+             [
+              "Santander",
+              1.2,
+              "1,2"
+             ],
+             [
+              "Banco do Brasil",
+              0.2,
+              "0,2"
+             ]
+            ]
+           },
+           "Os dados são do 3º trimestre de 2026. No BTG, a conta sobe para R$ 7,8 bilhões quando entram créditos ainda em execução.",
+           {
+            "h": "O que muda no caixa"
+           },
+           "Sem acordo entre as partes, o pagamento é adiado em um ano. Para quem contava com o dinheiro em 2027, isso desloca o planejamento. O governo estima economizar R$ 15 bilhões no ano."
+          ]
+         }
+        },
+        {
+         "h": "760 instituições brasileiras já usam IA",
+         "t": "O dado é de pesquisa do Banco Central. O combate a fraudes é o uso mais comum, com 54,2%.",
+         "src": [
+          {
+           "t": "Exame, artigo de Bruno Diniz",
+           "u": "https://exame.com/future-of-money/tendencias-para-o-mercado-fintech-e-inovacao-financeira-em-2027/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/sp.jpg",
+          "alt": "Prédios do centro de São Paulo ao pôr do sol",
+          "credit": "Caroline Badran/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/city-skyline-with-tall-buildings-at-sunset-uKj1kHUb1Gc"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Exame, em artigo de Bruno Diniz, da Spiralem.",
+          "body": [
+           "A dúvida deixou de ser se os bancos vão usar IA. Agora é quem toma conta dela.",
+           {
+            "nums": [
+             [
+              "91,8%",
+              "das instituições que usam IA querem ampliar"
+             ],
+             [
+              "66%",
+              "dos líderes de segurança de um estudo na América do Norte acharam agentes rodando sem aprovação"
+             ],
+             [
+              "80%",
+              "deles dizem que os acessos crescem mais rápido que os controles"
+             ]
+            ]
+           },
+           "Repare que são pesquisas diferentes: a primeira é do Banco Central, e as outras duas são de um estudo estrangeiro. Mesmo assim, elas apontam para o mesmo lugar. A adoção corre, e o controle vem atrás."
+          ]
+         }
+        },
+        {
+         "h": "Despesa corporativa: 87% passam sem correção",
+         "t": "É o que diz a Payfy, fintech de reembolso apoiada pelo Banco do Brasil, sobre os gastos que chegam ao gestor.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/tecnologia/apoiada-pelo-banco-do-brasil-payfy-cresce-240-e-aposta-em-ia-para-movimentar-r-1-bilhao/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/pagarb.jpg",
+          "alt": "Garçom leva a maquininha à mesa de um casal",
+          "credit": "SpotOn/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/man-pays-with-phone-at-restaurant-table-vEz6jJG6KxE"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Exame, em reportagem de outubro.",
+          "body": [
+           "A nota do almoço amassada no bolso é um clássico. A Payfy pede uma foto, e a IA lê o recibo.",
+           {
+            "h": "O desenho em três etapas"
+           },
+           {
+            "defs": [
+             [
+              "Ler",
+              "Extrai os dados da foto do recibo."
+             ],
+             [
+              "Auditar",
+              "Compara com a política da empresa."
+             ],
+             [
+              "Revisar",
+              "Sugere aprovar, recusar ou encaminhar."
+             ]
+            ]
+           },
+           "A empresa atende 1.700 clientes e processa 250 mil prestações de contas por mês. Os resultados são informados por ela, sem detalhar a amostra.",
+           "Para produto, a métrica é a parte boa: **quanto passa sem ninguém corrigir**. Serve para despesa, boleto e arquivo de pagamento."
+          ]
+         }
+        },
+        {
+         "h": "Dinheiro do abono e da restituição sai até dia 30",
+         "t": "A Receita paga R$ 498,5 milhões do lote da malha fina no mesmo dia em que termina o calendário do abono salarial.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-24/receita.jpg",
+          "alt": "Pessoa consulta o aplicativo da Receita Federal no celular",
+          "credit": "Bruno Peres/Agência Brasil",
+          "cap": ""
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Aula de cash out",
+     "title": "Quem pede não libera: alçada e segregação de funções",
+     "img": {
+      "src": "img/2026-12-24/alcadas.png",
+      "alt": "Ilustração de três pessoas em sequência: uma pede, outra confere e a terceira libera",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Se a mesma pessoa cadastra o fornecedor, monta o pagamento e aprova, basta um erro, ou uma má intenção, para o dinheiro sair. Dividir o caminho é uma das proteções mais antigas que existem. E é norma.",
+      {
+       "defs": [
+        [
+         "Segregação de funções",
+         "Separar tarefas para que ninguém controle o caminho inteiro."
+        ],
+        [
+         "Alçada",
+         "Até que valor cada pessoa pode aprovar."
+        ],
+        [
+         "Dupla aprovação",
+         "Duas pessoas precisam concordar com o mesmo pagamento."
+        ],
+        [
+         "Trilha de auditoria",
+         "O registro de quem fez o quê, e quando."
+        ]
+       ]
+      },
+      "A Resolução CMN 4.968 manda os bancos terem sistema de aprovações para transações sensíveis, separação adequada de funções e previsão de trilha de auditoria."
+     ],
+     "src": [
+      {
+       "t": "Resolução CMN 4968, controles internos",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4968"
+      },
+      {
+       "t": "Exame, exemplo de alçada",
+       "u": "https://exame.com/negocios/por-tras-de-r-21-trilhoes-em-transacoes-empresa-lanca-ia-para-gerir-o-caixa-de-grandes-negocios/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista, com base na Resolução CMN 4.968. Os valores do exemplo são ilustrativos.",
+      "body": [
+       "Às 17h de uma sexta, chega um e-mail do “fornecedor” avisando que mudou de banco. O valor é alto e o prazo é hoje. O que protege a empresa nessa hora não é desconfiança. É desenho de processo.",
+       {
+        "h": "Um exemplo de alçada"
+       },
+       {
+        "defs": [
+         [
+          "Até R$ 10 mil",
+          "Uma pessoa aprova."
+         ],
+         [
+          "De R$ 10 mil a R$ 100 mil",
+          "Duas pessoas aprovam."
+         ],
+         [
+          "Acima de R$ 100 mil",
+          "Duas pessoas, sendo uma da diretoria."
+         ]
+        ]
+       },
+       "Os valores são inventados, só para mostrar o formato. Cada empresa define os seus.",
+       {
+        "h": "Quatro furos comuns no desenho"
+       },
+       {
+        "steps": [
+         "**Fatiar.** Um pagamento de R$ 30 mil vira três de R$ 10 mil e escapa da segunda aprovação. A alçada precisa olhar também a soma do dia por favorecido.",
+         "**Emprestar a senha.** No papel são duas pessoas. Na vida real, é uma.",
+         "**Esquecer o cadastro.** De nada adianta aprovar o valor se ninguém conferiu a troca da conta de destino.",
+         "**Não ter substituto.** Quando a aprovadora sai de férias, alguém inventa um atalho."
+        ]
+       },
+       {
+        "h": "O que a norma cobra do banco"
+       },
+       "Sistema de aprovações e autorizações para transações sensíveis, verificação e reconciliação, separação de funções para evitar conflito de interesses e controles para prevenir, detectar, investigar e corrigir fraudes. A lista dos furos acima é explicação nossa, e não texto da norma.",
+       {
+        "h": "Onde a experiência entra"
+       },
+       "Aprovação demais também é risco. Quem aprova duzentos itens iguais por dia para de ler. Uma tela boa destaca o que mudou: favorecido novo, valor fora do padrão, conta trocada ontem."
+      ]
+     }
+    },
+    {
+     "kind": "Outros bancos",
+     "title": "Você deixaria uma IA entrar na sua conta? Os bancos ainda não concordam",
+     "img": {
+      "src": "img/2026-12-24/contas.jpg",
+      "alt": "Homem lê um documento na cozinha, ao lado de uma caneca",
+      "credit": "Vitaly Gariev/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/man-reading-a-document-in-a-kitchen-8BuTwOlhLr0"
+     },
+     "body": [
+      "O Nubank quer permitir que clientes conectem assistentes de IA de fora à própria conta em 2027. O cofundador David Vélez, que entrou no conselho da OpenAI em julho, diz que será o ano em que isso vai “disparar”.",
+      {
+       "defs": [
+        [
+         "Nubank",
+         "Promete a conexão para algum momento de 2027."
+        ],
+        [
+         "Chime",
+         "Prepara o acesso, mas quer que o cliente confirme direto com ela."
+        ],
+        [
+         "JPMorgan Chase e Bank of America",
+         "Até agora, bloqueiam agentes nas contas de depósito."
+        ],
+        [
+         "BTG Pactual",
+         "No Brasil, já conecta a conta a assistentes só para consulta, sem pagar."
+        ]
+       ]
+      },
+      "E se o agente errar? Nubank, Chime e Block não quiseram dizer de quem é a responsabilidade. **Essa é a pergunta que vai definir o produto.**"
+     ],
+     "src": [
+      {
+       "t": "Forbes Brasil",
+       "u": "https://forbes.com.br/forbes-money/2026/12/david-velez-do-nubank-diz-que-ia-vai-ameacar-grandes-bancos-dos-eua/"
+      },
+      {
+       "t": "Exame, BTG",
+       "u": "https://exame.com/invest/mercados/btg-conecta-contas-ao-chatgpt-e-transforma-o-chatbot-em-analista-da-carteira/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Forbes Brasil e Exame.",
+      "body": [
+       "Pense em uma assistente que acorda antes de você, percebe que há dinheiro parado e muda para onde rende mais. Para o cliente, é ótimo. Para o banco que vivia desse dinheiro parado, nem tanto.",
+       {
+        "h": "O tamanho da conta"
+       },
+       "Nos Estados Unidos, 21% dos depósitos, cerca de US$ 4 trilhões, não rendem nada. Um agente atento poderia mover boa parte deles. É por isso que Vélez vê ameaça aos bancos grandes.",
+       {
+        "h": "Três jeitos de abrir a porta"
+       },
+       {
+        "list": [
+         "**Só olhar.** O assistente responde sobre a conta, mas não mexe.",
+         "**Pedir licença.** Ele prepara, e a pessoa confirma no aplicativo do banco.",
+         "**Agir sozinho.** Ele move dentro de limites combinados antes."
+        ]
+       },
+       {
+        "h": "Quem responde pelo erro"
+       },
+       "Segundo a reportagem, bancos tradicionais estão correndo para mudar contratos e passar a responsabilidade ao cliente. Um professor de Columbia acha que as fintechs farão o mesmo.",
+       "Vélez tem interesse no resultado, porque o Nubank acaba de chegar aos Estados Unidos. Vale ler a previsão dele como aposta, e não como certeza."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
