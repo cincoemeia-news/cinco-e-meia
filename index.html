@@ -88,7 +88,7 @@ footer{color:var(--suave);padding-block:12px 24px;font-size:14px;line-height:1.5
 @media(max-width:900px){.destaques{grid-template-columns:repeat(2,minmax(0,1fr))}.foto1{grid-template-columns:minmax(0,1fr)}.foto1 figure,.foto1 .tt{grid-row:auto}.foto1 .corpo{columns:1}.idx{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}.largo{padding-inline:0}.in{padding-inline:16px}.idx img{width:84px}.idx a{padding:10px 14px 14px;font-size:17px}.destaques{gap:22px 14px;padding-block:28px 38px}.destaques strong{font-size:20px}dl div{grid-template-columns:minmax(0,1fr);gap:2px}.itens{padding-block:20px 42px;gap:18px}}
 @media(max-width:760px){.setas,.dica .pc{display:none}.dica .cel{display:inline}}
-</style></head><body>
+</style><script src="contador.js"></script></head><body>
 <nav class="barra" aria-label="Páginas da revista"><div id="nav"></div><div class="setas"><button id="ant" aria-label="Página anterior">‹</button><button id="seg" aria-label="Próxima página">›</button></div></nav>
 <main id="paginas">
 <div class="pag" id="capa" tabindex="-1"><header><div class="in"><div class="data ui"><span id="when">Carregando a edição</span><select id="arch" aria-label="Escolher edição"></select></div>
@@ -108,8 +108,10 @@ const visual={mundo:['--menta','mundo'],ia:['--rosa','ia'],cash:['--manteiga','c
 const vis=id=>visual[id]||visual.mundo,cor=id=>`style="--cor:var(${vis(id)[0]})"`,arte=id=>`<img src="arte/${vis(id)[1]}.webp" alt="" width="240" height="240">`;
 const okImg=m=>m&&/^img\/[\w\-\/]+\.(jpg|png|webp)$/.test(m.src);
 const pic=m=>`<img src="${esc(m.src)}" alt="${esc(m.alt)}" loading="lazy" width="1100" height="658">`;
-const cred=m=>(/^Ilustra/.test(m.credit)?'':'Foto: ')+esc(m.credit);
-const fig=m=>okImg(m)?`<figure>${pic(m)}<figcaption>${m.cap?esc(m.cap)+'. ':''}${cred(m)}</figcaption></figure>`:'';
+// Legenda com crédito; foto do Unsplash leva à página dela
+const leg=m=>{const c=/^https:\/\/unsplash\.com\/photos\/[\w-]+$/.test(m.u||'')?`<a href="${esc(m.u)}" target="_blank" rel="noopener">${esc(m.credit)}</a>`:esc(m.credit);
+  return m.cap==='Foto ilustrativa'?`Foto ilustrativa: ${c}`:`${m.cap?esc(m.cap)+'. ':''}${/^Ilustra/.test(m.credit)?'':'Foto: '}${c}`};
+const fig=m=>okImg(m)?`<figure>${pic(m)}<figcaption>${leg(m)}</figcaption></figure>`:'';
 const links=l=>l.map(x=>`<a href="${url(x.u)}">${esc(x.t)}</a>`).join(', ');
 const mins=o=>Math.max(1,Math.round(JSON.stringify(o).replace(/"(u|src|alt|credit)":"[^"]*"/g,'').split(/\s+/).length/180));
 let texts=[];
@@ -124,7 +126,7 @@ const block=b=>{
   if(b.defs)return `<dl>${b.defs.map(([k,v])=>`<div><dt>${t(k)}</dt><dd>${t(v)}</dd></div>`).join('')}</dl>`;
   if(b.nums)return `<div class="nums">${b.nums.map(([k,v])=>`<div><strong>${t(k)}</strong><span>${t(v)}</span></div>`).join('')}</div>`;
   if(b.bars){const mx=Math.max(...b.bars.map(x=>+x[1]));return `<div class="bars">${b.bars.map(([k,v,l])=>`<div><p><span>${t(k)}</span><b>${t(l)}</b></p><i style="width:${Math.max(1,+v/mx*100)}%"></i></div>`).join('')}</div>`}
-  if(b.giro)return `<div class="giro">${[...b.giro.filter(x=>okImg(x.img)),...b.giro.filter(x=>!okImg(x.img))].map(x=>`<div>${okImg(x.img)?`${pic(x.img)}<small>${cred(x.img)}</small>`:''}<h4>${t(x.h)}</h4><p>${t(x.t)}</p><p class="src ui">${links(x.src||[])}</p>${full(x,x.h)}</div>`).join('')}</div>`;
+  if(b.giro)return `<div class="giro">${[...b.giro.filter(x=>okImg(x.img)),...b.giro.filter(x=>!okImg(x.img))].map(x=>`<div>${okImg(x.img)?`${pic(x.img)}<small>${leg(x.img)}</small>`:''}<h4>${t(x.h)}</h4><p>${t(x.t)}</p><p class="src ui">${links(x.src||[])}</p>${full(x,x.h)}</div>`).join('')}</div>`;
   if(b.post)return `<div class="post">${b.post.map(x=>`<p>${t(x)}</p>`).join('')}</div>`;
   if(b.quiz)return b.quiz.map(([q,a])=>`<details class="quiz"><summary>${t(q)}</summary><p>${t(a)}</p></details>`).join('');
   return '';
@@ -161,8 +163,9 @@ let atual='';
 const P=$('paginas'),pags=()=>[...P.children],suave=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 let pag=0,indo=null;
 const ACHADOS=true;
-const marca=n=>{pag=n;const l=[...$('nav').children];l.forEach((a,k)=>k===n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+let lida;const marca=n=>{pag=n;const l=[...$('nav').children];l.forEach((a,k)=>k===n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   const a=l[n];if(a)$('nav').scrollTo({left:a.offsetLeft-$('nav').offsetLeft-($('nav').clientWidth-a.offsetWidth)/2,behavior:suave()});
+  clearTimeout(lida);lida=setTimeout(()=>{if(atual)window.contaPagina?.(`/${atual}/${pags()[n].id}`,`${a?.textContent}, ${atual.split('-').reverse().join('/')}`)},900);  // só conta quem parou na página
   $('ant').disabled=n===0;$('seg').disabled=n>=pags().length-1};
 const grava=(h,novo)=>{try{history[novo?'pushState':'replaceState'](null,'',h==='capa'?location.pathname+location.search:'#'+h)}catch{}};
 // Vai a uma página (#ia) ou a um texto dentro dela (#ia-2)
