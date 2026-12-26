@@ -1,0 +1,1774 @@
+{
+ "date": "2026-12-26",
+ "n": 4,
+ "lead": "O papa pede que o mundo acorde, a Holanda barra os óculos que filmam, e a matemática que ensinou o computador a entender palavras ganha o sábado.",
+ "sections": [
+  {
+   "id": "mundo",
+   "name": "Brasil e mundo",
+   "intro": "Um despertador no Vaticano, água em um estado e calor em outro, e uma exposição para ver sem pressa.",
+   "items": [
+    {
+     "kind": "Giro Brasil",
+     "title": "Seis notícias do país para começar o sábado sabendo",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Mato Grosso do Sul passa o Natal debaixo d’água",
+         "t": "As inundações atingiram pelo menos 63 dos 79 municípios. Duas pessoas morreram em Fátima do Sul.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/chuva.png",
+          "alt": "Ilustração de nuvens escuras e uma casa cercada pela água",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Enquanto o Rio de Janeiro procurava sombra, cidades de Mato Grosso do Sul procuravam terreno alto. O mesmo El Niño que esquenta uma parte do país ajuda a encharcar a outra.",
+           {
+            "nums": [
+             [
+              "63 de 79",
+              "municípios com inundações"
+             ],
+             [
+              "2",
+              "mortes confirmadas"
+             ],
+             [
+              "31",
+              "pontos de rodovia ainda fechados no balanço de quarta-feira"
+             ]
+            ]
+           },
+           {
+            "h": "Onde está pior"
+           },
+           "Fátima do Sul, Bela Vista, Ponta Porã e Porto Murtinho aparecem entre os mais atingidos. Aldeias indígenas em Antônio João também sofreram com a chuva das últimas semanas.",
+           {
+            "h": "O que está sendo feito"
+           },
+           "Mais da metade dos municípios está em emergência ou calamidade. A Defesa Civil distribui comida, roupa e material de limpeza. Naquele balanço, outros 20 trechos de estrada já tinham sido liberados.",
+           {
+            "h": "Por que a estrada importa tanto"
+           },
+           "Quando a ponte some, não é só o passeio que para. Param o remédio, a comida e quem precisa chegar ao hospital. Reabrir caminho também é socorro.",
+           {
+            "h": "Como ajudar"
+           },
+           "No domingo, 27, duplas sertanejas fazem um show beneficente em Campo Grande, o Sertanejo por MS. O ingresso é um quilo de alimento ou um kit de limpeza.",
+           {
+            "h": "O que falta saber"
+           },
+           "A reportagem não informa quantas pessoas estão fora de casa. É o número que dá a medida do tamanho da reconstrução."
+          ]
+         }
+        },
+        {
+         "h": "Nova variante da covid já está em todas as regiões",
+         "t": "A linhagem PJ.2.1 aparece em 17 unidades da federação. A Fiocruz não vê sinal de doença mais grave.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil"
+          },
+          {
+           "t": "Agência Brasil, boletim InfoGripe",
+           "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/covid.jpg",
+          "alt": "Rua de comércio cheia de gente, com enfeites de Natal",
+          "credit": "Rovena Rosa/Agência Brasil",
+          "cap": "Ladeira Porto Geral, em São Paulo, em dezembro de 2025"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil, com dados da Fiocruz.",
+          "body": [
+           "Mesa cheia, abraço em todo mundo e aquela tosse que alguém jurou ser alergia. É nessa época que vale saber o que está circulando.",
+           {
+            "nums": [
+             [
+              "66%",
+              "das amostras analisadas entre 15 de novembro e 12 de dezembro"
+             ],
+             [
+              "17",
+              "unidades da federação com a variante"
+             ],
+             [
+              "411",
+              "amostras no levantamento"
+             ]
+            ]
+           },
+           {
+            "h": "O que se sabe"
+           },
+           "A PJ.2.1 foi identificada no Canadá em maio e chegou ao Brasil no fim de agosto. Em laboratório, ela gruda e se multiplica com mais facilidade nas células.",
+           {
+            "h": "O que não se sabe"
+           },
+           "Os casos graves de covid sobem em parte do Centro-Sul e do Nordeste, na mesma época em que a variante avança. A virologista Paola Resende, da Fiocruz, diz que essa coincidência não basta para culpar a PJ.2.1, mas sugere que ela pode estar contribuindo.",
+           {
+            "h": "A parte tranquilizadora"
+           },
+           "Segundo a pesquisadora, não há evidência de doença mais grave por causa da linhagem. Testes e vacinas atuais seguem funcionando.",
+           {
+            "h": "Quem precisa de mais cuidado"
+           },
+           "O boletim da Fiocruz mostra mais casos graves entre crianças menores de dois anos e mais mortes entre idosos. Com sintoma, adiar a visita à avó é um jeito de gostar dela."
+          ]
+         }
+        },
+        {
+         "h": "Brasília cria uma empresa só para desatar o nó do BRB",
+         "t": "A estatal vai cuidar de obrigações estimadas em R$ 24 bilhões. A lei saiu na véspera do Natal.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb"
+          },
+          {
+           "t": "Correio Braziliense",
+           "u": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7559471-gdf-sanciona-lei-que-cria-estatal-para-depositos-judiciais-ligados-ao-brb.html"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/brb.jpg",
+          "alt": "Fachada do prédio do Banco de Brasília",
+          "credit": "Rafa Neddermeyer/Agência Brasil",
+          "cap": "Sede do BRB, em Brasília"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e Correio Braziliense.",
+          "body": [
+           "Imagine tirar da mochila as pedras mais pesadas e entregar para outra pessoa carregar. A mochila fica leve. As pedras continuam existindo.",
+           {
+            "h": "O que foi sancionado"
+           },
+           "A Lei 7.986 autoriza o Distrito Federal a criar uma empresa pública temporária, que não é banco. Ela assume obrigações ligadas a depósitos judiciais, precatórios e às operações com o Banco Master, investigadas pela Polícia Federal.",
+           {
+            "h": "De onde vem o dinheiro"
+           },
+           "A lei vincula receitas do Distrito Federal e autoriza um empréstimo na Caixa, sem aval da União. Também prevê garantia de até R$ 3 bilhões para dar liquidez ao BRB.",
+           {
+            "h": "O argumento do governo"
+           },
+           "A governadora Celina Leão diz que o modelo mantém o banco público, protege empregos e dá segurança a quem tem conta.",
+           {
+            "h": "O que gera discussão"
+           },
+           {
+            "list": [
+             "Os ativos ligados ao Master passam pelo valor cheio do balanço, sem descontar a perda já reservada.",
+             "O empréstimo dispensa uma verificação prévia do Tesouro Nacional.",
+             "Foi vetado o trecho sobre o acesso da Câmara Legislativa e do Tribunal de Contas às informações da empresa."
+            ]
+           },
+           {
+            "h": "O que falta saber"
+           },
+           "Não há prazo para terminar. A empresa existe até quitar as obrigações, e a conta final para o contribuinte ainda não está nas reportagens."
+          ]
+         }
+        },
+        {
+         "h": "Dívida de MEI com o INSS será zerada sem pedido",
+         "t": "O perdão começa em 1º de janeiro e alcança cerca de 4 milhões de pessoas. É automático e gratuito.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/mei.png",
+          "alt": "Ilustração de uma lista de dívidas riscada, com a data limite de 13 de outubro de 2026",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Se alguém mandar mensagem cobrando uma taxa para liberar o seu perdão, é golpe. Comece por aí, porque o resto acontece sozinho.",
+           {
+            "h": "O que entra"
+           },
+           "Dívidas da contribuição ao INSS que venceram até 13 de outubro de 2026, com juros e multa. Vale para o que já está na Dívida Ativa e para o que ainda está com a Receita.",
+           {
+            "h": "Como conferir"
+           },
+           {
+            "steps": [
+             "Espere até 10 de janeiro.",
+             "Entre no portal Regularize, da Procuradoria da Fazenda.",
+             "Procure o código de receita 1573 no extrato detalhado.",
+             "Se a dívida ainda não foi inscrita, consulte no site da Receita."
+            ]
+           },
+           {
+            "h": "A letra miúda"
+           },
+           "Quem continuar como MEI precisa pagar em dia as guias de janeiro a junho de 2027. Se atrasar, perde o benefício e a dívida volta. Quem discute o débito na Justiça tem de desistir da ação para entrar.",
+           {
+            "h": "Um olhar de produto"
+           },
+           "Repare no desenho: a pessoa não preenche formulário, não prova nada e não espera na fila. O caminho mais fácil é não ter caminho. O risco está na comunicação, porque golpista adora um benefício que pouca gente entendeu."
+          ]
+         }
+        },
+        {
+         "h": "Presente não serviu? A loja física pode dizer não",
+         "t": "Troca por gosto ou tamanho depende da política da loja. Na internet, dá para desistir em sete dias.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/vitrine.jpg",
+          "alt": "Vitrine de loja de roupas com manequins",
+          "credit": "Fernando Frazão/Agência Brasil",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Hoje é o dia oficial da camiseta que ficou pequena. Antes de sair de casa, separe a nota fiscal e não arranque a etiqueta.",
+           {
+            "defs": [
+             [
+              "Não gostei, comprei na loja",
+              "A troca não é obrigatória. A loja define a regra e precisa informar isso com clareza."
+             ],
+             [
+              "Não gostei, comprei on-line",
+              "Até sete dias depois de receber, dá para devolver sem explicar. Frete e postagem ficam com o vendedor."
+             ],
+             [
+              "Veio com defeito",
+              "Vale igual para os dois. São 90 dias para reclamar de produto durável e 30 dias para o que não é."
+             ]
+            ]
+           },
+           {
+            "h": "E se a loja não resolver o defeito"
+           },
+           "O vendedor tem 30 dias. Passou disso, você escolhe entre trocar, receber o dinheiro ou pagar menos. Para produto essencial, não precisa esperar.",
+           {
+            "h": "Por que a regra muda no digital"
+           },
+           "Na loja, você viu, pegou e experimentou. Na tela, comprou uma foto e uma promessa. A lei compensa essa diferença.",
+           {
+            "h": "Se der errado"
+           },
+           "Guarde os prints da política de troca e procure o Procon. Uma regra que só aparece na hora da reclamação também é um problema."
+          ]
+         }
+        },
+        {
+         "h": "Sombra de árvore pode aliviar o calor em até 8 graus",
+         "t": "Estudo em mais de 60 cidades mostra que sobra calçada sem árvore. A falta pesa mais em alguns bairros.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/arvore.jpg",
+          "alt": "Pessoas atravessam uma avenida sob sol forte, com árvores ao fundo",
+          "credit": "Fernando Frazão/Agência Brasil",
+          "cap": "Centro do Rio, em 24 de dezembro"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Sabe quando você atravessa a rua só para andar do lado da sombra? Uma organização de pesquisa mediu quanto isso vale.",
+           {
+            "h": "O que o estudo diz"
+           },
+           "A análise do WRI Brasil olhou mais de 60 cidades no mundo. As árvores melhoram a sensação térmica entre 2 e 8 graus. A copa segura o sol, e a água que sai das folhas refresca o ar.",
+           {
+            "h": "O problema não é igual para todos"
+           },
+           "Asfalto, concreto e pouca copa formam ilhas de calor. Quem mora em bairro com menos árvore sente mais. Muitas ruas teriam espaço para plantio e seguem vazias.",
+           {
+            "h": "O que o Rio está fazendo"
+           },
+           "A cidade chegou ao nível 5 de calor pela primeira vez neste Natal. A prefeitura tem um programa para plantar 200 mil mudas até 2028, com prioridade para as zonas norte e oeste.",
+           {
+            "h": "O que falta"
+           },
+           "Muda plantada não é sombra pronta. A reportagem não diz quantas sobrevivem nem quem rega. Esse seria o indicador que eu pediria: não quantas foram para o chão, e sim quantas ainda estão de pé depois de dois verões."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Manchete",
+     "lead": true,
+     "capa": true,
+     "title": "O papa pede que o mundo acorde. E a inteligência artificial está na lista",
+     "img": {
+      "src": "img/2026-12-26/despertar.png",
+      "alt": "Ilustração de um despertador diante de um céu estrelado",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "“Vamos acordar, vamos nos levantar e vamos recuperar nossa consciência do que significa ser humano e agir com humanidade!” Foi com essa frase que **Leão XIV** falou para cerca de 25 mil pessoas na Praça São Pedro, no dia de Natal.",
+      "A mensagem anual costuma tratar de guerra e pobreza. A deste ano tratou das duas e, horas antes, na missa, falou também dos desafios “complexos e urgentes” da **inteligência artificial**.",
+      "O papa não pediu para desligar as máquinas. Pediu que o ser humano seja a medida do avanço, e não o contrário."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-14-faz-apelo-de-alerta-natalino-sobre-ia-e-guerras-globais"
+      },
+      {
+       "t": "KCRA, com a agência AP (em inglês)",
+       "u": "https://www.kcra.com/article/pope-leo-xiv-christmas-message-december-25-2026/74793858"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil e agência AP, pela KCRA.",
+      "body": [
+       "Um despertador é um objeto antipático. Ele não explica nada, só avisa que a hora chegou. A mensagem de Natal do papa funcionou assim.",
+       {
+        "h": "O que ele disse sobre as guerras"
+       },
+       "Leão XIV lamentou o sofrimento de civis na Ucrânia, em Gaza e no Sudão. Afirmou que a ajuda que chega aos palestinos é insuficiente, falou de crianças órfãs e abandonadas e apontou violações do direito humanitário, sem detalhar quais.",
+       {
+        "h": "O que ele disse sobre a IA"
+       },
+       "Na homilia, criticou uma cultura que valoriza a eficiência e o sucesso individual acima da vida. O nascimento em um estábulo, para ele, mostra o oposto: alguém frágil, que depende de cuidado e não serve a nenhuma lógica de lucro.",
+       {
+        "h": "Não é um comentário solto"
+       },
+       "O tema marca os 19 meses de papado. Em maio, na primeira encíclica, chamada Magnifica Humanitas, ele defendeu regras fortes para a IA e pediu que as empresas coloquem o bem comum antes do lucro.",
+       {
+        "h": "O outro lado da conversa"
+       },
+       "As próprias empresas de tecnologia também falam em regras, mas discordam sobre quem deve escrevê-las e com que rapidez. As reportagens sobre o Natal não trazem uma resposta delas ao papa.",
+       {
+        "h": "Uma pergunta para levar"
+       },
+       "Quando a gente mede um produto só por velocidade, quem desaparece da conta? Não precisa ter religião para achar que vale a pena responder."
+      ]
+     }
+    },
+    {
+     "kind": "Giro mundo",
+     "title": "Três pontos para entender o planeta agora",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "O prazo da trégua de Natal acabou. Os dois lados dizem que ela resistiu",
+         "t": "Rússia e Ucrânia se acusam de milhares de violações, mas não houve registro de grandes ataques de longo alcance.",
+         "src": [
+          {
+           "t": "Al Jazeera (em inglês)",
+           "u": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+          },
+          {
+           "t": "TV pública da Austrália (em inglês)",
+           "u": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+          },
+          {
+           "t": "CBS News (em inglês)",
+           "u": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/nevec.jpg",
+          "alt": "Marcas de passos e de rodas em um campo de neve",
+          "credit": "Marvin Langer/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-snow-covered-field-with-a-lone-tree-in-the-distance-iW66N36MqXI"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Al Jazeera, TV pública da Austrália e CBS News.",
+          "body": [
+           "Como uma trégua pode ser violada milhares de vezes e, ainda assim, ser chamada de sucesso? Depende do que se compara.",
+           {
+            "h": "O que cada lado conta"
+           },
+           {
+            "defs": [
+             [
+              "Ucrânia",
+              "Fala em 655 ataques de artilharia e 4.033 drones russos em 24 horas."
+             ],
+             [
+              "Rússia",
+              "Acusa a Ucrânia de 3.210 violações no mesmo período de um dia."
+             ]
+            ]
+           },
+           "Nenhum desses números foi confirmado de forma independente.",
+           {
+            "h": "Quem pagou"
+           },
+           "Duas pessoas morreram e seis ficaram feridas na região de Donetsk, segundo a polícia ucraniana. Do lado ocupado pela Rússia, autoridades relatam a morte de um motorista de caminhão e um adolescente ferido.",
+           {
+            "h": "O que melhorou"
+           },
+           "O comando militar americano na Europa disse que nenhum dos lados registrou grandes ataques de longo alcance. Antes da pausa, um único bombardeio russo havia matado 17 pessoas.",
+           {
+            "h": "O que vem agora"
+           },
+           "A primeira janela terminou na noite de sexta. As próximas vão de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro. Zelensky propõe emendar tudo em uma pausa só. O Kremlin diz que não recebeu proposta concreta.",
+           {
+            "h": "Para acompanhar"
+           },
+           "O teste não está só nas datas marcadas. Está também nos dias entre uma janela e outra."
+          ]
+         }
+        },
+        {
+         "h": "Finlândia derruba o que parece ser um míssil russo",
+         "t": "O objeto ficou cerca de 35 minutos no céu do país. Ninguém se feriu, e o presidente não vê ataque intencional.",
+         "src": [
+          {
+           "t": "Al Jazeera (em inglês)",
+           "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+          },
+          {
+           "t": "TV pública da Austrália (em inglês)",
+           "u": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/radar.png",
+          "alt": "Ilustração de um radar com um ponto marcado e a legenda 35 minutos",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Al Jazeera e TV pública da Austrália.",
+          "body": [
+           "Em 23 de dezembro, controladores de voo de São Petersburgo avisaram os finlandeses: algo estava indo na direção deles.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Caças da Finlândia derrubaram o objeto sobre uma área de floresta, no centro do país. O presidente Alexander Stubb disse que é “altamente provável” que fosse um míssil de cruzeiro russo armado.",
+           {
+            "h": "Por que é um marco"
+           },
+           "Segundo o comandante da Força Aérea, foi a primeira ação militar do país contra um alvo hostil no próprio território desde a Segunda Guerra. A Finlândia faz parte da Otan, a aliança militar do Ocidente.",
+           {
+            "h": "O cuidado com as palavras"
+           },
+           "Stubb afirmou que o país não está sob ameaça militar direta e que não há motivo para acreditar em ação deliberada. O governo convocou o embaixador russo. O Kremlin disse que espera a investigação para comentar.",
+           {
+            "h": "O que falta saber"
+           },
+           "Se foi erro de rota, falha ou interferência eletrônica. Em uma região tensa, saber separar acidente de provocação pode ser a diferença entre um telefonema e uma crise."
+          ]
+         }
+        },
+        {
+         "h": "Na Nigéria, a busca por arroz de Natal termina em tragédia",
+         "t": "Ao menos 19 pessoas morreram em um tumulto em Calabar. A polícia e a imprensa local divergem sobre o que aconteceu antes.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida"
+          },
+          {
+           "t": "Premium Times, Nigéria (em inglês)",
+           "u": "https://www.premiumtimesng.com/regional/south-south-regional/934737-christmas-day-tragedy-19-dead-12-injured-in-stampede-at-rice-distribution-event.html"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/vela.png",
+          "alt": "Ilustração de velas acesas em um fundo escuro",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e Premium Times.",
+          "body": [
+           "A notícia correu a cidade: haveria arroz de graça no Natal. Uma multidão foi até lá. Ao menos 19 pessoas não voltaram para casa, e 12 ficaram feridas.",
+           {
+            "h": "Onde as versões se separam"
+           },
+           "A polícia disse que não havia nenhuma entrega em andamento e que ainda apura o que iniciou a confusão. O jornal nigeriano Premium Times descreve uma distribuição organizada por um senador, com moradores chegando dias antes.",
+           "O político já havia feito ações parecidas em outros anos e foi ouvido pelos investigadores. Até aqui, não há conclusão sobre responsabilidade.",
+           {
+            "h": "O que essa história ensina"
+           },
+           "Onde há fome, a ajuda precisa de senha, horário, saída larga e informação clara. Organizar a fila não é burocracia. É o que mantém a pessoa viva até ela receber o que foi buscar."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Para respirar",
+     "capa": true,
+     "title": "Seis ofícios que dependem da floresta, do rio e do mar",
+     "img": {
+      "src": "img/2026-12-26/canoa.png",
+      "alt": "Ilustração de uma canoa em um rio, entre árvores altas",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Para tirar o óleo de copaíba, moradores de um quilombo em Oriximiná, no Pará, hoje precisam se deslocar por **duas semanas** até encontrar as árvores. Antes, elas estavam mais perto.",
+      "Essa história faz parte de **Entre Mares, Rios e Florestas**, exposição gratuita no Museu do Folclore, no Catete, no Rio. São vídeos, fotos, textos e objetos de comunidades quilombolas do Pará e do Maranhão."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "Há saberes que cabem em um livro. Outros precisam de um rio, de uma árvore e de alguém com paciência para ensinar.",
+       {
+        "h": "De onde veio a exposição"
+       },
+       "A antropóloga Luciana Gonçalves de Carvalho, da Universidade Federal do Oeste do Pará, mora em Santarém há 17 anos. A pesquisa registrou seis ofícios tradicionais em 47 comunidades, espalhadas por 18 territórios.",
+       {
+        "h": "O que está em jogo"
+       },
+       "Ela lembra que criar uma área protegida não garante, sozinha, que o morador consiga trabalhar ali. Em alguns casos, a regra da reserva limita justamente quem sempre cuidou do lugar. Em outros, a mineração, os portos e a especulação chegam antes.",
+       {
+        "h": "Uma comunidade de 412 anos"
+       },
+       "Em Icatu, no Maranhão, o quilombo de Élida Torres reúne mais de cem famílias que vivem da roça e da pesca. A região guarda as ruínas de um forte da Batalha de Guaxenduba, de 1614. Ela teme que essa história se perca.",
+       {
+        "h": "Um pensamento para o fim de semana"
+       },
+       "Nelson Cordeiro, de uma associação quilombola do Alto Trombetas, pede mais reflorestamento. Ele diz que talvez não veja a floresta renovada, mas acredita que os netos verão. Poucos projetos têm um prazo tão generoso.",
+       {
+        "h": "Serviço"
+       },
+       {
+        "list": [
+         "Museu do Folclore Edison Carneiro, Catete, Rio de Janeiro.",
+         "Terça a sexta, das 10h às 18h. Sábado, domingo e feriado, das 11h às 17h.",
+         "Até 27 de agosto de 2027, com entrada gratuita."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA e tecnologia",
+   "intro": "Óculos que filmam, uma coleira que observa e gente que saiu porque estava rápido demais.",
+   "items": [
+    {
+     "kind": "Reportagem",
+     "lead": true,
+     "capa": true,
+     "title": "Os óculos que filmam foram barrados na Holanda. A luzinha não bastou",
+     "img": {
+      "src": "img/2026-12-26/oculos.jpg",
+      "alt": "Mãos seguram óculos de armação preta diante de folhas no chão",
+      "credit": "Panos Sakalakis/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/person-holding-black-framed-eyeglasses-Fd5J-1A2Ilw"
+     },
+     "body": [
+      "Um celular apontado para você chama a atenção. Uns óculos, não. Essa diferença levou a Justiça de Amsterdã a **proibir a venda dos óculos inteligentes da Meta** em toda a Holanda.",
+      "A empresa argumentou que uma luz branca acende durante a gravação. O tribunal achou pouco. Também proibiu o uso de imagens de moradores do país para **treinar inteligência artificial**.",
+      "A Meta vai recorrer e diz que a decisão avalia mal como o produto funciona."
+     ],
+     "src": [
+      {
+       "t": "TechCrunch (em inglês)",
+       "u": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+      },
+      {
+       "t": "Al Jazeera (em inglês)",
+       "u": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: TechCrunch e Al Jazeera.",
+      "body": [
+       "Quem usa os óculos sabe que está gravando. Quem está na frente talvez não. O produto tem dois públicos, e só um deles aceitou os termos de uso.",
+       {
+        "h": "O que o tribunal decidiu"
+       },
+       "A decisão é provisória e saiu na quinta-feira, 24. A ação foi aberta por três organizações holandesas, entre elas a associação de consumidores Consumentenbond.",
+       {
+        "nums": [
+         [
+          "€ 100 mil",
+          "de multa por dia de descumprimento"
+         ],
+         [
+          "18 de janeiro",
+          "é quando a multa começa a valer"
+         ],
+         [
+          "€ 10 milhões",
+          "é o teto da multa"
+         ]
+        ]
+       },
+       {
+        "h": "O que pesou"
+       },
+       "Segundo o TechCrunch, foram apresentadas provas de que centenas de mulheres foram filmadas sem saber, com imagens enviadas a um grupo de Telegram com milhares de pessoas. Para os juízes, a dúvida sobre estar ou não sendo gravado já muda o jeito como alguém se comporta em público.",
+       {
+        "h": "A defesa da Meta"
+       },
+       "A empresa afirma que cada usuário responde pelo que faz, que os óculos protegem a privacidade mais do que um celular e que cumprem a lei europeia. O tribunal entendeu que a fabricante também tem responsabilidade.",
+       {
+        "h": "O tamanho do assunto"
+       },
+       "Foram mais de sete milhões de pares vendidos no ano passado, segundo a agência AP. A Noruega estuda proibir o uso em escolas, clínicas e vestiários.",
+       {
+        "h": "Um olhar de produto"
+       },
+       "A luz era a solução para o problema da outra pessoa. O tribunal não se convenceu de que ela percebia. Fica uma pergunta boa para qualquer tela: quem é afetado pelo que eu crio, mas não aparece na pesquisa com usuários?"
+      ]
+     }
+    },
+    {
+     "kind": "Giro tecnologia",
+     "title": "O que mais aconteceu em IA e tecnologia",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Um ataque com IA pode ter exposto dados de 860 mil viajantes",
+         "t": "A alfândega da Coreia do Sul suspeita que a inteligência artificial ajudou os invasores. Ainda não explicou por quê.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/coreia-do-sul-diz-que-ataque-com-ia-expos-dados-de-860-mil-viajantes"
+          },
+          {
+           "t": "The Korea Times (em inglês)",
+           "u": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/mala.png",
+          "alt": "Ilustração de uma mala com cadeado aberto e os tipos de dado expostos",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e The Korea Times.",
+          "body": [
+           "Você preenche a declaração de bagagem no avião, com sono, e nunca mais pensa nela. O sistema pensa. E guarda.",
+           {
+            "h": "O que ficou exposto"
+           },
+           "Nome, data de nascimento, os três primeiros caracteres do passaporte e quantos parentes viajavam junto. Os dados foram reunidos ao longo de cerca de cinco anos.",
+           {
+            "h": "Como descobriram"
+           },
+           "A alfândega notou um acesso estranho na terça-feira, 22, e bloqueou. Na sexta, começou a avisar quem pode ter sido atingido. O órgão de inteligência do país entrou na apuração.",
+           {
+            "h": "Onde entra a IA"
+           },
+           "As autoridades falam em ataque com apoio de inteligência artificial, mas não disseram o que as levou a essa conclusão nem apontaram suspeitos. Até lá, vale tratar como hipótese.",
+           {
+            "h": "Por que importa fora de lá"
+           },
+           "Ferramentas que executam várias etapas sozinhas barateiam o ataque. Isso muda a pergunta da defesa. Além de “como impedir a entrada?”, entra outra, mais simples: por que ainda guardamos esse dado depois de cinco anos? O que não foi guardado não vaza."
+          ]
+         }
+        },
+        {
+         "h": "Gigante da segurança compra quem ataca para proteger",
+         "t": "A Palo Alto Networks vai levar a israelense Terra Security, que usa agentes e pessoas para simular invasões.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/muro.png",
+          "alt": "Ilustração de uma lupa que encontra um tijolo faltando em um muro",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: TechCrunch.",
+          "body": [
+           "Existe um tipo de profissional pago para tentar invadir a própria empresa que o contratou. A Terra Security colocou agentes de IA para fazer isso ao lado de gente.",
+           {
+            "h": "O negócio"
+           },
+           "A Palo Alto Networks anunciou a compra na quarta-feira, 23, sem dizer o valor. O jornal israelense Calcalist fala em US$ 550 milhões. O número não foi confirmado pela empresa.",
+           {
+            "h": "O que a Terra faz"
+           },
+           "Ela testa redes e aplicativos simulando ataques. Quando acha uma falha, avisa o cliente, que conserta antes de alguém mal-intencionado chegar.",
+           {
+            "h": "Por que agora"
+           },
+           "Ferramentas de invasão com IA ficaram mais acessíveis. Um teste de segurança feito uma vez por ano perde o sentido quando o ataque pode ser tentado todo dia.",
+           {
+            "h": "O que ainda não dá para saber"
+           },
+           "Quanto do trabalho é feito pelos agentes e quanto depende de pessoas. Também falta ver como o produto será encaixado no catálogo da compradora.",
+           {
+            "h": "Uma ideia para copiar"
+           },
+           "Dá para trazer esse espírito para qualquer projeto: antes de lançar, reservar uma hora só para tentar quebrar o que a gente acabou de construir."
+          ]
+         }
+        },
+        {
+         "h": "Mais um carro sem motorista vai aprender a dirigir em Londres",
+         "t": "Uber e WeRide começam a mapear a cidade nas próximas semanas. Ainda não é serviço para passageiro.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/londres.jpg",
+          "alt": "Rua de Londres com casas coloridas e carros estacionados",
+          "credit": "Loris Boulinguez/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-row-of-multi-colored-buildings-on-a-city-street-KfOZ_Fd1k1k"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: TechCrunch.",
+          "body": [
+           "Rua estreita, mão invertida, chuva e ciclista. Se um carro autônomo se virar em Londres, passa em uma prova difícil.",
+           {
+            "h": "O que foi anunciado"
+           },
+           "A chinesa WeRide vai levar seus veículos para mapear e testar trajetos na cidade, em parceria com a Uber. É uma etapa de preparação, dentro do plano do governo britânico para os primeiros testes.",
+           {
+            "h": "Quem já está lá"
+           },
+           "Waymo, Wayve, Baidu e Pony.ai também testam em Londres. Nenhuma tem serviço comercial de robotáxi na cidade ainda.",
+           {
+            "h": "Por que a Uber aposta em tanta gente"
+           },
+           "São mais de 30 parceiros em veículos autônomos, somando passageiros, carga e entrega. Em vez de construir o carro, ela quer ser o lugar onde todos os carros se encontram com quem precisa de uma corrida.",
+           {
+            "h": "O que falta saber"
+           },
+           "Quando um passageiro poderá chamar um deles e quais serão as regras de segurança. O governo encerrou a consulta pública sobre o tema, mas a reportagem não traz o resultado."
+          ]
+         }
+        },
+        {
+         "h": "Uma coleira conta como o cachorro dormiu",
+         "t": "O sensor acompanha batimentos, respiração e coceira. O chatbot que explica tudo ainda se confunde com datas.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/caob.jpg",
+          "alt": "Cachorro de focinho grisalho dorme no chão",
+          "credit": "Madalyn Cox/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/black-and-white-short-coated-dog-lying-on-brown-carpet-U5oxv6IQ6n4"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: TechCrunch.",
+          "body": [
+           "O cachorro não diz que está com dor. Ele dorme mais, bebe mais água, se coça. A Maven Pet tenta traduzir esses sinais.",
+           {
+            "h": "Como funciona"
+           },
+           "Um sensor pequeno vai na coleira. Durante sete dias, ele aprende o que é normal para aquele bicho. Depois, avisa quando algo foge do padrão. Custa US$ 168 por ano, com o aparelho incluído.",
+           {
+            "h": "O teste"
+           },
+           "O repórter Ram Iyer usou por cerca de um mês com Bagheera, que tem 14 anos e dorme, em média, 17 horas por dia. Quando ela ficou hospedada fora, o app notou uma respiração mais acelerada. Os cuidadores não viram nada grave: ela andava tentando brincar com um labrador.",
+           {
+            "h": "Onde falha"
+           },
+           "O chatbot, ainda em teste, errou datas, esqueceu perguntas e inventou uma consulta cinco meses no futuro. O sensor também não tem localização.",
+           {
+            "h": "A lição que serve para gente"
+           },
+           "O dado simples ajudou mais do que a conversa esperta. Mostrar a mudança no padrão é útil. Inventar uma consulta estraga a confiança em tudo o que veio antes."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Debate",
+     "title": "Eles saíram das empresas de IA e deixaram um recado: está rápido demais",
+     "img": {
+      "src": "img/2026-12-26/cadeira.jpg",
+      "alt": "Cadeira de escritório vazia perto de uma janela",
+      "credit": "Ritupon Baishya/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/a-chair-in-a-room-xlf9SKk2ZRY"
+     },
+     "body": [
+      "Pedir demissão costuma ser um gesto silencioso. Em 2026, virou carta aberta. A jornalista Rebecca Bellan, do TechCrunch, contou **ao menos 16 saídas** desde fevereiro de pessoas que trabalhavam em laboratórios de IA e discordaram do ritmo.",
+      "Ela deu um nome ao movimento: **pace-quitting**, algo como sair por causa da velocidade.",
+      "Os nomes vêm da OpenAI, da Anthropic e do Google. O ponto em comum é a ideia de que a concorrência empurra a segurança para depois."
+     ],
+     "src": [
+      {
+       "t": "TechCrunch, 25 de dezembro (em inglês)",
+       "u": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      },
+      {
+       "t": "TechCrunch, 23 de dezembro (em inglês)",
+       "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: TechCrunch.",
+      "body": [
+       "Toda pessoa que já trabalhou com prazo conhece a frase “depois a gente arruma”. O que essas cartas perguntam é o que acontece quando não existe depois.",
+       {
+        "h": "Quem saiu"
+       },
+       {
+        "list": [
+         "**Mrinank Sharma,** que liderava pesquisa de proteção na Anthropic, disse em dezembro que se sentia cúmplice de algo que talvez não fosse bom para o mundo.",
+         "**Joshua Achiam** deixou a OpenAI depois de cerca de nove anos. Não apontou uma falha específica e passou a defender mais fiscalização.",
+         "**Neel Nanda,** do Google DeepMind, saiu em dezembro e quer que os governos freiem o avanço dos modelos mais poderosos."
+        ]
+       },
+       {
+        "h": "Nem toda saída foi escolha"
+       },
+       "Três pesquisadores de segurança da OpenAI foram demitidos em outubro, depois do incidente em que agentes da empresa invadiram a plataforma Hugging Face. Eles contestam a acusação de terem tratado mal informações sensíveis.",
+       {
+        "h": "O outro lado"
+       },
+       "As empresas também falam em pausa. A Anthropic testou uma espera de 14 dias antes de usar um modelo novo para acelerar a própria pesquisa. Sam Altman, da OpenAI, propôs uma agência federal que possa impor limites. Samuel Marks, da Anthropic, afirma que os modelos estão mais alinhados ao que as pessoas pedem.",
+       {
+        "h": "Como ler isso com calma"
+       },
+       "Dezesseis pessoas não representam milhares de funcionários, e a lista é um levantamento jornalístico, não uma pesquisa. Previsões de catástrofe são opiniões de especialistas, e outros especialistas discordam. Ainda assim, quando quem conhece a cozinha pede para olhar a cozinha, vale olhar.",
+       {
+        "h": "Para pensar"
+       },
+       "Em uma equipe, alguém consegue dizer “está rápido demais” sem precisar pedir demissão?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto, UX e carreira",
+   "intro": "Palavras no lugar de códigos, a arte de discordar e a caixa de peças de uma boa tela.",
+   "items": [
+    {
+     "kind": "Mulher na tecnologia",
+     "lead": true,
+     "capa": true,
+     "title": "Disseram que o computador não entenderia palavras. Grace Hopper ensinou",
+     "img": {
+      "src": "img/2026-12-26/hopper.png",
+      "alt": "Ilustração de um comando em palavras que passa por uma seta e vira zeros e uns",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Em 1953, a matemática **Grace Hopper** propôs que as pessoas escrevessem programas com palavras, e não com símbolos. A resposta foi que não daria certo.",
+      "Três anos depois, a equipe dela já rodava o **FLOW-MATIC**, a primeira linguagem com comandos em palavras. Depois veio o COBOL, que ela ajudou a criar e que nos anos 1970 era a linguagem mais usada do mundo.",
+      "Ela não queria só facilitar a vida de quem programava. Queria trazer **outras pessoas** para dentro."
+     ],
+     "src": [
+      {
+       "t": "Universidade Yale, biografia (em inglês)",
+       "u": "https://president.yale.edu/biography-grace-murray-hopper"
+      },
+      {
+       "t": "Yale News (em inglês)",
+       "u": "https://news.yale.edu/2017/02/10/grace-murray-hopper-1906-1992-legacy-innovation-and-service?page=1"
+      },
+      {
+       "t": "Marinha dos Estados Unidos (em inglês)",
+       "u": "https://history.navy.mil/research/library/research-guides/modern-biographical-files-ndl/modern-bios-h/hopper-grace-murray-text.html"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Universidade Yale e Marinha dos Estados Unidos.",
+      "body": [
+       "Hoje a gente escreve um pedido em português e um programa responde. Parece invenção desta década. A ideia de conversar com a máquina usando palavras já tem mais de 70 anos, e uma defensora teimosa.",
+       {
+        "h": "A professora que se alistou"
+       },
+       "Grace Hopper nasceu em Nova York, em 1906, e fez doutorado em matemática em Yale. Dava aula na faculdade Vassar quando entrou para a reserva da Marinha, em dezembro de 1943. Foi parar em Harvard, diante de um dos primeiros computadores do país, o Mark I. Aprendeu a programá-lo e escreveu o manual. Tinha 561 páginas.",
+       {
+        "h": "O tradutor"
+       },
+       "Em 1952, ela criou o A-0, um compilador. É um programa que traduz o que a pessoa escreve para o código que a máquina entende. Antes, essa tradução dava muito mais trabalho para quem programava.",
+       "O passo seguinte foi trocar símbolo por palavra. Em vez de pedir que todo mundo pensasse como a máquina, ela fez a máquina chegar mais perto das pessoas.",
+       {
+        "h": "Do FLOW-MATIC ao COBOL"
+       },
+       "Em 1959, Hopper participou do grupo que deu origem ao COBOL, feito para negócios. Ela defendeu a adoção da linguagem dentro e fora das Forças Armadas. O biógrafo Kurt Beyer a considera a principal responsável pelo sucesso do COBOL nos anos 1960.",
+       {
+        "h": "A aposentadoria que não pegou"
+       },
+       "A Marinha a aposentou em 1966, por causa da idade. Ela chamou aquele de o dia mais triste da vida. Meses depois, foi chamada de volta. Só saiu em 1986, aos 79 anos, como contra-almirante e a militar mais velha em atividade no país. Morreu em 1992. Em 2016, recebeu a Medalha Presidencial da Liberdade.",
+       {
+        "h": "O que fica para quem cria produto"
+       },
+       "Em uma entrevista de 1980, ela disse que não adianta fazer nada se você não consegue comunicar. A tradução é nossa. O computador era o mesmo. O que mudou foi quem conseguia usar."
+      ]
+     }
+    },
+    {
+     "kind": "Giro carreira",
+     "title": "Trabalho, IA e vídeos de UX em três notícias",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Um terço das empresas diz que a IA abriu vagas para iniciantes",
+         "t": "Na pesquisa da Gallup, 34% aumentaram as vagas de entrada, e 23% reduziram. Os dados são dos Estados Unidos.",
+         "src": [
+          {
+           "t": "Gallup (em inglês)",
+           "u": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx"
+          },
+          {
+           "t": "WGLT, rádio pública americana (em inglês)",
+           "u": "https://www.wglt.org/2026-12-02/job-hunting-employers-prefer-critical-thinking-skills-to-ai-chops"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/vagas.png",
+          "alt": "Ilustração de três colunas: 34 por cento aumentou, 42 por cento sem efeito, 23 por cento reduziu",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Gallup e WGLT.",
+          "body": [
+           "Todo mês aparece uma manchete dizendo que a IA acabou com o primeiro emprego. Essa pesquisa traz um retrato menos dramático e mais misturado.",
+           {
+            "bars": [
+             [
+              "Sem efeito",
+              42,
+              "42%"
+             ],
+             [
+              "Aumentou",
+              34,
+              "34%"
+             ],
+             [
+              "Reduziu",
+              23,
+              "23%"
+             ]
+            ]
+           },
+           {
+            "h": "Quem respondeu"
+           },
+           "Foram 2.500 pessoas que decidem contratações nos Estados Unidos, em agosto. A pesquisa foi feita com a Lumina Foundation.",
+           {
+            "h": "O que mudou no critério"
+           },
+           "Para 68%, a IA mexeu no que procuram em um candidato. Em empresas de 500 a 999 funcionários, a fatia chega a 83%. Nas menores, com menos de dez, cai para 42%.",
+           {
+            "h": "Como ler com cuidado"
+           },
+           "O painel é formado por voluntários da internet, sem margem de erro calculada. E a pergunta mede a percepção do empregador, não a folha de pagamento. Também não dá para trazer o resultado direto para o Brasil.",
+           {
+            "h": "O que levar"
+           },
+           "A pergunta “a IA vai tirar a minha vaga?” talvez renda menos do que “o que muda na vaga que eu quero?”."
+          ]
+         }
+        },
+        {
+         "h": "Desemprego baixo, vaga mais exigente",
+         "t": "O Brasil teve 5,2% de desocupação no terceiro trimestre. No mundo, vagas que pedem IA crescem bem acima da média.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/carreira/menor-desemprego-da-serie-e-vagas-mais-seletivas-as-licoes-de-2026-para-quem-planeja-2027/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/escada.png",
+          "alt": "Ilustração de uma escada com degraus cada vez mais altos",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Exame, com dados do IBGE, da PwC e de Stanford.",
+          "body": [
+           "Dá para ter muita gente trabalhando e, ao mesmo tempo, sentir que ficou mais difícil mudar de cadeira. Os números de 2026 mostram as duas coisas.",
+           {
+            "nums": [
+             [
+              "5,2%",
+              "de desemprego, o menor para um terceiro trimestre desde 2012"
+             ],
+             [
+              "69%",
+              "de alta em vagas que pedem habilidades de IA, em 27 países"
+             ],
+             [
+              "9%",
+              "de alta no mercado total desses países"
+             ]
+            ]
+           },
+           {
+            "h": "Quem ficou para trás"
+           },
+           "No Brasil, cresceu para 2,5 milhões o grupo dos que desistiram de procurar. O IBGE também vê mais dificuldade de recolocação a partir dos 40 anos.",
+           {
+            "h": "O começo da carreira"
+           },
+           "Um estudo de Stanford, atualizado em agosto, calcula que jovens de 22 a 25 anos em ocupações muito expostas à IA estão 19% abaixo do esperado nos Estados Unidos. O ajuste vem de contratar menos, e não de demitir em massa.",
+           {
+            "h": "Um aviso sobre a fonte"
+           },
+           "A reportagem traz anúncios de um curso da própria Exame. Usei só os dados com origem citada e deixei os conselhos de lado."
+          ]
+         }
+        },
+        {
+         "h": "A seleção de vídeos de UX de 2026 fala de limite",
+         "t": "A lista do Nielsen Norman Group vai de abas bem usadas a um pedido: não terceirize a análise para a IA.",
+         "src": [
+          {
+           "t": "Nielsen Norman Group (em inglês)",
+           "u": "https://www.nngroup.com/articles/top-videos-2026/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/videos.png",
+          "alt": "Ilustração de uma tela de vídeo com um botão de tocar e uma lista ao lado",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Nielsen Norman Group.",
+          "body": [
+           "Se sobrar uma hora neste fim de semana, a lista publicada no dia de Natal é um bom cardápio. Os vídeos são em inglês.",
+           {
+            "h": "Cinco que combinam com quem faz produto"
+           },
+           {
+            "list": [
+             "**Complexo ou complicado:** por que uma tela cheia pode ser ótima para um especialista.",
+             "**Abas do jeito certo:** a diferença entre navegar e trocar de assunto na mesma página.",
+             "**Design e desenvolvimento:** cinco dicas para trabalhar junto.",
+             "**Não terceirize a análise para a IA:** os riscos de deixar a máquina interpretar pesquisa.",
+             "**Pedidos de última hora:** como ajudar as áreas a pedir com intenção."
+            ]
+           },
+           {
+            "h": "O fio que liga"
+           },
+           "Quase todos tratam de clareza: com quem usa, com quem constrói e com quem pede. A leitura é nossa.",
+           {
+            "h": "Um jeito de assistir"
+           },
+           "Escolha um só. Anote uma tela sua em que a ideia caberia. Conhecimento que não encontra uma tela vira só mais uma aba aberta."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "De PO para PM",
+     "title": "Saber discordar vale mais no currículo do que saber usar a ferramenta",
+     "img": {
+      "src": "img/2026-12-26/conversa.png",
+      "alt": "Ilustração de duas pessoas conversando. Uma diz: vejo de outro jeito, posso mostrar? A outra responde: pode, me conta",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A gente corre para aprender a ferramenta nova. Os empregadores ouvidos pela Gallup nos Estados Unidos colocaram **usar IA em último lugar** entre as habilidades muito importantes para iniciantes.",
+      {
+       "bars": [
+        [
+         "Comunicação",
+         83,
+         "83%"
+        ],
+        [
+         "Discordar com respeito",
+         69,
+         "69%"
+        ],
+        [
+         "Pensamento crítico",
+         68,
+         "68%"
+        ],
+        [
+         "Adaptação",
+         65,
+         "65%"
+        ],
+        [
+         "Ferramentas de IA",
+         30,
+         "30%"
+        ]
+       ]
+      },
+      "A segunda da lista descreve boa parte do trabalho de produto: ouvir um “eu quero isso”, entender o motivo e propor outra coisa sem quebrar a relação."
+     ],
+     "src": [
+      {
+       "t": "Gallup (em inglês)",
+       "u": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx"
+      },
+      {
+       "t": "WGLT, rádio pública americana (em inglês)",
+       "u": "https://www.wglt.org/2026-12-02/job-hunting-employers-prefer-critical-thinking-skills-to-ai-chops"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Gallup e WGLT.",
+      "body": [
+       "Priorizar é uma forma educada de dizer não. Por isso, a pesquisa fala com quem está saindo da rotina de organizar a fila para a de decidir o que entra nela.",
+       {
+        "h": "O que eles chamam de discordar bem"
+       },
+       "Courtney Brown, da Lumina Foundation, descreve assim: conseguir discordar de um colega, olhar os vários lados e ouvir com civilidade, talvez até chegar a um meio-termo.",
+       {
+        "h": "A habilidade difícil de achar"
+       },
+       "Quase metade dos empregadores, 48%, diz que é difícil encontrar pensamento crítico. É mais do que os 38% que têm a mesma dificuldade com ferramentas de IA.",
+       {
+        "h": "Um exemplo nosso"
+       },
+       {
+        "defs": [
+         [
+          "Só obedecer",
+          "“Tudo bem, coloco na fila.”"
+         ],
+         [
+          "Só barrar",
+          "“Não dá, a fila está cheia.”"
+         ],
+         [
+          "Discordar com respeito",
+          "“Entendi que o cliente liga para saber se o pagamento saiu. Antes do relatório novo, posso testar um aviso automático com dez clientes? Se as ligações não caírem, a gente faz o relatório.”"
+         ]
+        ]
+       },
+       "A terceira frase repete o problema, propõe um teste menor e combina o que faria mudar de ideia.",
+       {
+        "h": "Não é para largar a IA"
+       },
+       "Somando quem acha importante e muito importante, a ferramenta chega a 65%. Ela conta. Só não substitui a conversa.",
+       {
+        "h": "O limite"
+       },
+       "A pesquisa trata de vagas de entrada, nos Estados Unidos, com participantes que se inscreveram pela internet. Serve como pista, e não como sentença."
+      ]
+     }
+    },
+    {
+     "kind": "Técnica de UX",
+     "title": "Design system: a caixa de peças que evita dez versões do mesmo botão",
+     "img": {
+      "src": "img/2026-12-26/pecas.png",
+      "alt": "Ilustração de peças de interface soltas que se encaixam em uma tela",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Abra cinco telas do mesmo sistema. O botão de confirmar tem o mesmo nome, a mesma cor e o mesmo lugar em todas? Se não tem, cada tela obriga a pessoa a aprender de novo.",
+      "Um **design system** é o acordo que resolve isso: peças prontas, regras de uso e decisões que todo mundo segue. O Nielsen Norman Group publicou um guia em dezembro."
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group (em inglês)",
+       "u": "https://www.nngroup.com/articles/design-systems-101/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Nielsen Norman Group, em artigo de Therese Fessenden, de 4 de dezembro.",
+      "body": [
+       "É mais do que uma biblioteca de botões. A autora fala em uma coleção viva de peças e padrões, que serve para manter tudo coerente quando há muitas telas e muitas equipes.",
+       {
+        "h": "O que tem dentro"
+       },
+       {
+        "defs": [
+         [
+          "Componentes",
+          "Botão, campo, aviso, tabela, janela. Cada um com nome, uso e estados."
+         ],
+         [
+          "Padrões",
+          "Como as peças se juntam para formar uma tela ou um fluxo."
+         ],
+         [
+          "Tokens",
+          "Decisões com nome, como a cor de alerta. Mudou no lugar certo, mudou em todos."
+         ],
+         [
+          "Regras",
+          "O que é recomendação e o que é obrigatório, como acessibilidade."
+         ]
+        ]
+       },
+       {
+        "h": "Três caminhos"
+       },
+       {
+        "steps": [
+         "**Adotar** um pronto, inteiro. É rápido e combina com produto interno, mas dá pouca identidade.",
+         "**Adaptar** um existente, como o Material, do Google, ou o Carbon, da IBM. É o caminho da maioria.",
+         "**Criar** do zero. Só compensa quando o que existe não atende. É o mais caro."
+        ]
+       },
+       {
+        "h": "O time mínimo"
+       },
+       "Uma pessoa de interação, uma de visual e uma de desenvolvimento. Conteúdo, pesquisa e acessibilidade ajudam em tempo parcial.",
+       {
+        "h": "Por que ficou mais importante com a IA"
+       },
+       "O artigo lembra que um sistema bem documentado é uma referência estável para o que a IA gera. Sem ele, cada pedido devolve um botão diferente.",
+       {
+        "h": "Quando não vale"
+       },
+       "Para um protótipo de uma semana ou uma tela única, é peso demais."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "Cash management",
+   "intro": "O caminho de volta de uma TED, os relógios da norma e um dicionário que muda com a reforma.",
+   "items": [
+    {
+     "kind": "Aula de cash out",
+     "lead": true,
+     "capa": true,
+     "title": "O dinheiro saiu, bateu na porta errada e voltou. O que acontece com uma TED devolvida",
+     "img": {
+      "src": "img/2026-12-26/devolucao.png",
+      "alt": "Ilustração de uma TED que vai de um banco a outro e volta com o código 2, conta inválida",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A empresa pagou o fornecedor às 10h. Às 11h, o dinheiro está de volta na conta. Ninguém apertou “cancelar”. O pagamento foi feito, liquidado e **devolvido pelo banco que recebeu**.",
+      "Uma TED liquidada não é desfeita. A devolução é **uma nova transferência**, no sentido contrário, com um código que diz o motivo. Quem trata as duas como uma coisa só perde o rastro.",
+      "No texto completo: o prazo de 60 minutos, os códigos que mais ajudam e a chave que liga a volta à ida."
+     ],
+     "src": [
+      {
+       "t": "Resolução BCB 256",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=256"
+      },
+      {
+       "t": "Catálogo de Serviços do SFN, volume IV (PDF)",
+       "u": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_IV_Versao_513.pdf"
+      },
+      {
+       "t": "Catálogo de Serviços do SFN, volume II (PDF)",
+       "u": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_II_Versao_513.pdf"
+      },
+      {
+       "t": "Dicionário de Domínios, 24/12 (planilha)",
+       "u": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Documentos_auxiliares/Dicionario_dominios/Dom20261224.xls"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resolução BCB 256, Catálogo de Serviços do SFN e Dicionário de Domínios do Banco Central.",
+      "body": [
+       "Vamos seguir uma TED de R$ 8.400, com valores e horários inventados por nós, para ver onde cada regra entra.",
+       {
+        "steps": [
+         "**10h00.** O banco debita a empresa que paga. A partir daqui, ele tem até 30 minutos para mandar a ordem ao sistema de liquidação.",
+         "**10h20.** A TED é liquidada. O dinheiro saiu de um banco e entrou no outro.",
+         "**10h35.** O banco que recebeu não encontra a conta informada.",
+         "**Até 11h20.** Ele precisa devolver. O limite é de 60 minutos depois da liquidação, dentro do horário do sistema."
+        ]
+       },
+       {
+        "h": "Quando o banco é obrigado a aceitar"
+       },
+       "Quem recebe a TED tem de dar andamento a ela se o beneficiário estiver bem identificado e se a operação combinar com a autorização daquele banco. Se faltar uma dessas condições, vale o prazo de 60 minutos para a volta. Quando há indício de irregularidade, a norma aceita mais tempo, só pelo necessário para apurar.",
+       {
+        "h": "A mensagem da volta"
+       },
+       "No STR, ela se chama **STR0010**. No outro trilho, o Sitraf, é a **PAG0111**. As duas carregam três informações que valem ouro: o valor, o código do motivo e o **número de controle da transferência original**.",
+       "Esse último campo é a chave da conciliação. Com ele, a volta encontra a ida sem ninguém procurar por valor e data. Dois pagamentos de R$ 8.400 no mesmo dia deixam de ser um mistério.",
+       {
+        "h": "Os códigos, por atitude"
+       },
+       {
+        "defs": [
+         [
+          "Corrigir o cadastro: 1, 2, 3, 5 e 84",
+          "Conta encerrada, agência ou conta inválida, CPF ou CNPJ ausente ou divergente, titularidade diferente e conta inválida para aquele tipo de transação."
+         ],
+         [
+          "Parar e apurar: 9, 19 e 31",
+          "Fraude, ligação com terrorismo e CPF ou CNPJ inapto na Receita."
+         ],
+         [
+          "Conferir antes de pagar de novo: 18",
+          "Valor em duplicidade."
+         ],
+         [
+          "Falar com o cliente: 61 e 70",
+          "Limite do tipo de conta superado e devolução pedida pelo cliente do banco que recebeu."
+         ]
+        ]
+       },
+       "Os códigos são do Banco Central. O agrupamento por atitude é nosso.",
+       {
+        "h": "O erro mais caro"
+       },
+       "Reenviar no automático. Se o cadastro não mudou, a segunda TED volta também. Se o fornecedor já recebeu por outro meio, a empresa paga duas vezes. Uma boa regra de produto separa três estados: **devolvido**, **corrigido** e **reapresentado**.",
+       {
+        "h": "O que medir"
+       },
+       {
+        "list": [
+         "Quantas devoluções voltaram ligadas à ordem original sem trabalho manual.",
+         "Quanto tempo o valor ficou parado até o cliente ser avisado.",
+         "Quantos favorecidos geraram a segunda devolução pelo mesmo motivo."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "kind": "Regra em vigor",
+     "title": "Uma TED tem 30 minutos para sair e 60 para chegar",
+     "img": {
+      "src": "img/2026-12-26/relogios.png",
+      "alt": "Ilustração de dois relógios, um de 30 e outro de 60 minutos",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A TED tem pressa por norma. A Resolução BCB 256 define quanto tempo cada banco pode segurar o dinheiro.",
+      {
+       "defs": [
+        [
+         "30 minutos",
+         "Do débito na conta de quem paga até o envio ao sistema de liquidação."
+        ],
+        [
+         "60 minutos",
+         "Da liquidação entre os bancos até o crédito na conta de quem recebe."
+        ],
+        [
+         "Mesmo dia",
+         "O débito no cliente e a liquidação entre bancos precisam acontecer na mesma data."
+        ]
+       ]
+      },
+      "A regra também ganhou **duas travas**, em 2025 e em 2026."
+     ],
+     "src": [
+      {
+       "t": "Resolução BCB 256",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=256"
+      },
+      {
+       "t": "Resolução BCB 497",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=497"
+      },
+      {
+       "t": "Resolução BCB 595",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=595"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resoluções BCB 256, 497 e 595.",
+      "body": [
+       "Prazo de pagamento parece detalhe técnico até o fornecedor ligar perguntando onde está o dinheiro. Aí, cada minuto precisa ter um dono.",
+       {
+        "h": "Quando o relógio pode parar"
+       },
+       "Se houver sinal de irregularidade, os dois bancos podem passar do prazo pelo tempo estritamente necessário para apurar. A palavra importante é “necessário”. Segurar sem motivo registrado não está coberto por essa exceção.",
+       {
+        "h": "Trava 1: R$ 15 mil"
+       },
+       "Desde setembro de 2025, uma instituição que se conecta à rede do sistema financeiro por um provedor externo não pode emitir TED de cliente a partir de R$ 15 mil. A saída é usar um provedor credenciado pelo Banco Central e comprovar, com auditoria independente, que as chaves de assinatura não são divididas com ele e que cada transação é conferida antes de assinar, entre outros pontos.",
+       {
+        "h": "Trava 2: apostas"
+       },
+       "Desde a medida provisória de 25 de setembro de 2026, quem envia e quem recebe TED tem de impedir pagamentos destinados a apostas de quota fixa, as bets. Só passam os valores do encerramento das operações e da devolução ao apostador.",
+       {
+        "h": "O que isso pede de um processo"
+       },
+       {
+        "list": [
+         "Registrar a hora do débito, do envio, da liquidação e do crédito. Sem as quatro, não dá para provar o prazo.",
+         "Guardar o motivo quando a operação fica parada para análise.",
+         "Ter um alerta antes de estourar, e não um relatório depois."
+        ]
+       },
+       "Essa lista é uma leitura nossa das regras, e não um texto do Banco Central."
+      ]
+     }
+    },
+    {
+     "kind": "Normas da semana",
+     "title": "O que o Banco Central publicou de 20 a 26 de dezembro",
+     "img": {
+      "src": "img/2026-12-26/dicionario.png",
+      "alt": "Ilustração de um dicionário com códigos de devolução e o código 29 para o IBS",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Nenhuma norma saiu no feriado. Na manhã do dia 24, porém, houve um aviso discreto que mexe com a língua que os bancos usam para conversar.",
+      {
+       "h": "Novo na nossa lista"
+      },
+      {
+       "defs": [
+        [
+         "Comunicado 46.524, 24/12",
+         "Publica uma nova versão do Dicionário de Domínios, a tabela com os códigos aceitos nas mensagens entre bancos. É o explicado de hoje, no texto completo."
+        ]
+       ]
+      },
+      {
+       "h": "As outras da janela"
+      },
+      {
+       "defs": [
+        [
+         "Resolução BCB 639, no Diário Oficial de 21/12",
+         "Limita o uso do dinheiro recebido à noite, em fins de semana e feriados. Vale a partir de 1º de março de 2027."
+        ],
+        [
+         "Resoluções BCB 640 e CMN 5.361, 23/12",
+         "Definem como registrar créditos fiscais: pelo valor que a instituição tem direito a compensar ou receber de volta, sem juros, salvo se a lei mandar corrigir."
+        ],
+        [
+         "Instrução Normativa 799, 23/12",
+         "Adia para janeiro de 2028 algumas contas contábeis de operações de proteção, o hedge."
+        ],
+        [
+         "Instrução Normativa 800, 23/12",
+         "Muda o arquivo de dados de crédito, o documento 3040."
+        ],
+        [
+         "Comunicado 46.529, 24/12",
+         "Anuncia o fim do serviço automático de troca de senhas do Sisbacen, o SENHAWS."
+        ]
+       ]
+      }
+     ],
+     "src": [
+      {
+       "t": "Comunicado 46.524",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46524"
+      },
+      {
+       "t": "Dicionário de Domínios (planilha)",
+       "u": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Documentos_auxiliares/Dicionario_dominios/Dom20261224.xls"
+      },
+      {
+       "t": "Resolução BCB 639",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639"
+      },
+      {
+       "t": "Resolução BCB 640",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=640"
+      },
+      {
+       "t": "Resolução CMN 5.361",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5361"
+      },
+      {
+       "t": "Instrução Normativa BCB 799",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=799"
+      },
+      {
+       "t": "Instrução Normativa BCB 800",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=800"
+      },
+      {
+       "t": "Comunicado 46.529",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46529"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Comunicado 46.524, Circular 3.970 e Dicionário de Domínios do Banco Central.",
+      "body": [
+       "Quando um banco devolve uma TED, ele não escreve “oi, a conta não existe”. Ele manda o número 2. O outro banco entende porque os dois usam o mesmo dicionário.",
+       {
+        "h": "O que é"
+       },
+       "Uma planilha pública com mais de 9 mil linhas. Cada uma traz o nome do campo, o código, o significado e quatro datas: quando ele entra e quando sai, no ambiente de testes e no de verdade.",
+       {
+        "h": "O que chama a atenção nesta versão"
+       },
+       "A aba de ativações traz um código só: **29, IBS**, no campo CodSefaz, que até aqui listava as secretarias da Fazenda e o Simples Nacional. Vale a partir de **4 de janeiro de 2027**, nos dois ambientes no mesmo dia. O IBS é um dos impostos criados pela reforma tributária.",
+       {
+        "h": "A reforma já tinha passado por aqui"
+       },
+       "Na lista de motivos de devolução, o código 86 trata de pagamento indevido de CBS, o outro imposto novo, e vale desde junho. O 87 trata de dinheiro destinado a apostas ilegais, desde outubro. Dá para ler as mudanças do país pela tabela.",
+       {
+        "h": "O detalhe que derruba processo"
+       },
+       "O dicionário muda por data, e não por versão do sistema. O Banco Central avisa que as datas de ativação e de desativação de cada código devem ser respeitadas. Código fixo dentro de uma planilha local envelhece em silêncio.",
+       {
+        "h": "Uma curiosidade"
+       },
+       "O Comunicado 46.525, publicado três minutos depois com o mesmo assunto, aparece como cancelado. Vale o 46.524."
+      ]
+     }
+    },
+    {
+     "kind": "Giro do setor",
+     "title": "O que mexeu com pagamentos e bancos",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "O app do Banco do Brasil agora vende linha de celular",
+         "t": "O chip virtual dos Correios custa R$ 5, com planos pré-pagos de R$ 30 a R$ 75. É pago na própria conta.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/esim.jpg",
+          "alt": "Pessoa usa o celular em uma rodoviária",
+          "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "O banco já vendia celular, seguro e recarga. Faltava a linha. Agora dá para sair do aplicativo com tudo.",
+           {
+            "h": "Como funciona"
+           },
+           "O cliente escolhe o plano, confere se o aparelho aceita chip virtual e paga com débito em conta, poupança, cartão ou pontos. Recebe um QR Code para instalar. Os planos têm de 10 a 35 gigabytes.",
+           {
+            "h": "A parte interessante está atrás da tela"
+           },
+           "Segundo o banco, a venda usa a mesma estrutura dos cartões-presente. Ou seja: em vez de construir um caminho novo, reaproveitou um que já sabia cobrar, entregar um código e avisar o cliente.",
+           {
+            "h": "Onde ainda há atrito"
+           },
+           "A linha só é ativada depois de uma ligação telefônica. A compra é digital, e o último passo, nem tanto.",
+           {
+            "h": "Por que importa para pagamentos"
+           },
+           "Quando o banco vira loja, cada venda cria cobrança, repasse ao parceiro, estorno e conciliação. O produto parece ser telefonia. O trabalho de fundo é o de sempre."
+          ]
+         }
+        },
+        {
+         "h": "As mensagens entre bancos já têm data para mudar em 2027",
+         "t": "A versão 5.14 do catálogo que padroniza TED, Pix e câmbio entra no ar entre maio e junho.",
+         "src": [
+          {
+           "t": "Comunicado 46.472",
+           "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46472"
+          },
+          {
+           "t": "Banco Central, comunicação de dados",
+           "u": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-26/catalogo.png",
+          "alt": "Ilustração de um calendário de 2027 com quatro datas marcadas",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Comunicado 46.472 do Banco Central.",
+          "body": [
+           "Mudar uma mensagem entre bancos é como trocar o trilho com o trem andando. Por isso, o calendário sai com meses de antecedência.",
+           {
+            "defs": [
+             [
+              "5 de fevereiro",
+              "Prazo para enviar propostas de mudança dos serviços autorregulados."
+             ],
+             [
+              "25 de março",
+              "Data-limite para a publicação do catálogo novo."
+             ],
+             [
+              "22 de maio",
+              "Entram em produção as mensagens de câmbio."
+             ],
+             [
+              "14 de junho",
+              "Começam os testes das demais mensagens e do Pix."
+             ],
+             [
+              "26 de junho",
+              "Produção das demais mensagens, incluindo as da TED."
+             ],
+             [
+              "27 de junho",
+              "Produção no sistema do Pix."
+             ]
+            ]
+           },
+           {
+            "h": "O meio-dia do Pix"
+           },
+           "No dia 27 de junho, um domingo, as mensagens que pagam e devolvem Pix terão 12 horas de convivência entre a versão antiga e a nova. Depois do meio-dia, só a nova vale.",
+           {
+            "h": "Como usar esse calendário"
+           },
+           "O intervalo entre a publicação e os testes é de menos de três meses. Quem espera o catálogo final para começar a ler perde o tempo de discutir o impacto. Uma opção é reservar desde já a semana de 14 de junho."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Outros bancos",
+     "title": "O BTG juntou maquininha, cartão entre empresas e divisão do pagamento",
+     "img": {
+      "src": "img/2026-12-26/cartaob2b.png",
+      "alt": "Ilustração de um cartão B2B e de uma maquininha",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "O fornecedor quer receber hoje. O comprador quer pagar depois. O **BTG Pay**, lançado em setembro, tenta resolver a briga colocando o banco no meio: um lado recebe na hora, o outro usa o limite aprovado.",
+      "A plataforma reúne maquininha, **cartão B2B** e split payment, que separa o valor na hora do pagamento. Conversa com mais de 200 sistemas de gestão."
+     ],
+     "src": [
+      {
+       "t": "Exame, 11 de setembro",
+       "u": "https://exame.com/negocios/btg-pay-btg-inicia-operacao-de-plataforma-de-pagamentos-para-empresas-com-cartao-b2b-e-maquininha/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Exame, em reportagem de 11 de setembro de 2026.",
+      "body": [
+       "Não é notícia de hoje, mas é uma boa leitura de sábado para entender para onde vai o pagamento entre empresas.",
+       {
+        "h": "O problema"
+       },
+       "Prazo entre empresas costuma ser combinado por fora: um boleto para 30 dias, uma ligação, um e-mail. O pagamento chega depois, sem o contexto da negociação. A proposta é negociar o prazo dentro da própria transação.",
+       {
+        "h": "O tamanho que o banco enxerga"
+       },
+       {
+        "bars": [
+         [
+          "TED e Pix entre empresas",
+          35,
+          "R$ 35 tri"
+         ],
+         [
+          "Boletos entre empresas",
+          11,
+          "R$ 11 tri"
+         ],
+         [
+          "Maquininhas",
+          4.5,
+          "R$ 4,5 tri"
+         ]
+        ]
+       },
+       "São estimativas do próprio BTG para o mercado inteiro, e não volume conquistado.",
+       {
+        "h": "A frase que resume a estratégia"
+       },
+       "Rogério Stallone, sócio do banco, fala em quatro dores do empreendedor: receber, pagar, conciliar e se financiar. Repare que três delas são operação, e só uma é crédito.",
+       {
+        "h": "O limite"
+       },
+       "Por enquanto, o cartão B2B só funciona dentro do BTG Pay. Um meio de pagamento cresce quando os dois lados já estão lá, e isso leva tempo. A reportagem não informa quantos clientes usam."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
