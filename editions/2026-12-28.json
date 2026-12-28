@@ -1,0 +1,2389 @@
+{
+ "date": "2026-12-28",
+ "n": 6,
+ "lead": "Uma ilha à espera de uma decisão, uma chave que ficou com o porteiro e quatro antas a caminho de casa.",
+ "sections": [
+  {
+   "id": "mundo",
+   "name": "Brasil e mundo",
+   "intro": "Um fim de ano que não desacelera, um prazo que ganhou fôlego e uma jardineira de quatro patas.",
+   "items": [
+    {
+     "kind": "Giro Brasil",
+     "title": "Seis notícias do país para começar a semana sabendo",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Dois bombeiros morrem em incêndio no Rio, e um suspeito é preso",
+         "t": "O fogo começou no subsolo de uma loja no Méier, no domingo de manhã. A polícia diz que câmeras mostram um homem ateando as chamas.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos"
+          },
+          {
+           "t": "CNN Brasil",
+           "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/suspeito-incendio-loja-bairro-meier-rj-preso/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/bombeiros.png",
+          "alt": "Ilustração de um caminhão de bombeiros à noite",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e CNN Brasil.",
+          "body": [
+           "O quartel foi chamado às 5h51 de domingo. Onze minutos depois, a primeira equipe já estava na porta da loja, no Méier, na zona norte do Rio. Dois dos bombeiros que combateram o fogo morreram.",
+           {
+            "h": "Quem são"
+           },
+           "Renato Rodrigues de Carvalho Junior e Guilherme Alexander de Castro Souza. Um terceiro bombeiro ficou gravemente ferido, e uma pessoa em situação de rua também se machucou.",
+           {
+            "h": "Por que era tão difícil"
+           },
+           "O fogo estava no subsolo, com pouca ventilação e acesso por uma escada em espiral. A CNN descreve visibilidade zero e calor de até 800 graus. Cerca de 30 viaturas de 14 quartéis trabalharam ali. Às 21h, ainda havia chamas.",
+           {
+            "h": "A investigação"
+           },
+           "A Polícia Civil prendeu um homem. Segundo ela, ele arrombou os fundos da loja, usou uma tocha para enxergar e provocou o incêndio onde ficavam as mercadorias. A polícia afirma que câmeras registraram a cena.",
+           {
+            "h": "O que falta ouvir"
+           },
+           "A reportagem não traz a versão da defesa nem diz por qual crime ele deve responder. Preso e suspeito não é o mesmo que condenado, e por isso não publicamos o nome.",
+           {
+            "h": "O que fica"
+           },
+           "Para quem passa na rua, um subsolo é só um depósito. Para quem apaga fogo, é um lugar sem janela e com uma saída. Rota de fuga e ventilação parecem burocracia até alguém precisar delas."
+          ]
+         }
+        },
+        {
+         "h": "Outra casa de repouso pega fogo, agora em São Paulo",
+         "t": "Uma idosa de 78 anos morreu na zona leste. Os bombeiros dizem que o imóvel não tinha o auto de vistoria.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp"
+          },
+          {
+           "t": "CNN Brasil",
+           "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/idosa-de-78-anos-morre-em-incendio-dentro-de-casa-de-repouso-na-zona-leste-de-sao-paulo/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/vistoria.png",
+          "alt": "Ilustração de uma ficha de segurança com três itens ainda sem resposta",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e CNN Brasil.",
+          "body": [
+           "Dois dias depois da tragédia de Porto Belo, em Santa Catarina, o país acordou com outra notícia parecida. Desta vez, na Vila Curuçá, na zona leste de São Paulo, na madrugada de domingo.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Uma moradora de 78 anos foi socorrida, mas não resistiu às queimaduras. Outras idosas ficaram feridas. A Agência Brasil fala em quatro. A CNN fala em cinco vítimas levadas ao hospital, com idades entre 60 e 96 anos.",
+           {
+            "h": "A primeira pista"
+           },
+           "Um ventilador pode ter entrado em curto-circuito. É só um indício. A perícia foi chamada para dizer onde e como o fogo começou.",
+           {
+            "h": "A diferença para Porto Belo"
+           },
+           {
+            "defs": [
+             [
+              "Porto Belo",
+              "A prefeitura disse que os alvarás estavam regulares."
+             ],
+             [
+              "São Paulo",
+              "Os bombeiros informam que faltava o AVCB, o auto de vistoria que atesta as condições contra incêndio."
+             ]
+            ]
+           },
+           {
+            "h": "O outro lado"
+           },
+           "A responsável disse que a casa funciona nesse endereço desde outubro e que apresentou aos bombeiros a documentação da licença de funcionamento.",
+           {
+            "h": "O que não dá para concluir"
+           },
+           "Que a falta do documento causou o fogo. As reportagens não afirmam isso. A polícia vai apurar a causa e as responsabilidades.",
+           {
+            "h": "Uma pergunta para fazer"
+           },
+           "Quem visita um lugar para a mãe ou para a avó costuma olhar o quarto e a comida. Vale pedir também o AVCB e perguntar quantas pessoas trabalham de madrugada. A sugestão é nossa, a partir dos dois casos."
+          ]
+         }
+        },
+        {
+         "h": "Polícia Federal prende advogado que pedia ataque na posse",
+         "t": "Os vídeos falavam em atirar no presidente e em apoiadores no dia 5 de janeiro. A defesa ainda não tinha se manifestado.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula"
+          },
+          {
+           "t": "InfoMoney",
+           "u": "https://www.infomoney.com.br/politica/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/"
+          },
+          {
+           "t": "CNN Brasil",
+           "u": "https://www.cnnbrasil.com.br/politica/pf-prende-advogado-que-ameacou-matar-lula-e-apoiadores/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/posse.jpg",
+          "alt": "Autoridades de costas, na rampa, diante de uma multidão na Praça dos Três Poderes",
+          "credit": "Tânia Rego/Agência Brasil",
+          "cap": "Cerimônia de posse presidencial, em Brasília"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil, InfoMoney e CNN Brasil.",
+          "body": [
+           "Faltam oito dias para a posse. A segurança da festa virou parte da notícia antes da própria festa.",
+           {
+            "h": "O que aconteceu"
+           },
+           "No sábado, a Polícia Federal prendeu um advogado em Uberlândia, em Minas Gerais. Ele é investigado por incitar, em vídeos nas redes, um atentado contra o presidente Lula e quem for à cerimônia. A apuração foi aberta no dia 22, a pedido de deputados do PT.",
+           {
+            "h": "Onde isso se encaixa"
+           },
+           "Segundo a InfoMoney, ele era um dos alvos da Operação Ante Impetum, de 23 de dezembro, sobre grupos que discutiam ataques em torno da posse. A Polícia Civil do Distrito Federal cumpriu 15 mandados de busca em oito estados. A agência de inteligência do governo acompanhava essas conversas desde setembro.",
+           {
+            "h": "O que diz a defesa"
+           },
+           "Até a publicação das reportagens, nada. A CNN informa que não conseguiu contato.",
+           {
+            "h": "Por que não publicamos o nome"
+           },
+           "Porque ainda é uma investigação, e porque repetir nome e ameaça ajuda a mensagem a circular.",
+           {
+            "h": "Onde fica a linha"
+           },
+           "Criticar um presidente é direito de qualquer pessoa. Pedir que alguém pegue em arma é outra coisa, e a lei trata assim. Quem decide se houve crime é a Justiça.",
+           {
+            "h": "O que acompanhar"
+           },
+           "As regras de acesso à Esplanada. Quem pensa em ir deve esperar as orientações oficiais."
+          ]
+         }
+        },
+        {
+         "h": "O alerta máximo de calor vai até amanhã à noite",
+         "t": "Dez estados e o Distrito Federal podem ficar 5 graus acima da média. No Norte, o aviso é de chuva forte.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade"
+          },
+          {
+           "t": "Agência Brasil, sobre o Rio",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/leque.jpg",
+          "alt": "Mulher se abana com um leque azul em uma rua com ônibus ao fundo",
+          "credit": "Fernando Frazão/Agência Brasil",
+          "cap": "Calor no Rio de Janeiro, em 24 de dezembro"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "O Brasil está com três previsões do tempo ao mesmo tempo. Calor em um pedaço, ar seco em outro e chuva forte no de cima.",
+           {
+            "h": "O calor"
+           },
+           "O aviso do Inmet é de grande perigo, o nível mais alto, e vale até as 23h59 de terça-feira, 29. Ele aparece quando a temperatura fica pelo menos 5 graus acima da média por vários dias seguidos.",
+           {
+            "nums": [
+             [
+              "10",
+              "estados no alerta, além do Distrito Federal"
+             ],
+             [
+              "40°C",
+              "no Rio, no sábado"
+             ],
+             [
+              "44,9",
+              "foi o índice de calor, que soma a umidade"
+             ]
+            ]
+           },
+           {
+            "h": "No Rio"
+           },
+           "A previsão era de alívio nesta segunda e de volta aos 40 graus na quarta-feira. A cidade está no nível máximo do protocolo de calor desde o dia 23.",
+           {
+            "h": "A chuva"
+           },
+           "O aviso até terça é para Acre, Amazonas, Rondônia e partes de Mato Grosso, com vento de até 60 quilômetros por hora. Vale evitar árvore, fio caído e rua alagada.",
+           {
+            "h": "Por que o número da sensação importa"
+           },
+           "O suor esfria o corpo quando evapora. Com ar úmido, ele evapora menos. Por isso, 40 graus com umidade podem pesar mais do que o termômetro sugere.",
+           {
+            "h": "O que fazer com isso"
+           },
+           {
+            "list": [
+             "Troque a caminhada do almoço pela do começo da manhã.",
+             "Ligue para quem mora só, principalmente os mais velhos.",
+             "Leve água, mesmo em trajeto curto."
+            ]
+           },
+           "A lista é nossa e não substitui a orientação da Defesa Civil ou de um médico."
+          ]
+         }
+        },
+        {
+         "h": "Sem luz no Rio: a Light responde, e 25 mil seguem no escuro",
+         "t": "A empresa cita clima extremo e ligações clandestinas. Domingo foi o quinto dia de calor máximo.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/termometro.jpg",
+          "alt": "Relógio de rua com o visor apagado sob céu azul, com a torre da Central do Brasil ao fundo",
+          "credit": "Fernando Frazão/Agência Brasil",
+          "cap": "Centro do Rio, em 24 de dezembro"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Ontem contamos que a Justiça mandou a Light religar a energia em 24 horas e avisamos que faltava a versão da empresa. Ela veio.",
+           {
+            "nums": [
+             [
+              "25.799",
+              "unidades sem luz na capital, às 11h37 de domingo"
+             ],
+             [
+              "30.519",
+              "no estado"
+             ],
+             [
+              "1,4 mil",
+              "profissionais nas ruas, segundo a empresa"
+             ]
+            ]
+           },
+           {
+            "h": "O que diz a Light"
+           },
+           "Que reforçou as equipes e separou 200 geradores para emergências. Ela atribui as quedas a eventos climáticos extremos e ao que chama de “elevado número de ligações clandestinas”, que sobrecarregam a rede.",
+           {
+            "h": "O que dizem os moradores e a Defensoria"
+           },
+           "Há relatos de dias seguidos no escuro. A Defensoria Pública lembrou, na ação da semana passada, que sem luz também falham a água, a geladeira e os aparelhos de saúde.",
+           {
+            "h": "Duas coisas podem ser verdade"
+           },
+           "Furto de energia sobrecarrega a rede. E uma concessionária precisa planejar para o calor de uma cidade quente. Uma explicação não apaga a outra. Essa leitura é nossa.",
+           {
+            "h": "O que falta saber"
+           },
+           "Se o prazo da Justiça foi cumprido e se a multa será cobrada. A reportagem não responde.",
+           {
+            "h": "Se acontecer com você"
+           },
+           "Anote o número do protocolo e o horário de cada contato. É a prova mais simples para pedir ressarcimento depois."
+          ]
+         }
+        },
+        {
+         "h": "O que o Congresso deixou para fevereiro",
+         "t": "Ônibus gratuito no fim de semana, apostas e a lei da IA estão na fila. A volta é no dia 1º.",
+         "src": [
+          {
+           "t": "CNN Brasil",
+           "u": "https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/congresso.png",
+          "alt": "Ilustração de um prédio com colunas e a frase: volta em 1º de fevereiro",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: CNN Brasil.",
+          "body": [
+           "Todo mundo tem uma lista de coisas para depois do recesso. A do governo no Congresso é longa e tem dono, prazo e briga.",
+           {
+            "h": "Na fila"
+           },
+           {
+            "defs": [
+             [
+              "Tarifa zero",
+              "Proposta para ônibus e trilhos gratuitos nos fins de semana. O governo fala em R$ 12 bilhões. O Ipea estima de R$ 13,5 bilhões a R$ 15,4 bilhões por ano."
+             ],
+             [
+              "Fim das apostas on-line",
+              "A medida provisória perde a validade em 4 de março se não for votada."
+             ],
+             [
+              "Lei da inteligência artificial",
+              "O relator, Aguinaldo Ribeiro, deve apresentar um novo texto em fevereiro. Responsabilidade e direito autoral ainda dividem."
+             ],
+             [
+              "Combate à misoginia",
+              "O projeto está parado na Câmara."
+             ]
+            ]
+           },
+           {
+            "h": "O que já passou"
+           },
+           "O fim da escala 6x1 é a mudança que mais gente vai sentir. A semana de trabalho passou para 42 horas e depois cai para 40.",
+           {
+            "h": "O outro lado da conta"
+           },
+           "Promessa de governo não é voto garantido. Cada item precisa de maioria, e emendas à Constituição pedem três quintos dos votos, em dois turnos, em cada Casa.",
+           {
+            "h": "O que olhar"
+           },
+           "Na tarifa zero, a pergunta é quem paga. Na lei da IA, é quem responde quando o sistema erra. As duas valem mais do que a manchete.",
+           {
+            "h": "Uma data para anotar"
+           },
+           "Quatro de março. É o primeiro prazo que não depende de boa vontade: se ninguém votar, a medida das apostas cai."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Manchete",
+     "capa": true,
+     "lead": true,
+     "title": "Cuba espera uma decisão de Trump. Os vizinhos se oferecem para conversar",
+     "img": {
+      "src": "img/2026-12-28/havana.jpg",
+      "alt": "Avenida à beira-mar em Havana ao entardecer, com poucos carros",
+      "credit": "Dennis Schmidt/Unsplash",
+      "cap": "Orla de Havana, em foto de arquivo",
+      "u": "https://unsplash.com/photos/a-man-standing-on-the-side-of-a-road-next-to-the-ocean-0WH3UxAahdg"
+     },
+     "body": [
+      "Donald Trump diz que vai decidir nas próximas semanas se usa força militar contra Cuba. Enquanto isso, aviões-tanque foram para a Flórida, e um navio de guerra apareceu a cerca de **12 quilômetros** da ilha.",
+      "No domingo, a Caricom, bloco de 15 países do Caribe, se ofereceu para fazer a ponte entre os dois governos. No Congresso americano, democratas e parte dos republicanos dizem que um ataque sem autorização pode ser **inconstitucional**.",
+      "No meio da conversa, há uma população que já vive com apagão, falta d’água e pouco remédio."
+     ],
+     "src": [
+      {
+       "t": "Al Jazeera (em inglês)",
+       "u": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+      },
+      {
+       "t": "CBS News (em inglês)",
+       "u": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+      },
+      {
+       "t": "Al Jazeera, sobre a Caricom (em inglês)",
+       "u": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Al Jazeera e CBS News.",
+      "body": [
+       "São 145 quilômetros entre Cuba e a Flórida. É menos do que a distância de São Paulo a Aparecida. Nesta semana, esse pedaço de mar virou o lugar mais observado do planeta.",
+       {
+        "h": "O que está se movendo"
+       },
+       "Pelo menos 22 aviões que reabastecem outros em pleno voo foram para bases na Flórida, segundo a imprensa americana. O comando militar dos Estados Unidos confirma treinamentos no Caribe, inclusive perto de Guantánamo.",
+       {
+        "h": "O que diz cada lado"
+       },
+       {
+        "defs": [
+         [
+          "Governo Trump",
+          "Afirma que Cuba ameaça a segurança do país. O presidente prevê algo “muito dramático e positivo”."
+         ],
+         [
+          "Cuba",
+          "O presidente Miguel Díaz-Canel diz que não haverá rendição e que o país se prepara."
+         ],
+         [
+          "Congresso americano",
+          "Vários parlamentares negam que haja ameaça iminente. O senador republicano Eric Schmitt quer todas as opções na mesa, mas acha que as sanções estão funcionando."
+         ],
+         [
+          "Brasil",
+          "Condenou as ameaças na semana passada."
+         ]
+        ]
+       },
+       {
+        "h": "A vida na ilha"
+       },
+       "O bloqueio de combustível começou em janeiro. O coordenador da ONU em Cuba fala no ano mais difícil em décadas.",
+       {
+        "nums": [
+         [
+          "76%",
+          "dos remédios essenciais em falta"
+         ],
+         [
+          "2,3 milhões",
+          "de pessoas afetadas por cortes de água em duas semanas"
+         ],
+         [
+          "22",
+          "aviões-tanque deslocados para a Flórida"
+         ]
+        ]
+       },
+       {
+        "h": "Nem o Caribe concorda"
+       },
+       "A oferta da Caricom depende do sim dos dois governos. A Guiana preferiu não se comprometer. Trinidad e Tobago se afastou da declaração e retirou seus diplomatas de Havana.",
+       {
+        "h": "O que acompanhar"
+       },
+       "Um novo Congresso toma posse em 3 de janeiro. O democrata Gregory Meeks promete apresentar um projeto para proibir o uso de dinheiro público em um ataque.",
+       {
+        "h": "O que falta saber"
+       },
+       "Qual seria o objetivo de uma operação e o que viria depois dela. As reportagens não trazem uma resposta oficial da Casa Branca aos parlamentares."
+      ]
+     }
+    },
+    {
+     "kind": "Economia",
+     "title": "Antes da virada, a economia ainda tem seis números para mostrar",
+     "img": {
+      "src": "img/2026-12-28/feira.jpg",
+      "alt": "Bancadas com legumes e verduras coloridos, vistas de cima",
+      "credit": "Serge Le Strat/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/vegetables-on-rack-rS4OSc9yhSo"
+     },
+     "body": [
+      "Todo mundo já está com a cabeça na virada, mas o calendário não. Até quarta-feira saem dados de **crédito, aluguel, emprego e contas do governo**. Na quinta, a bolsa brasileira não abre.",
+      {
+       "defs": [
+        [
+         "Hoje",
+         "Boletim Focus, às 8h25, e estatísticas de crédito, às 8h30."
+        ],
+        [
+         "Terça, 29",
+         "IGP-M, às 8h, e desemprego, às 9h."
+        ],
+        [
+         "Quarta, 30",
+         "Contas públicas, às 8h30, empregos com carteira e, às 16h, a ata do banco central americano."
+        ]
+       ]
+      },
+      "O mais próximo da vida de todo dia é o de terça: o Itaú espera desemprego de 5,1%, e a 4intelligence, de 5%."
+     ],
+     "src": [
+      {
+       "t": "InfoMoney",
+       "u": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: InfoMoney.",
+      "body": [
+       "Número econômico parece assunto de outra pessoa até aparecer no reajuste do aluguel ou no preço da parcela. Este é o mapa para não se perder.",
+       {
+        "h": "O que cada um conta"
+       },
+       {
+        "defs": [
+         [
+          "Boletim Focus",
+          "O que o mercado espera para inflação, juros, dólar e crescimento. É aposta, e não fato."
+         ],
+         [
+          "Crédito",
+          "Quanto se empresta, a que juro e quanta gente está atrasada."
+         ],
+         [
+          "IGP-M",
+          "O índice usado em muitos contratos de aluguel. O Itaú projeta 0,37% em dezembro, depois de 1,69% em novembro."
+         ],
+         [
+          "Desemprego",
+          "A parcela de quem procura trabalho e não acha."
+         ],
+         [
+          "Caged",
+          "O saldo de vagas com carteira. O Itaú espera 25 mil, e a 4intelligence, 32,2 mil."
+         ]
+        ]
+       },
+       {
+        "h": "Como ler sem se assustar"
+       },
+       {
+        "steps": [
+         "Compare com o mesmo mês do ano anterior, e não só com o mês passado. Dezembro tem hábitos próprios.",
+         "Veja se o resultado veio longe do esperado. É isso que mexe com o mercado.",
+         "Pergunte quem ficou fora da média."
+        ]
+       },
+       "Os três passos são sugestão nossa.",
+       {
+        "h": "Um detalhe do aluguel"
+       },
+       "Se o IGP-M desacelera em um mês, isso não quer dizer que o seu aluguel cai. O reajuste costuma usar o acumulado de 12 meses e depende do que está escrito no contrato.",
+       {
+        "h": "O limite"
+       },
+       "São projeções de duas casas. Os números oficiais saem ao longo da semana, e nós voltamos a eles."
+      ]
+     }
+    },
+    {
+     "kind": "Sua vida",
+     "title": "O CNPJ técnico para autônomos ficou para março. MEI não precisa",
+     "img": {
+      "src": "img/2026-12-28/notas.jpg",
+      "alt": "Notas de 50 e de 20 reais em close",
+      "credit": "Marcello Casal Jr/Agência Brasil",
+      "cap": ""
+     },
+     "body": [
+      "O prazo acabava nesta quinta-feira. Agora vai até **1º de março de 2027**. A regra vale para pessoa física que trabalha por conta própria e fatura mais de **R$ 55 mil por ano**.",
+      "O nome assusta, mas o CNPJ técnico **não abre empresa**. É um número de cadastro para os novos impostos da reforma. Quem é MEI continua com o CNPJ que já tem.",
+      "Conhece uma dentista, um professor particular ou uma designer que ainda não ouviu falar disso? Mande este texto."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "Dezembro já tem amigo secreto, calor e fila. Faltava só um cadastro novo. O comitê que cuida do novo imposto, o IBS, adiou a obrigação porque o período de testes da reforma também foi adiado.",
+       {
+        "h": "Quem precisa olhar"
+       },
+       {
+        "list": [
+         "Autônomos e prestadores de serviço com faturamento acima de R$ 55 mil por ano.",
+         "Quem vende bens ou serviços com frequência como pessoa física.",
+         "Quem precisa emitir documento fiscal no novo sistema."
+        ]
+       },
+       {
+        "h": "Quem fica de fora ou ganhou mais prazo"
+       },
+       {
+        "defs": [
+         [
+          "MEI",
+          "Não muda nada no cadastro."
+         ],
+         [
+          "Carteira assinada e aposentados sem atividade própria",
+          "Em regra, não entram."
+         ],
+         [
+          "Nanoempreendedores, até R$ 55 mil por ano",
+          "Prazo até 1º de janeiro de 2029."
+         ],
+         [
+          "Produtores rurais e caminhoneiros autônomos",
+          "Também 2029, conforme o caso."
+         ]
+        ]
+       },
+       {
+        "h": "Como fazer"
+       },
+       {
+        "steps": [
+         "Tenha a conta Gov.br no nível prata ou ouro.",
+         "Procure o serviço Pessoa Física com Atividade Econômica.",
+         "Preencha a declaração de regularidade profissional."
+        ]
+       },
+       {
+        "h": "A pressão que não está na lei"
+       },
+       "Na reforma, a empresa que compra poderá abater o imposto pago pelo fornecedor. Sem CNPJ e nota, não há abatimento. Por isso, a reportagem prevê que alguns contratantes cobrem o cadastro mesmo de quem ainda tem prazo.",
+       {
+        "h": "Quem discorda"
+       },
+       "Entidades do setor produtivo querem a dispensa definitiva para os menores. Dizem que a exigência aumenta a burocracia para quem só complementa a renda.",
+       {
+        "h": "Antes de decidir"
+       },
+       "Se a sua renda fica perto do limite, converse com um contador. Este texto explica a regra, mas não analisa o seu caso."
+      ]
+     }
+    },
+    {
+     "kind": "Giro mundo",
+     "title": "Cinco pontos para entender o planeta agora",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Hezbollah confirma a morte do chefe militar, e Israel volta a atacar o Líbano",
+         "t": "Foram bombardeios no leste do país no domingo. O presidente libanês fala em escalada perigosa.",
+         "src": [
+          {
+           "t": "Al Jazeera (em inglês)",
+           "u": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+          },
+          {
+           "t": "Agência Brasil, com a Reuters",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/israel-lanca-onda-de-ataques-aereos-no-leste-do-libano-neste-domingo"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/montes.png",
+          "alt": "Ilustração de duas árvores em uma colina, com uma pequena bandeira entre elas",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Al Jazeera e Agência Brasil, com a Reuters.",
+          "body": [
+           "Na edição de ontem, Israel dizia ter mirado Bilal Abu Issa, e faltava a confirmação. Ela veio do próprio Hezbollah.",
+           {
+            "h": "O que mudou"
+           },
+           "Com a morte confirmada, novos ataques atingiram o leste do Líbano, na região do vale do Bekaa. A Al Jazeera cita 21 bombardeios em uma área de montanha. Dois agentes da defesa civil ficaram feridos.",
+           {
+            "h": "O que diz cada lado"
+           },
+           {
+            "defs": [
+             [
+              "Israel",
+              "Afirma que respondia a uma ameaça imediata e que atingiu um depósito de armas."
+             ],
+             [
+              "Líbano",
+              "O presidente Joseph Aoun chama os ataques de escalada perigosa e violação flagrante do acordo."
+             ],
+             [
+              "Hezbollah",
+              "Confirmou a perda do comandante."
+             ]
+            ]
+           },
+           {
+            "h": "A vida que para"
+           },
+           "Apoiadores do Hezbollah protestavam contra a pressão para que o grupo entregue as armas e bloqueavam o acesso ao aeroporto de Beirute. O ato foi suspenso para o enterro do comandante, e o aeroporto voltou a operar. A companhia aérea do país tinha cancelado 36 voos.",
+           {
+            "h": "Por que olhar"
+           },
+           "Existe um cessar-fogo no papel. Cada ataque testa se ele ainda quer dizer alguma coisa.",
+           {
+            "h": "O que falta saber"
+           },
+           "Se o Hezbollah vai responder e quem assume o comando. As reportagens ainda não trazem isso."
+          ]
+         }
+        },
+        {
+         "h": "Ataques russos matam ao menos 13 pessoas na Ucrânia",
+         "t": "As mortes foram em sete regiões. Moscou fala em paz, e Kiev conta 1.750 drones em uma semana.",
+         "src": [
+          {
+           "t": "Al Jazeera, com a AP (em inglês)",
+           "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/noite.png",
+          "alt": "Ilustração de prédios à noite, com poucas janelas acesas e um fio partido",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Al Jazeera, com a Associated Press.",
+          "body": [
+           "A pausa de Natal já parece antiga. O domingo teve bombas em cidades distantes entre si, de Donetsk, no leste, a Ivano-Frankivsk, no oeste.",
+           {
+            "nums": [
+             [
+              "13",
+              "mortes, pelo menos"
+             ],
+             [
+              "26",
+              "feridos só em Kremenchuk"
+             ],
+             [
+              "1.750",
+              "drones lançados em uma semana, segundo Zelensky"
+             ]
+            ]
+           },
+           {
+            "h": "Quem foi atingido"
+           },
+           "Entre os mortos está uma mulher grávida, em Mykolaiv. Um depósito da Cruz Vermelha foi danificado em Odessa.",
+           {
+            "h": "O outro lado do front"
+           },
+           "A Ucrânia diz ter atacado uma fábrica russa que produz peças de mísseis. Drones também foram vistos na Moldávia e na Polônia, o que preocupa os vizinhos.",
+           {
+            "h": "As palavras"
+           },
+           "Vladimir Putin disse esperar a paz e que, quanto antes, melhor. Zelensky mostra a contagem da semana para dizer que o gesto não combina com a fala.",
+           {
+            "h": "Cuidado com os números"
+           },
+           "Eles vêm de autoridades de um país em guerra e podem subir. O título da reportagem falava em 12 mortes, e o texto já trazia 13.",
+           {
+            "h": "O que acompanhar"
+           },
+           "As próximas pausas combinadas começam em 31 de dezembro e 6 de janeiro. Depois do que houve no Natal, a pergunta é se alguém ainda confia nelas."
+          ]
+         }
+        },
+        {
+         "h": "Tumulto na entrada de um show deixa 21 mortos em Camarões",
+         "t": "Milhares de fãs tentaram passar por portões estreitos em um estádio militar. O balanço ainda é provisório.",
+         "src": [
+          {
+           "t": "Agência Brasil, com a Reuters",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ao-menos-21-pessoas-morrem-esmagadas-em-entrada-de-show-em-camaroes"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/portao.png",
+          "alt": "Ilustração de muitos pontos coloridos espremidos diante de uma porta estreita",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil, com informações da Reuters.",
+          "body": [
+           "Era noite de sábado em Yaoundé, a capital. Milhares de jovens esperavam o rapper franco-congolês Tiakola. Muitos não passaram da entrada.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Segundo testemunhas, os ingressos eram conferidos um por um em passagens pequenas. A fila perdeu a paciência. Quem estava atrás empurrou, e quem estava na frente não tinha para onde ir.",
+           {
+            "nums": [
+             [
+              "21",
+              "mortes, no balanço provisório do governo"
+             ],
+             [
+              "31",
+              "feridos, nenhum em estado grave"
+             ]
+            ]
+           },
+           {
+            "h": "A resposta do governo"
+           },
+           "O gabinete do primeiro-ministro pediu calma e disse que há informação possivelmente falsa nas redes. A reportagem não traz a versão dos organizadores.",
+           {
+            "h": "Não é falta de educação"
+           },
+           "É tentador culpar a multidão. Mas quem está no meio do aperto não enxerga o que acontece na frente e não consegue parar. O desenho da entrada, o número de portões e a velocidade da conferência decidem muito antes. Essa leitura é nossa, a partir dos relatos.",
+           {
+            "h": "Para o próximo show"
+           },
+           {
+            "list": [
+             "Ao chegar, procure outra saída além daquela por onde entrou.",
+             "Se começar a apertar, saia pela diagonal, e não contra o fluxo.",
+             "Combine um ponto de encontro longe do portão."
+            ]
+           },
+           "São cuidados de bom senso nossos. Siga sempre a orientação da equipe do local."
+          ]
+         }
+        },
+        {
+         "h": "Presa por mais de um ano na Rússia, atleta volta ao Brasil",
+         "t": "Letícia Villar jogava pela seleção de futebol de praia. No mesmo dia, o Brasil entregou um russo a Moscou.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/bola.png",
+          "alt": "Ilustração de uma bola de futebol sobre a areia, perto do mar",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Lelê vestia a camisa 10 da seleção de futebol de praia e tem um bronze dos Jogos Mundiais de Praia de 2019. Desde julho de 2025, a rotina dela era a de uma colônia penal na Mordóvia.",
+           {
+            "h": "Como começou"
+           },
+           "Ela foi presa com 6,13 gramas de haxixe e condenada na Rússia a cinco anos e dois meses por tráfico.",
+           {
+            "h": "Como terminou"
+           },
+           "No domingo, voltou ao Brasil depois de ser expulsa pela Rússia com outros cinco brasileiros. O governo diz que a decisão russa veio após análise dos casos e conversas entre as duas diplomacias.",
+           {
+            "h": "O outro lado do avião"
+           },
+           "O Brasil também concluiu a entrega de Sergey Cherkasov à Rússia, que o acusa de tráfico. Aqui, ele foi condenado por usar documentos brasileiros falsos. Uma investigação sobre espionagem foi arquivada. A extradição segue decisão do Supremo e um tratado de 2002.",
+           {
+            "h": "Foi uma troca?"
+           },
+           "A nota do governo apresenta as duas coisas como processos separados. Elas foram anunciadas juntas. A reportagem não usa a palavra troca, e nós também não vamos usar.",
+           {
+            "h": "O que fica"
+           },
+           "Cada país tem a sua lei sobre drogas, e a pena pode ser muito diferente da brasileira. Passaporte não funciona como escudo. O consulado acompanha, mas não anula uma condenação.",
+           {
+            "h": "Sobre a imagem"
+           },
+           "A foto dela disponível é de rede social, sem autorização para uso aqui. Por isso, a bola."
+          ]
+         }
+        },
+        {
+         "h": "Lula volta a Davos depois de 20 anos",
+         "t": "O fórum reúne governos e grandes empresas na neve, de 18 a 22 de janeiro. Ele diz que vai falar de guerra e pobreza.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/alpes.png",
+          "alt": "Ilustração de montanhas com neve no topo e um sol",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Imagine uma cidade pequena nos Alpes, no auge do inverno, cheia de presidente, banqueiro e pesquisador tomando café no mesmo corredor. É isso, uma vez por ano.",
+           {
+            "h": "O que é"
+           },
+           "O Fórum Econômico Mundial foi criado em 1971 pelo economista alemão Klaus Schwab. Tem painéis abertos e muitas reuniões fechadas. A parte fechada costuma ser a que interessa a quem busca investimento.",
+           {
+            "h": "O que Lula disse"
+           },
+           "Anunciou a ida no sábado e chamou o evento de “fórum dos grã-finos”. Quer falar do efeito das guerras sobre os mais pobres e da falta de liderança para a paz. A última participação dele foi em 2007.",
+           {
+            "h": "A crítica ao fórum"
+           },
+           "Ele reúne os governos mais fortes e os empresários mais ricos. Para quem critica, repete a concentração de poder que diz querer discutir. O fórum afirma que busca cooperação entre os setores público e privado.",
+           {
+            "h": "As duas leituras"
+           },
+           "Ir pode ser um jeito de cobrar de quem decide. Também pode ser uma vitrine. As duas coisas cabem na mesma viagem.",
+           {
+            "h": "O que observar"
+           },
+           "Mais do que o discurso, veja a agenda de encontros e o que vier assinado depois. Frase forte dura um dia. Acordo dura mais."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Para respirar",
+     "title": "Quatro antas vão voltar para a mata de onde sumiram há cem anos",
+     "img": {
+      "src": "img/2026-12-28/antas.png",
+      "alt": "Ilustração de pegadas na terra com três mudas brotando pelo caminho",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Tem um animal que planta árvore sem saber. A **anta** come o fruto, caminha muito e deixa a semente longe dali. Por isso é chamada de **jardineira da floresta**.",
+      "Dois machos e duas fêmeas chegaram ao Parque dos Três Picos, no Rio de Janeiro. Em cerca de dois meses, devem ganhar a mata de Guapimirim, onde a espécie desapareceu há mais de um século."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "A viagem começou no Paraná, em um refúgio da usina de Itaipu, e terminou em 9 de dezembro, no parque fluminense. Os quatro ainda não estão soltos. Primeiro, se acostumam com o barulho, o cheiro e a comida do lugar.",
+       {
+        "h": "Por que justo a anta"
+       },
+       "Porque ela engole semente grande, que um passarinho não consegue levar. Na natureza, pode se relacionar com 352 espécies de plantas. Sem ela, algumas árvores ficam sem carona.",
+       "“Trazer de volta os animais também restaura o ambiente”, diz Joana Macedo, coordenadora do projeto Refauna Mais, em parceria com a Petrobras.",
+       {
+        "h": "Como vão cuidar delas"
+       },
+       {
+        "list": [
+         "Colar com GPS por cerca de um ano.",
+         "Câmeras que disparam quando um bicho passa.",
+         "Moradores que mandam foto e vídeo quando avistarem uma."
+        ]
+       },
+       {
+        "h": "O que ainda é esperança"
+       },
+       "Que elas tenham filhotes e que o grupo cresça. Quatro animais são um começo pequeno. O projeto também quer medir, com a Embrapa, quanto as árvores plantadas por elas ajudam a guardar carbono.",
+       {
+        "h": "O detalhe que eu mais gostei"
+       },
+       "O trabalho mais importante da floresta é feito por quem está só passeando e almoçando.",
+       {
+        "h": "Se você encontrar uma"
+       },
+       "Fique longe, não ofereça comida e deixe o caminho livre. Ela tem uma árvore para plantar. O conselho é nosso."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA e tecnologia",
+   "intro": "Um ataque que entrou pela porta certa, uma escultura que discorda do arquivo e três segundos que evitam um golpe.",
+   "items": [
+    {
+     "kind": "Reportagem",
+     "lead": true,
+     "capa": true,
+     "title": "O golpe não entrou pelo banco. Entrou pelo sistema da empresa",
+     "img": {
+      "src": "img/2026-12-28/porta.jpg",
+      "alt": "Cadeado antigo de metal em uma porta de madeira gasta",
+      "credit": "Mick Haupt/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/brass-padlock-on-brown-wooden-door-DcpblPZ6fDA"
+     },
+     "body": [
+      "Na semana do Natal, mais de **50 empresas de pagamento** da China teriam sido atingidas por ataques feitos com ajuda de inteligência artificial. Os invasores não precisaram arrombar um cofre. Entraram no **sistema de gestão** de empresas e usaram a conexão que ele já tinha com o banco para pedir transferências.",
+      "É como roubar a casa com a chave que ficou com o porteiro. A porta estava boa. O caminho é que era confiável demais.",
+      "No início do mês, o FBI já recomendava algo simples: transferência de dinheiro deve pedir o **sim de uma pessoa**."
+     ],
+     "src": [
+      {
+       "t": "TechCrunch (em inglês)",
+       "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      },
+      {
+       "t": "InfoMoney",
+       "u": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: TechCrunch e InfoMoney.",
+      "body": [
+       "Toda empresa média tem um sistema que guarda nota, fornecedor e folha. Para poupar trabalho, ele conversa direto com o banco. Essa conversa é ótima quando quem fala é você.",
+       {
+        "h": "O que se sabe da China"
+       },
+       "Os ataques passaram por programas de gestão de fornecedores como a Kingdee. A partir deles, os criminosos iniciaram transações não autorizadas. Pelo menos uma empresa perdeu centenas de milhares de dólares.",
+       {
+        "h": "O que ainda não se sabe"
+       },
+       "Se havia falha nos programas ou se alguém usou senha roubada. Também não está claro quais ferramentas de IA foram usadas, nem quanto elas fizeram de verdade.",
+       {
+        "h": "Não foi só lá"
+       },
+       {
+        "defs": [
+         [
+          "Singapura",
+          "Dados de cerca de 1,1 milhão de pessoas foram expostos na área de saúde. A autoridade financeira subiu o alerta."
+         ],
+         [
+          "Japão",
+          "O portal de serviços do governo pode ter exposto 300 mil pessoas."
+         ],
+         [
+          "Coreia do Sul",
+          "A companhia de energia teve mais de 460 documentos vazados em novembro."
+         ],
+         [
+          "Austrália",
+          "O correio informou que dados roubados de clientes foram postos à venda."
+         ]
+        ]
+       },
+       {
+        "h": "Por que a IA muda o jogo"
+       },
+       "O Banco Central Europeu avalia que ela permite atacar mais instituições ao mesmo tempo, com menos gente. O golpe continua parecido. O que muda é a escala.",
+       {
+        "h": "O que o FBI recomenda"
+       },
+       {
+        "list": [
+         "Conter o problema de forma automática, sem esperar alguém acordar.",
+         "Exigir autorização humana em operação sensível, como transferência."
+        ]
+       },
+       "Parece contradição, mas não é. A máquina fecha a porta depressa. A pessoa decide quando abrir.",
+       {
+        "h": "A pergunta que fica"
+       },
+       "Aprovar cem pagamentos em um clique é controle ou é costume? O humano no caminho só protege quando a tela mostra o que mudou: favorecido novo, valor fora do comum, horário estranho. Os exemplos são nossos."
+      ]
+     }
+    },
+    {
+     "kind": "Giro IA",
+     "title": "O que mais aconteceu em IA e tecnologia",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Google impede o Gemini de enfraquecer a criptografia",
+         "t": "A empresa admite que a trava pode recusar pedido legítimo. O setor também se prepara para os computadores quânticos.",
+         "src": [
+          {
+           "t": "TechCrunch (em inglês)",
+           "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/chave.png",
+          "alt": "Ilustração de um círculo com a palavra IA ao lado de um cadeado",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: TechCrunch.",
+          "body": [
+           "Criptografia é o que embaralha a sua senha no caminho entre o celular e o banco. Você só percebe que ela existe se um dia falhar.",
+           {
+            "h": "O que o Google fez"
+           },
+           "Passou a bloquear, em modelos do Gemini como o Carbon, pedidos que ajudem a enfraquecer sistemas criptográficos. A ideia é evitar que a IA facilite a vida de quem quer quebrar essa proteção.",
+           {
+            "h": "O preço da cautela"
+           },
+           "O próprio Google avisa que podem acontecer recusas desnecessárias. Quem estuda segurança precisa testar fraquezas para consertá-las. Se a ferramenta diz não para todo mundo, atrapalha também quem protege.",
+           {
+            "h": "O pano de fundo"
+           },
+           "Empresas do setor assinaram um compromisso sobre criptografia resistente a computadores quânticos. São máquinas que, no futuro, podem resolver contas hoje consideradas impossíveis.",
+           {
+            "h": "As críticas"
+           },
+           "A Anthropic também foi criticada por restrições parecidas. A discussão é a mesma: quem decide o que é pesquisa e o que é ataque?",
+           {
+            "h": "O olhar de produto"
+           },
+           "Uma recusa também é uma tela. Dizer o motivo e indicar outro caminho vale mais do que um “não posso ajudar”.",
+           {
+            "h": "O que falta saber"
+           },
+           "Quantos pedidos legítimos serão barrados. O texto não traz esse número."
+          ]
+         }
+        },
+        {
+         "h": "As duas maiores estreias da bolsa em 2026 têm IA e foguete",
+         "t": "A Anthropic captou US$ 93,5 bilhões, e a SpaceX, US$ 86,3 bilhões. Nem toda estreia terminou em festa.",
+         "src": [
+          {
+           "t": "Forbes",
+           "u": "https://forbes.com.br/forbes-money/2026/12/5-maiores-ipos-de-2026-anthropic-spacex/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/estreias.png",
+          "alt": "Gráfico de barras em bilhões de dólares: Anthropic 93,5, SpaceX 86,3, SK hynix 26,5, CXMT 9,8 e InnoLight 7,8",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Forbes, com valores de 23 de novembro.",
+          "body": [
+           "Abrir capital é vender pedaços da empresa para o público pela primeira vez. É a festa de debutante do mundo dos negócios, com auditoria.",
+           {
+            "bars": [
+             [
+              "Anthropic",
+              93.5,
+              "US$ 93,5 bi"
+             ],
+             [
+              "SpaceX",
+              86.3,
+              "US$ 86,3 bi"
+             ],
+             [
+              "SK hynix",
+              26.5,
+              "US$ 26,5 bi"
+             ],
+             [
+              "CXMT",
+              9.8,
+              "US$ 9,8 bi"
+             ],
+             [
+              "InnoLight",
+              7.8,
+              "US$ 7,8 bi"
+             ]
+            ]
+           },
+           {
+            "h": "O fio que liga quase todas"
+           },
+           "A Anthropic faz IA. SK hynix e CXMT fazem memória. A InnoLight faz peças que ligam os computadores dos grandes centros de dados. A SpaceX é a exceção, com foguetes e satélites.",
+           {
+            "h": "Depois da festa"
+           },
+           {
+            "defs": [
+             [
+              "Subiu muito",
+              "CXMT, com alta de 314,5%."
+             ],
+             [
+              "Subiu pouco",
+              "Anthropic, com 5,6%."
+             ],
+             [
+              "Caiu",
+              "SpaceX, 1,2%, SK hynix, 16,6%, e InnoLight, 47,6%."
+             ]
+            ]
+           },
+           {
+            "h": "O lembrete"
+           },
+           "Captar muito não é ganhar muito. Nos nove primeiros meses do ano, a Anthropic teve prejuízo, segundo a reportagem.",
+           {
+            "h": "O limite"
+           },
+           "Os preços são de um único dia, mais de um mês atrás. Este texto explica o assunto e não recomenda investimento."
+          ]
+         }
+        },
+        {
+         "h": "Um em cada quatro que conhecem IA já a usa no trabalho no Brasil",
+         "t": "Eram 17%, agora são 24%, segundo o Datafolha. O medo de perder a profissão caiu.",
+         "src": [
+          {
+           "t": "Forbes",
+           "u": "https://forbes.com.br/forbes-tech/2026/12/o-ano-da-ia-agentes-anuncios-processos-e-uma-invasao-sem-ordem-humana/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/datafolha.png",
+          "alt": "Gráfico: uso de IA no trabalho passou de 17% para 24%",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Forbes, em retrospectiva do ano.",
+          "body": [
+           "A pergunta do almoço mudou. Antes era “você já testou?”. Agora é “qual você usa?”.",
+           {
+            "nums": [
+             [
+              "24%",
+              "usam IA no trabalho, entre quem já ouviu falar dela"
+             ],
+             [
+              "48%",
+              "têm medo de perder a profissão, contra 56% um ano antes"
+             ],
+             [
+              "57%",
+              "dos posts eleitorais com IA encontrados pela Lupa não tinham o aviso obrigatório"
+             ]
+            ]
+           },
+           {
+            "h": "O que o número diz"
+           },
+           "Que o uso cresce, mas ainda é minoria. Três em cada quatro pessoas que conhecem a tecnologia não a levam para o trabalho.",
+           {
+            "h": "O que ele não diz"
+           },
+           "Como usam, com que resultado e se a empresa sabe. O texto da Forbes não informa o tamanho da amostra da pesquisa, que é de junho.",
+           {
+            "h": "O outro lado do ano"
+           },
+           "O Observatório Lupa encontrou cerca de 2.600 publicações feitas com IA sobre a eleição. Mais da metade não avisava. A lei brasileira sobre o tema ficou para 2027.",
+           {
+            "h": "Uma hipótese nossa"
+           },
+           "O medo pode cair porque a pessoa usou e viu os limites. Ou porque se acostumou. A pesquisa citada não explica o motivo.",
+           {
+            "h": "Um gesto pequeno"
+           },
+           "Quando usar IA em um texto ou em uma imagem que vai circular, avise. Custa uma linha e poupa a dúvida de quem lê."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Debate",
+     "capa": true,
+     "title": "E se a máquina pudesse imaginar o passado de outro jeito?",
+     "img": {
+      "src": "img/2026-12-28/anastacia.jpg",
+      "alt": "Busto claro de uma mulher negra, sem máscara, em uma sala de tribunal de madeira escura",
+      "credit": "Rovena Rosa/Agência Brasil",
+      "cap": "Anastácia Livre, obra de Yhuri Cruz, no Museu da Justiça, no Rio"
+     },
+     "body": [
+      "Você provavelmente já viu a imagem de **Anastácia**, mulher negra escravizada, com uma máscara de ferro na boca. Em 2019, o artista **Yhuri Cruz** refez o retrato. Tirou a máscara e pôs um sorriso.",
+      "Agora ela é também um busto e fica diante da cadeira de quem preside o júri, no Museu da Justiça, no Rio.",
+      "O projeto **Códigos Negros** procura artistas que façam isso com IA e outras ferramentas digitais. As inscrições vão até março."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "A inteligência artificial aprende com o que já existe. Se o arquivo é injusto, a resposta sai injusta, só que mais rápida e bem iluminada. Alguns artistas resolveram usar a mesma ferramenta para discordar do arquivo.",
+       {
+        "h": "Duas obras"
+       },
+       {
+        "defs": [
+         [
+          "Mayara Ferrão",
+          "A artista baiana usou IA para criar cenas de amor entre mulheres negras e indígenas no Brasil colonial. São imagens fictícias de algo que os registros oficiais quase não mostram."
+         ],
+         [
+          "Yhuri Cruz",
+          "Começou com o Photoshop. Anastácia Livre já virou santinho, camisa, bandeira e, agora, escultura."
+         ]
+        ]
+       },
+       {
+        "h": "O problema por trás"
+       },
+       "Silvana Bahia, codiretora-executiva da Olabi, a organização que cuida do projeto, lembra que os bancos de dados carregam racismo. Filtro que clareia a pele e afina o nariz é um exemplo conhecido.",
+       "“Crescemos em um Brasil com imagens da pessoa negra sempre [retratada] como pessoa escravizada”, diz. “A gente vê isso e cria uma memória.”",
+       {
+        "h": "A dúvida que vale guardar"
+       },
+       "Uma cena inventada do passado pode reparar uma ausência. Também pode confundir quem não sabe que é ficção. O que separa as duas coisas é o aviso. Nessas obras, a ficção é declarada e faz parte da ideia. O raciocínio é nosso.",
+       {
+        "h": "Fora do museu"
+       },
+       "Quem faz produto também escolhe imagem: a foto do cadastro, o rosto do robô de atendimento, a pessoa da campanha. Pedir “uma executiva” para a IA e aceitar a primeira resposta também é uma escolha.",
+       {
+        "h": "Para participar"
+       },
+       "O mapeamento recebe inscrições até março de 2027. O formulário está na reportagem."
+      ]
+     }
+    },
+    {
+     "kind": "Guia",
+     "title": "Três segundos antes de pagar: como desconfiar de uma cobrança falsa",
+     "img": {
+      "src": "img/2026-12-28/cadeado.jpg",
+      "alt": "Cadeado dourado sobre fundo branco",
+      "credit": "Michael Chacon/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/gold-padlock-on-white-surface-sLFP7UtFiHw"
+     },
+     "body": [
+      "“Você ganhou um brinde. Pague só o frete.” No começo de dezembro, conversas sobre **Pix, boleto e cobrança** falsos chegaram a 15% das dúvidas de golpe enviadas a um verificador brasileiro. Em novembro, eram 11%.",
+      {
+       "steps": [
+        "**Não pague para receber presente.** Nem o frete.",
+        "**Não entre pelo link da mensagem.** Digite o endereço da loja ou abra o aplicativo oficial.",
+        "**Leia o nome de quem recebe** antes de confirmar."
+       ]
+      },
+      "O terceiro passo é nosso. É a última tela antes de o dinheiro sair."
+     ],
+     "src": [
+      {
+       "t": "CNN Brasil, com dados da Exa",
+       "u": "https://www.cnnbrasil.com.br/nacional/brasil/lojas-falsas-pix-e-boletos-levantamento-aponta-principais-golpes-no-fim-de-ano/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: CNN Brasil, com levantamento da empresa de segurança Exa.",
+      "body": [
+       "O golpe bom não parece golpe. Parece pressa. Ele chega no dia em que você espera mesmo uma encomenda.",
+       {
+        "h": "O que mais aparece"
+       },
+       {
+        "nums": [
+         [
+          "34%",
+          "das conversas no início de dezembro eram sobre lojas e promoções falsas"
+         ],
+         [
+          "93%",
+          "dos links encurtados tinham sinais de fraude"
+         ],
+         [
+          "94%",
+          "dos endereços com finais pouco comuns, como .buzz e .xyz, também"
+         ]
+        ]
+       },
+       {
+        "h": "Quem eles imitam"
+       },
+       "Em novembro, uma marca de chocolate. No começo de dezembro, uma operadora de celular, com 27% dos links suspeitos. A isca muda com o calendário.",
+       {
+        "h": "Por que dezembro"
+       },
+       "A hipótese da empresa é o acúmulo de pagamentos, com 13º salário e compras. Quem paga muita coisa confere menos cada uma.",
+       {
+        "h": "Como a IA ajuda aqui"
+       },
+       "Os dados vêm de uma assistente que analisa mensagens suspeitas no WhatsApp. Pode ser uma segunda opinião útil. Não substitui o bom senso, e não mande senha nem documento para ela.",
+       {
+        "h": "O limite dos números"
+       },
+       "São conversas de quem já estava desconfiado, em poucos dias. Mostram o que circula entre essas pessoas, e não o total de golpes do país. “Sinal de fraude” também não é fraude confirmada.",
+       {
+        "h": "Se já pagou"
+       },
+       "Fale com o banco na hora, pelo aplicativo oficial. No Pix, existe um caminho próprio para contestar e tentar recuperar o valor. Guarde a conversa e o comprovante. Esse trecho é orientação nossa."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto, UX e carreira",
+   "intro": "Quem falta na sala, cinco qualidades para treinar e a tabela que manda todo mundo para a planilha.",
+   "items": [
+    {
+     "kind": "Mulher de tecnologia",
+     "lead": true,
+     "capa": true,
+     "title": "Ela entrou na sala e contou quem não estava lá",
+     "img": {
+      "src": "img/2026-12-28/quemfalta.png",
+      "alt": "Ilustração de doze lugares, com pessoas de tons de pele diferentes e um espaço vazio tracejado",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Em 2016, **Silvana Bahia** ia a eventos de tecnologia no Brasil e reparava em uma ausência: quase não via mulheres negras nem indígenas.",
+      "Ela podia ter escrito um texto indignado. Resolveu começar por uma pergunta: **onde elas estão?** Em março de 2017, a organização Olabi lançou a **PretaLab**, para mapear essas mulheres e ligar umas às outras.",
+      "Hoje ela é codiretora-executiva da Olabi, a mesma do projeto Códigos Negros, que aparece na seção de IA."
+     ],
+     "src": [
+      {
+       "t": "Itaú Cultural, entrevista de 2017",
+       "u": "https://www.itaucultural.org.br/secoes/entrevista/conheca-o-pretalab-mapeamento-de-mulheres-negras-e-indigenas-na-tecnologia"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Itaú Cultural, em entrevista de 2017, e Agência Brasil.",
+      "body": [
+       "Tem gente que olha para uma sala e vê quem está. Silvana Bahia olhou e viu quem faltava. É uma habilidade de pesquisa, mesmo quando ninguém chama assim.",
+       {
+        "h": "Quem é"
+       },
+       "Na entrevista, ela se apresenta como afro-indígena, filha de pai negro e mãe indígena. Na época, era diretora de projetos da Olabi, organização do Rio criada em 2014 para abrir o acesso às ferramentas de inovação.",
+       {
+        "h": "O que ela percebeu"
+       },
+       "Que faltavam duas coisas: referência e acesso. “A gente normalmente não tem muito esse acesso, essa condição de experimentar”, disse. Testar, errar e tentar de novo custa tempo e dinheiro. Nem todo mundo recebe essa folga.",
+       {
+        "h": "O que ela fez"
+       },
+       {
+        "steps": [
+         "Começou por um mapeamento aberto, para saber quem eram e o que faziam.",
+         "Planejou vídeos com histórias dessas mulheres, para servir de referência.",
+         "Quis ligar cada uma a cursos, espaços e outras mulheres."
+        ]
+       },
+       {
+        "h": "A definição mais generosa"
+       },
+       "Para a Olabi, tecnologia vai **do crochê à impressão 3D**. Parece poesia, mas é um critério. Quem define tecnologia só como programação já decide quem fica de fora.",
+       {
+        "h": "Nove anos depois"
+       },
+       "O assunto mudou de roupa. Agora é a IA, treinada com arquivos cheios de racismo. Silvana aponta o problema e também a saída: usar a ferramenta para criar outras imagens.",
+       {
+        "h": "O que não achamos"
+       },
+       "Um número atual de mulheres mapeadas em uma fonte que pudéssemos conferir. Por isso, ele não está aqui.",
+       {
+        "h": "Para quem faz produto"
+       },
+       "Na próxima pesquisa, anote quem respondeu. Depois, escreva quem não respondeu e por quê. A segunda lista costuma ser a mais útil. A dica é nossa, inspirada no caminho dela."
+      ]
+     }
+    },
+    {
+     "kind": "Giro carreira",
+     "title": "Trabalho e estudo em três notícias",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Nas vagas de IA, só 26 em cada 100 contratações são de mulheres",
+         "t": "Nas outras ocupações, é metade. A diferença aparece também no salário e no uso do dia a dia.",
+         "src": [
+          {
+           "t": "InfoMoney, 13 de setembro",
+           "u": "https://www.infomoney.com.br/carreira/mulheres-inteligencia-artificial-contratacoes/"
+          },
+          {
+           "t": "InfoMoney, sobre lideranças",
+           "u": "https://www.infomoney.com.br/carreira/mulheres-homens-preparo-inteligencia-artificial-trabalho/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/vagas.png",
+          "alt": "Gráfico: 25 mulheres em cada 50 contratações nas demais ocupações e 13 em cada 50 nas vagas de IA",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: InfoMoney, com dados do LinkedIn e do Instituto QualiBest.",
+          "body": [
+           "A vaga que mais cresce é também uma das que menos contratam mulheres. Vale olhar para isso antes que vire paisagem.",
+           {
+            "nums": [
+             [
+              "26%",
+              "das contratações em IA em 2025 foram de mulheres"
+             ],
+             [
+              "50%",
+              "nas demais ocupações"
+             ],
+             [
+              "13%",
+              "nos cargos de comando de IA"
+             ]
+            ]
+           },
+           {
+            "h": "O dinheiro"
+           },
+           "Nos Estados Unidos, uma vaga de IA paga cerca de US$ 177 mil por ano. Sem IA, US$ 80 mil. Quem fica de fora perde também essa diferença.",
+           {
+            "h": "A outra pesquisa"
+           },
+           "No Brasil, um levantamento do Instituto QualiBest para o iFood mostra algo menos óbvio. Entre líderes, 58% das mulheres usam IA várias vezes ao dia, contra 47% dos homens. Entre analistas, 17% delas se sentem pouco ou nada preparadas, contra 9% deles.",
+           {
+            "h": "O que isso sugere"
+           },
+           "Que falta menos vontade do que acesso, tempo e convite. É hipótese nossa, e as pesquisas não provam a causa.",
+           {
+            "h": "O limite"
+           },
+           "Os dados de salário são americanos. As reportagens não informam o tamanho das amostras. Trate os números como direção.",
+           {
+            "h": "Um passo pequeno"
+           },
+           "Escolha uma tarefa que você já faz com IA e escreva o antes e o depois. Em uma entrevista, isso vale mais do que listar ferramentas. A sugestão é nossa."
+          ]
+         }
+        },
+        {
+         "h": "Consertar, reaproveitar, redesenhar: isso vai entrar no curso técnico",
+         "t": "A rede federal terá economia circular no currículo de quatro setores.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/alunos.jpg",
+          "alt": "Estudantes de costas em uma sala de aula, com uma professora ao fundo",
+          "credit": "Rafa Neddermeyer/Agência Brasil",
+          "cap": "Alunos do ensino médio em Ceilândia, no Distrito Federal, em junho de 2026"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Sabe aquele liquidificador que quebra uma pecinha e vai inteiro para o lixo? Alguém desenhou assim. A ideia do novo currículo é formar quem desenhe de outro jeito.",
+           {
+            "h": "O que é economia circular"
+           },
+           "É manter material em uso pelo maior tempo possível. Em vez de comprar, usar e jogar fora, o produto já nasce pensando em conserto, reuso e reciclagem.",
+           {
+            "h": "Onde entra"
+           },
+           "Nos cursos da rede federal ligados a plástico, têxtil, logística e construção civil. A parceria é do Ministério da Educação com a agência alemã de cooperação e o Instituto Brasileiro de Economia Circular.",
+           {
+            "h": "A frase que resume"
+           },
+           "“Não existe fim de vida na economia circular, porque tudo é desenhado desde o início para ter um novo ciclo”, diz Beatriz Luz, presidente do instituto.",
+           {
+            "h": "Por que agora"
+           },
+           "O Congresso aprovou uma política nacional sobre o tema, e a Europa prepara a lei dela. Quem vende para lá vai precisar mostrar de onde o material vem e para onde vai.",
+           {
+            "h": "O que falta saber"
+           },
+           "Quando as mudanças chegam a cada curso. A reportagem não traz um calendário fechado.",
+           {
+            "h": "Serve para produto digital?"
+           },
+           "Serve como pergunta. O que acontece com uma função quando ninguém mais usa? Quem apaga, quem avisa, para onde vão os dados? Pouca gente desenha o fim. A comparação é nossa."
+          ]
+         }
+        },
+        {
+         "h": "“Designer de IA” são quatro trabalhos diferentes",
+         "t": "Uma especialista do Nielsen Norman Group separa os papéis para ninguém se candidatar à vaga errada.",
+         "src": [
+          {
+           "t": "Nielsen Norman Group (em inglês)",
+           "u": "https://www.nngroup.com/articles/design-jobs-ai-created/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/quatro.png",
+          "alt": "Ilustração de quatro cartões: com a IA, para a IA, produto de IA e a própria IA",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Nielsen Norman Group, em artigo de Sarah Gibbons, de 5 de junho.",
+          "body": [
+           "A vaga diz “designer de IA”. Pode ser pilotar o carro, montar o carro, asfaltar a rua ou mexer no motor. A comparação é da autora, Sarah Gibbons.",
+           {
+            "defs": [
+             [
+              "Desenhar **com** IA, a motorista",
+              "Usa a ferramenta para ter ideias, montar protótipos e revisar texto."
+             ],
+             [
+              "Desenhar **produtos de** IA, a fabricante",
+              "Cria a tela em que as pessoas usam a IA."
+             ],
+             [
+              "Desenhar **para agentes**, a engenheira civil",
+              "Organiza conteúdo e dados para que um programa consiga ler e agir."
+             ],
+             [
+              "Desenhar **a própria** IA, a mecânica",
+              "Ajuda a definir como o modelo se comporta e como saber se foi bem."
+             ]
+            ]
+           },
+           {
+            "h": "Quanta gente em cada um"
+           },
+           "A maioria está no primeiro. Poucos estão nos dois últimos, em que a autora vê a procura crescer mais depressa.",
+           {
+            "h": "O limite"
+           },
+           "É a visão de uma especialista, com base em vagas, publicações e palestras. O artigo não traz números para essa afirmação.",
+           {
+            "h": "Como usar hoje"
+           },
+           {
+            "steps": [
+             "Dê nome ao que você já faz.",
+             "Escolha para qual dos quatro quer andar.",
+             "Procure um projeto pequeno que prove esse passo."
+            ]
+           },
+           {
+            "h": "Vale além do design"
+           },
+           "Quem cuida de produto pode fazer a mesma pergunta. Usar IA para escrever história de usuário é uma coisa. Decidir como um agente pede autorização para pagar é outra, bem mais rara. O exemplo é nosso."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "De PO para PM",
+     "title": "Cinco qualidades de quem cuida de produto. A primeira não é técnica",
+     "img": {
+      "src": "img/2026-12-28/cinco.png",
+      "alt": "Ilustração com cinco faixas: curiosidade, domínio, persuasão, números e visão ampla",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "O professor **Mohan Sawhney**, da Kellogg, vê o PM como alguém que olha o produto como um **negócio completo**, de ponta a ponta. Ele lista cinco qualidades: curiosidade, domínio do mercado, persuasão, números e visão ampla.",
+      "Quem é PO costuma ter domínio de sobra. O que falta treinar, muitas vezes, são os **números** e a **persuasão**. Essa parte é observação nossa, e não do professor."
+     ],
+     "src": [
+      {
+       "t": "Kellogg School of Management (em inglês)",
+       "u": "https://kellogg.northwestern.edu/executive-education/the-kellogg-experience/thought-leadership/awesome-product-manager/"
+      },
+      {
+       "t": "Yale School of Management (em inglês)",
+       "u": "https://cdo.som.yale.edu/blog/2024/10/04/why-eq-not-iq-is-the-killer-pm-skill/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: artigo da Kellogg School of Management com o professor Mohan Sawhney e texto republicado pela Yale School of Management.",
+      "body": [
+       "Se o produto fosse um restaurante, a PO garantiria que o prato certo saísse na hora certa. A PM também precisa saber por que aquele prato está no cardápio, quanto custa e se o cliente volta. É uma simplificação nossa. Em muita empresa, a mesma pessoa faz os dois papéis.",
+       {
+        "h": "As cinco, com um treino para cada"
+       },
+       {
+        "defs": [
+         [
+          "Curiosidade",
+          "Converse com quem usa, com quem constrói e com quem vende. Treino: uma pergunta nova por semana para alguém de outra área."
+         ],
+         [
+          "Domínio",
+          "Saiba quem compra, quem usa e qual é o problema. Treino: explique o seu produto em um minuto para alguém de fora."
+         ],
+         [
+          "Persuasão",
+          "Defenda a visão por escrito e em voz alta. Treino: escreva a proposta em uma página antes de montar slides."
+         ],
+         [
+          "Números",
+          "Entenda receita, custo e lucro. Treino: descubra como o seu produto ganha dinheiro."
+         ],
+         [
+          "Visão ampla",
+          "Veja o que depende de você e de quem você depende. Treino: desenhe o mapa dos produtos vizinhos."
+         ]
+        ]
+       },
+       "As qualidades são de Sawhney. Os treinos são sugestões nossas.",
+       {
+        "h": "A que segura as outras"
+       },
+       "O texto republicado por Yale conta duas histórias. Jeff tem doutorado e brilha no quadro branco. Passa três anos em um projeto que fracassa porque nunca falou com possíveis usuários. Jess chega depois, ouve a equipe e os clientes e lança um produto bem avaliado em seis meses.",
+       "A moral: PM quase nunca manda em alguém. Lidera porque entendeu do que as pessoas precisam.",
+       {
+        "h": "Um pé atrás"
+       },
+       "A história de Jeff e Jess é um exemplo, e não uma pesquisa. E a página da Kellogg também divulga os cursos da escola. As ideias são boas, mas ninguém precisa de um curso caro para começar por elas.",
+       {
+        "h": "Um exercício de cinco minutos"
+       },
+       "Dê nota de 1 a 5 para você em cada qualidade. Escolha só a mais baixa. Marque na agenda de janeiro um treino para ela."
+      ]
+     }
+    },
+    {
+     "kind": "Técnica de UX",
+     "title": "Uma boa tabela responde a quatro perguntas. A sua responde a quantas?",
+     "img": {
+      "src": "img/2026-12-28/tabela.png",
+      "alt": "Ilustração de uma tabela de pagamentos com o nome do favorecido na primeira coluna e uma linha de devolução destacada",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A pessoa abre a tela, vê 300 linhas e exporta para a planilha. Não é teimosia. É a tabela que não deu conta.",
+      "O Nielsen Norman Group diz que uma tabela serve para quatro coisas: **achar** um registro, **comparar**, **abrir ou editar** uma linha e **agir** sobre várias. Um detalhe já muda muito: a primeira coluna deve ter um **nome que gente entende**, e não um código gerado pelo sistema."
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group (em inglês)",
+       "u": "https://www.nngroup.com/articles/data-tables/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Nielsen Norman Group, em artigo de Page Laubheimer, de 3 de abril de 2022.",
+      "body": [
+       "Tabela é o arroz com feijão das telas de trabalho. Ninguém elogia, todo mundo usa, e, quando está ruim, estraga o dia inteiro.",
+       {
+        "h": "As quatro tarefas"
+       },
+       {
+        "defs": [
+         [
+          "Achar",
+          "Nome legível na primeira coluna. Filtro fácil de encontrar e com um sinal claro de que está ligado."
+         ],
+         [
+          "Comparar",
+          "Cabeçalho e primeira coluna fixos na rolagem. Linhas bem separadas. Colunas que dá para esconder e mudar de lugar."
+         ],
+         [
+          "Abrir ou editar uma linha",
+          "Prefira um painel ao lado. A janela que cobre tudo esconde as linhas que a pessoa ainda precisa consultar."
+         ],
+         [
+          "Agir",
+          "Caixas de seleção e botões acima ou abaixo da tabela, para fazer a mesma coisa com vários registros."
+         ]
+        ]
+       },
+       {
+        "h": "O filtro esquecido"
+       },
+       "A pessoa filtra por “devolvidos”, sai para o café e volta achando que só existem doze pagamentos no mundo. Filtro ligado precisa gritar um pouco. O exemplo é nosso.",
+       {
+        "h": "O cuidado com a ação em lote"
+       },
+       "Selecionar tudo economiza tempo e multiplica o erro. Em uma tela de dinheiro, nós colocaríamos antes do botão final a quantidade, o valor total e o que há de diferente. Essa parte vai além do artigo.",
+       {
+        "h": "Teste a sua em dez minutos"
+       },
+       {
+        "steps": [
+         "Peça a alguém para achar um registro específico.",
+         "Depois, para comparar dois deles.",
+         "Depois, para corrigir um.",
+         "Por fim, para fazer a mesma ação em cinco.",
+         "Anote onde a pessoa parou ou pensou em exportar."
+        ]
+       },
+       "O roteiro é nosso, montado sobre as quatro tarefas.",
+       {
+        "h": "O limite"
+       },
+       "São recomendações gerais, de 2022. O que decide é ver gente de verdade usando a sua tabela, com o volume de verdade."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "Cash management",
+   "intro": "O dia de ligar as duas colunas: o que o banco diz e o que a empresa diz.",
+   "items": [
+    {
+     "kind": "Aula de cash out",
+     "lead": true,
+     "capa": true,
+     "title": "O extrato fechou. Mas de quem é aquele crédito de R$ 80?",
+     "img": {
+      "src": "img/2026-12-28/conciliar.png",
+      "alt": "Ilustração com duas colunas: o que o banco diz e o que a empresa diz. Uma devolução de 80 reais aparece só do lado do banco",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A empresa pagou dois fornecedores, de R$ 400 e de R$ 250. No extrato, aparecem os dois débitos e mais um crédito de **R$ 80** que ninguém esperava. O saldo do banco está certo. A história é que não está.",
+      "**Conciliar** é ligar cada linha do banco a uma linha da empresa e explicar o que sobrou. Quando sobra, quase sempre é devolução, tarifa, diferença de data ou pagamento em dobro.",
+      "No texto completo: os quatro campos do arquivo de extrato que resolvem a maior parte das dúvidas e a ordem para procurar uma diferença."
+     ],
+     "src": [
+      {
+       "t": "Itaú, manual do extrato CNAB 240 (PDF)",
+       "u": "https://download.itau.com.br/bankline/conciliacao_bancaria_%20240.pdf"
+      },
+      {
+       "t": "Bradesco, leiaute de conciliação bancária 240 (PDF)",
+       "u": "https://assets.bradesco/content/dam/portal-bradesco/assets/pessoajuridica/pdf/solucoes-integradas/outros/layout-de-arquivo/conciliacao_bancaria_240_posicoes_v_5.pdf"
+      },
+      {
+       "t": "Febraban, padrão CNAB 240 (PDF)",
+       "u": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Layout%20padrao%20CNAB240%20V10_13%2013_07_26.pdf"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: manuais públicos do Itaú e do Bradesco e padrão CNAB 240 da Febraban.",
+      "body": [
+       "Ontem falamos do arquivo que **leva** os pagamentos. Hoje é a vez do que **traz** a resposta da conta: o extrato para conciliação, conhecido como segmento E. Os valores do exemplo são nossos.",
+       {
+        "h": "O esqueleto"
+       },
+       {
+        "steps": [
+         "**Saldo inicial**, com data e situação, devedor ou credor.",
+         "**Lançamentos**, um por linha.",
+         "**Saldo final**, com o total de débitos, o total de créditos e a quantidade de registros."
+        ]
+       },
+       "A primeira conferência é uma conta: saldo inicial, mais créditos, menos débitos, tem de dar o saldo final. Se não der, falta linha ou o arquivo veio cortado. Nem adianta procurar fornecedor ainda.",
+       {
+        "h": "Os quatro campos que contam a história"
+       },
+       {
+        "defs": [
+         [
+          "Categoria",
+          "Um código comum entre bancos. O 112 é pagamento a fornecedor. O 120 é transferência que saiu. O 209 é transferência que entrou. O 204 é estorno a crédito. O 105 é tarifa."
+         ],
+         [
+          "Natureza",
+          "Diz se o dinheiro está livre. DPV é disponível. SSR é bloqueado ou a compensar. SCR depende de liberação."
+         ],
+         [
+          "Duas datas",
+          "A do lançamento e a contábil. Quando são diferentes, o valor muda de dia, e a diferença parece erro."
+         ],
+         [
+          "Número do documento",
+          "A ponte com o que a empresa mandou. É também o elo mais frágil."
+         ]
+        ]
+       },
+       {
+        "h": "A pegadinha do número curto"
+       },
+       "No arquivo de pagamento, o campo Seu Número tem 20 posições. No extrato do Bradesco, a conciliação automática usa um documento de até seis dígitos. No do Itaú, ele só vem quando o sistema de origem controla. Um código longo pode não voltar inteiro. Por isso, a baixa pelo arquivo de retorno e a conferência pelo extrato se completam.",
+       {
+        "h": "A ordem para procurar"
+       },
+       {
+        "steps": [
+         "Os saldos fecham?",
+         "O que bate em documento, valor e data? Tire da frente.",
+         "O que bate só em valor? Confira antes de ligar. Dois pagamentos podem ter o mesmo valor.",
+         "Olhe a categoria do que sobrou. Tarifa e devolução costumam aparecer aqui.",
+         "O que restar ganha dono, motivo e prazo."
+        ]
+       },
+       "Essa ordem é uma proposta nossa, montada a partir dos campos dos manuais.",
+       {
+        "h": "Saldo parcial não é saldo final"
+       },
+       "O arquivo marca se o saldo é parcial ou final. No Bradesco, o parcial está sujeito a estorno. Conciliar cedo é ótimo, desde que alguém confira de novo no fechamento.",
+       {
+        "h": "O limite"
+       },
+       "O manual do Itaú que lemos é de 2011 e ainda fala em DOC e TED. O do Bradesco já inclui o Pix nos mesmos códigos. Vale sempre a versão do manual que está em uso."
+      ]
+     }
+    },
+    {
+     "kind": "Normas da semana",
+     "title": "O que o Banco Central publicou de 22 a 28 de dezembro",
+     "img": {
+      "src": "img/2026-12-28/hedge.png",
+      "alt": "Ilustração de dois calendários: janeiro de 2027 leva a janeiro de 2028",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A lista não ganhou norma nova desde a véspera do Natal. A explicada de hoje é a **Instrução Normativa 799**, que empurrou para 2028 algumas contas contábeis de proteção.",
+      {
+       "h": "As da janela"
+      },
+      {
+       "defs": [
+        [
+         "Resoluções CMN 5.361 e BCB 640, 23/12",
+         "Tratam do registro de créditos fiscais."
+        ],
+        [
+         "Instrução Normativa 799, 23/12",
+         "Adia contas de hedge para janeiro de 2028. É a explicada de hoje."
+        ],
+        [
+         "Instrução Normativa 800, 23/12",
+         "Muda o arquivo de dados de crédito, o documento 3040."
+        ],
+        [
+         "Comunicado 46.524, 24/12",
+         "Publica a nova versão do Dicionário de Domínios, com os códigos das mensagens entre bancos."
+        ],
+        [
+         "Comunicado 46.529, 24/12",
+         "Anuncia o fim do SENHAWS, o serviço automático de troca de senhas do Sisbacen."
+        ]
+       ]
+      }
+     ],
+     "src": [
+      {
+       "t": "Instrução Normativa BCB 799",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=799"
+      },
+      {
+       "t": "Resolução CMN 5.361",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5361"
+      },
+      {
+       "t": "Resolução BCB 640",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=640"
+      },
+      {
+       "t": "Instrução Normativa BCB 800",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=800"
+      },
+      {
+       "t": "Comunicado 46.524",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46524"
+      },
+      {
+       "t": "Comunicado 46.529",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Comunicado&numero=46529"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Instrução Normativa BCB 799, de 23 de dezembro de 2026, e a nota que a acompanha.",
+      "body": [
+       "Uma empresa que deve em dólar pode contratar uma proteção para não depender do humor do câmbio. Isso é **hedge**. Quando o banco faz algo parecido, precisa mostrar na contabilidade o que é a dívida e o que é a proteção.",
+       {
+        "h": "O que mudou"
+       },
+       {
+        "defs": [
+         [
+          "Antes",
+          "As contas criadas pela Instrução 734, de maio, valeriam a partir de janeiro de 2027."
+         ],
+         [
+          "Agora",
+          "As que tratam de hedge com instrumentos **não derivativos** ficam para 1º de janeiro de 2028, com outros ajustes ligados ao tema."
+         ],
+         [
+          "O resto",
+          "Continua valendo em 1º de janeiro de 2027."
+         ]
+        ]
+       },
+       {
+        "h": "Por que adiou"
+       },
+       "Uma resolução de novembro, a CMN 5.346, já tinha passado para 2028 a troca das operações de hedge para as novas categorias. Se as contas entrassem antes da regra, existiria uma gaveta com etiqueta e sem nada para guardar.",
+       {
+        "h": "O que é uma conta do Cosif"
+       },
+       "É a gaveta. O Cosif é o plano de contas que as instituições seguem para que o Banco Central consiga comparar todas. Uma gaveta errada muda a fotografia, mesmo com o dinheiro certo.",
+       {
+        "h": "Onde mora o cuidado"
+       },
+       "O adiamento é **parcial**. Quem lê só o título pode achar que tudo foi para 2028. A mesma instrução de maio mexe em ativos virtuais, sustentabilidade e outros instrumentos, e essa parte segue para esta sexta-feira.",
+       {
+        "h": "O que levar para outras áreas"
+       },
+       "Prazo adiado também precisa de comunicação. Alguém pode ter configurado o sistema para virar em janeiro. Desligar uma mudança dá quase tanto trabalho quanto ligar. É uma observação nossa, e não da norma."
+      ]
+     }
+    },
+    {
+     "kind": "Regra em vigor",
+     "title": "Conciliação não é capricho. A norma manda fazer e guardar",
+     "img": {
+      "src": "img/2026-12-28/analitico.png",
+      "alt": "Ilustração de uma conta de 80 mil reais igual a uma lista de três valores que somam 80 mil",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Uma conta mostra R$ 80 mil. A pergunta é: **de quais itens esse valor é feito?** Se ninguém tem a lista, o saldo é só um número com boa aparência.",
+      "A Resolução CMN 4.924 obriga a instituição a conciliar as contas contábeis com os **controles analíticos**, a manter isso em dia e a guardar a documentação por **pelo menos um ano**."
+     ],
+     "src": [
+      {
+       "t": "Resolução CMN 4.924",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4924"
+      },
+      {
+       "t": "Resolução BCB 120",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=120"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resolução CMN 4.924, artigos 8º, 9º, 19 e 21, e Resolução BCB 120, artigo 8º.",
+      "body": [
+       "A aula de hoje fala do extrato, que é o olhar do cliente. Aqui, o olhar é o de dentro: cada conta do banco também precisa fechar com uma lista.",
+       {
+        "h": "Três palavras"
+       },
+       {
+        "defs": [
+         [
+          "Título contábil",
+          "A conta que aparece no balancete, com um total."
+         ],
+         [
+          "Controle analítico",
+          "A lista que explica esse total, item por item."
+         ],
+         [
+          "Conciliação",
+          "A prova de que os dois contam a mesma história."
+         ]
+        ]
+       },
+       {
+        "h": "O que a norma pede"
+       },
+       {
+        "list": [
+         "Registrar tudo o que aconteceu na data a que se refere.",
+         "Fazer a escrituração até o dia 10 do mês seguinte.",
+         "Anotar local, data, conta, histórico, valor e o que for preciso para identificar cada registro sem confusão.",
+         "Ter comprovante. O lançamento sozinho não basta."
+        ]
+       },
+       {
+        "h": "E se atrasar?"
+       },
+       "A resolução coloca lado a lado informação inexata, conciliação ausente ou atrasada e escrituração com mais de 15 dias de atraso depois do fim do mês. Esses casos deixam a instituição e seus administradores sujeitos a penalidades, nos termos da lei.",
+       {
+        "h": "Tem nome e responsável"
+       },
+       "Um diretor tecnicamente qualificado precisa ser designado perante o Banco Central para responder por essas regras.",
+       {
+        "h": "E as instituições de pagamento?"
+       },
+       "A Resolução BCB 120 traz a mesma obrigação de conciliar e de guardar por um ano para as instituições sob a regra dela.",
+       {
+        "h": "Onde isso encosta em pagamentos"
+       },
+       "Pense em uma conta transitória, por onde o dinheiro passa a caminho de outro lugar. O total pode parecer estável por semanas e esconder itens velhos trocando de lugar com novos. A lista com a **idade de cada item** mostra o que o saldo não mostra. O exemplo é nosso, e a norma não cita transitórias nem define idade máxima."
+      ]
+     }
+    },
+    {
+     "kind": "Giro do setor",
+     "title": "O que mexeu com pagamentos e bancos",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Banco do Brasil cria pacote para quem foi atingido pela chuva em Mato Grosso do Sul",
+         "t": "No consignado, a carência pode chegar a 180 dias. Empresas e produtores rurais também entram.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/pausa.png",
+          "alt": "Ilustração de um prédio sobre ondas e uma placa: carência de até 180 dias",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Quando a água baixa, sobra lama, móvel perdido e o boleto do mês. O boleto não sabe que choveu.",
+           {
+            "h": "O que o banco anunciou"
+           },
+           {
+            "defs": [
+             [
+              "Pessoas",
+              "Carência de até 180 dias em consignado novo ou renovado. Depende de acerto com o empregador. Dá também para pedir prazo maior no financiamento imobiliário."
+             ],
+             [
+              "Empresas",
+              "Condições para adiar parcelas de linhas de capital de giro e de financiamento."
+             ],
+             [
+              "Produtores rurais",
+              "Prorrogação de crédito e prioridade na análise de perdas pelo Proagro."
+             ],
+             [
+              "Prefeituras",
+              "Uso do Cartão de Pagamento de Defesa Civil para gastos de emergência."
+             ]
+            ]
+           },
+           "A Fundação Banco do Brasil também destina R$ 100 mil para alimentos e itens de higiene e abriu uma campanha de doação.",
+           {
+            "h": "Leia a letra pequena"
+           },
+           "A oferta para empresas vale para clientes elegíveis e depende de o banco terminar os procedimentos internos. A reportagem não diz quanto juro corre durante a carência. Carência não é perdão: a parcela muda de lugar.",
+           {
+            "h": "O que há de produto aqui"
+           },
+           "Em uma emergência, ninguém quer procurar formulário. O melhor pacote perde força se a pessoa precisa provar tudo de novo em cada canal.",
+           {
+            "h": "Uma pergunta para qualquer banco"
+           },
+           "Quanto tempo leva entre anunciar a ajuda e a primeira parcela ser pausada de verdade? É a métrica que falta em quase todo comunicado. A pergunta é nossa."
+          ]
+         }
+        },
+        {
+         "h": "Na base de um banco digital, o Pix das empresas já é 5,5 vezes o boleto",
+         "t": "Mas, entre pequenas e médias, o boleto ainda leva a maior parte do valor recebido.",
+         "src": [
+          {
+           "t": "Exame, 23 de novembro",
+           "u": "https://exame.com/future-of-money/empresas-recebem-55-vezes-mais-por-pix-do-que-por-boleto-diz-estudo/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/pixboleto.png",
+          "alt": "Gráfico: a barra do Pix é 5,5 vezes a do boleto na base de um banco digital",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Exame, com estudo do Efí Bank de 23 de novembro.",
+          "body": [
+           "A manchete diz que o Pix venceu. O detalhe diz que o jogo depende de quem está jogando.",
+           {
+            "nums": [
+             [
+              "5,5 vezes",
+              "mais recebimento por Pix do que por boleto, em 2026"
+             ],
+             [
+              "24,7%",
+              "era o tamanho do Pix perto do boleto, em 2021"
+             ],
+             [
+              "63,2%",
+              "do valor recebido por pequenas e médias empresas ainda vem do boleto"
+             ]
+            ]
+           },
+           {
+            "h": "Como as duas coisas cabem"
+           },
+           "O boleto resiste onde a cobrança se repete e o valor é maior. Ele tem vencimento, multa, juros e um documento que o financeiro sabe arquivar. O Pix ganha na venda rápida.",
+           {
+            "h": "O boleto que vira Pix"
+           },
+           "O valor pago por boleto cresceu 108% de 2021 a 2025. Segundo o presidente da empresa, boa parte passou por Pix ou QR Code. O papel é um, e o caminho do dinheiro é outro.",
+           {
+            "h": "O limite"
+           },
+           "São clientes de uma única empresa, que vende justamente esse serviço. A reportagem não explica a amostra nem deixa claro se as 5,5 vezes são em valor ou em quantidade. Não dá para dizer que é assim no país inteiro.",
+           {
+            "h": "O que levar"
+           },
+           "Trocar o meio de pagamento não resolve a conciliação. Quem recebe pelos dois precisa ligar cada entrada à cobrança certa, venha ela do código de barras ou do QR Code. Essa ponte com a aula de hoje é nossa."
+          ]
+         }
+        },
+        {
+         "h": "Um dia inteiro sem pagamento: bancos centrais levam a sério",
+         "t": "Mais de 70% de 25 instituições ouvidas veem risco significativo ou crítico em uma parada de 24 horas.",
+         "src": [
+          {
+           "t": "InfoMoney",
+           "u": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-28/parada.png",
+          "alt": "Ilustração de um relógio riscado com a frase: 24 horas sem pagamento",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: InfoMoney, com pesquisa do OMFIF e da Giesecke+Devrient.",
+          "body": [
+           "Imagine a segunda-feira sem Pix, sem cartão e sem TED. Padaria, ônibus, farmácia. Agora imagine a folha de pagamento.",
+           {
+            "nums": [
+             [
+              "70%",
+              "ou mais dos 25 bancos centrais veem risco significativo ou crítico"
+             ],
+             [
+              "8%",
+              "acham que haveria pagamento sem internet amplamente disponível"
+             ]
+            ]
+           },
+           {
+            "h": "Por que se fala nisso agora"
+           },
+           "Por causa da sequência de ataques digitais na Ásia e do uso de IA por criminosos. O Banco Central Europeu escreveu que a tecnologia permite atingir mais instituições ao mesmo tempo.",
+           {
+            "h": "O conselho mais antigo do mundo"
+           },
+           "Anneli Tuominen, da supervisão bancária europeia, recomendou ter em casa uma quantia limitada de dinheiro em papel. Não é pânico. É a mesma lógica da lanterna na gaveta.",
+           {
+            "h": "O outro custo"
+           },
+           "Preparar os bancos para a época dos computadores quânticos pode custar cerca de US$ 25 bilhões se for feito às pressas, contra US$ 12 bilhões em um ritmo gradual. A conta é do Boston Consulting Group, citada pelo Financial Times.",
+           {
+            "h": "Um cuidado com a pesquisa"
+           },
+           "Uma das organizadoras fornece tecnologia de pagamento e de dinheiro. Isso não invalida o resultado, mas ajuda a ler.",
+           {
+            "h": "Uma pergunta de rotina"
+           },
+           "Se o canal principal cair às 16h, quem decide o que é pago primeiro? Melhor ter a resposta em uma segunda-feira calma."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Outros bancos",
+     "title": "Daycoval: o serviço cresce 27%, e a margem para gastar encolhe",
+     "img": {
+      "src": "img/2026-12-28/daycoval.png",
+      "alt": "Gráfico da carteira de empresas em bilhões de reais: recebíveis 12,6, avais 11,9, títulos 9,9, giro 9,5, comex 6,8 e leasing 4,0",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "O **Daycoval** empresta principalmente a empresas, com recebível no topo da carteira. No terceiro trimestre, a receita de serviços chegou a **R$ 228,3 milhões**, alta de 27,3% em um ano.",
+      {
+       "nums": [
+        [
+         "R$ 452 milhões",
+         "de lucro, queda de 4,7% em um ano"
+        ],
+        [
+         "22,4%",
+         "de retorno sobre o patrimônio"
+        ],
+        [
+         "32,1%",
+         "de índice de eficiência"
+        ]
+       ]
+      },
+      "O último número é o mais curioso. Ele piorou em relação aos 30,5% de um ano antes e, ainda assim, é baixo. Neste índice, **menor é melhor**."
+     ],
+     "src": [
+      {
+       "t": "Daycoval, resultados do 3T26 (PDF)",
+       "u": "https://ri.daycoval.com.br/Arquivos/Download/2919_%5BPT%5D-Release-Daycoval-3T26-v5.pdf"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: release de resultados do terceiro trimestre de 2026 do Daycoval.",
+      "body": [
+       "O índice de eficiência responde a uma pergunta de cozinha: de cada R$ 100 que entram, quanto vai embora para manter a casa funcionando? No Daycoval, cerca de R$ 32.",
+       {
+        "h": "De onde vem o negócio"
+       },
+       "A carteira de crédito total é de R$ 80,1 bilhões. As empresas respondem por R$ 54,7 bilhões.",
+       {
+        "bars": [
+         [
+          "Recebíveis",
+          12.6,
+          "R$ 12,6 bi"
+         ],
+         [
+          "Avais e fianças",
+          11.9,
+          "R$ 11,9 bi"
+         ],
+         [
+          "Títulos",
+          9.9,
+          "R$ 9,9 bi"
+         ],
+         [
+          "Giro",
+          9.5,
+          "R$ 9,5 bi"
+         ],
+         [
+          "Comércio exterior",
+          6.8,
+          "R$ 6,8 bi"
+         ],
+         [
+          "Leasing",
+          4.0,
+          "R$ 4,0 bi"
+         ]
+        ]
+       },
+       {
+        "h": "O que há de diferente"
+       },
+       "Comprar recebível é antecipar uma venda já feita. Exige saber quem vai pagar, quando e se o dinheiro chegou na conta certa. É crédito com muita conciliação dentro. A leitura é nossa.",
+       {
+        "h": "Serviço puxa"
+       },
+       "Nos nove primeiros meses, a receita de serviços somou R$ 660,2 milhões, alta de 31,7%. O documento não fala em gestão de caixa separadamente.",
+       {
+        "h": "A estrutura"
+       },
+       "São 4.521 colaboradores, 53 agências para empresas e cerca de 3 milhões de clientes, porque o banco também atua com pessoas físicas, como no consignado.",
+       {
+        "h": "O que pesou"
+       },
+       "O lucro caiu mesmo com mais serviço. Receita subindo não garante resultado quando o custo e o risco sobem junto.",
+       {
+        "h": "O limite da comparação"
+       },
+       "Índice de eficiência muda com o tipo de negócio e com a forma de cálculo. Serve para acompanhar o mesmo banco no tempo. Entre bancos diferentes, serve para abrir uma pergunta, e não para dar nota."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
