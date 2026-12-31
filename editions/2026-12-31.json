@@ -1,0 +1,2431 @@
+{
+ "date": "2026-12-31",
+ "n": 9,
+ "lead": "Uma pena que não mudou, uma porta aberta na noite de Natal e a pergunta que todo mundo responde sem ler.",
+ "sections": [
+  {
+   "id": "mundo",
+   "name": "Brasil e mundo",
+   "intro": "Uma lei que vale para uns e não para outros, dois números que parecem brigar e a última chance de uma isenção.",
+   "items": [
+    {
+     "kind": "Giro Brasil",
+     "title": "Seis notícias do país no último dia do ano",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Lula anuncia mais 21 ministros e fecha a conta em 41",
+         "t": "A posse é na terça-feira, 5 de janeiro. Marina Silva não continua no Meio Ambiente.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/esplanadaar.jpg",
+          "alt": "Vista aérea dos prédios iguais dos ministérios, com gramado e tendas ao lado",
+          "credit": "Rafa Neddermeyer/Agência Brasil",
+          "cap": "Esplanada dos Ministérios, em Brasília, na quarta-feira"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Montar um governo de muitos partidos lembra organizar a mesa de uma festa grande: quem senta perto de quem também é um recado.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Na quarta-feira, o presidente Lula anunciou mais **21 nomes** para o quarto mandato. Com eles, ficam confirmados **41 ministérios**.",
+           {
+            "h": "Alguns dos nomes"
+           },
+           {
+            "list": [
+             "**Justiça:** Marco Aurélio de Carvalho, advogado.",
+             "**Educação:** Rafael Fonteles (PT), governador reeleito do Piauí.",
+             "**Ciência e Tecnologia:** João Campos (PSB), ex-prefeito do Recife.",
+             "**Meio Ambiente:** Jorge Viana, ex-deputado.",
+             "**Povos Indígenas:** Joênia Wapichana, que hoje preside a Funai.",
+             "**Planejamento:** Bruno Moretti, que continua."
+            ]
+           },
+           {
+            "h": "O que chamou atenção"
+           },
+           "Havia uma campanha pública para que Marina Silva ficasse no Meio Ambiente. Ela não ficou.",
+           {
+            "h": "Quem entrou na mesa"
+           },
+           "A lista inclui nomes ou indicações de PP, PSD, União e Republicanos, além de PT e PSB. É comum que um presidente divida cargos para ter votos no Congresso. A explicação é nossa.",
+           {
+            "h": "Para quem trabalha com tecnologia"
+           },
+           "Vale acompanhar o Ministério da Ciência e Tecnologia. A troca de comando costuma mexer em prioridades e editais. Também é leitura nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A posse e, depois dela, os planos de cada pasta. Um nome diz pouco sobre o que será feito."
+          ]
+         }
+        },
+        {
+         "h": "Calor leva o Ministério da Saúde a reforçar o atendimento no Rio",
+         "t": "A Força Nacional do SUS foi acionada. O alerta de grande perigo vale até 2 de janeiro em 13 estados e no Distrito Federal.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio"
+          },
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/calor.png",
+          "alt": "Ilustração de um termômetro ao lado de um sol grande sobre prédios",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Tem calor de reclamar no elevador e tem calor de hospital. Esta semana é do segundo tipo.",
+           {
+            "nums": [
+             [
+              "1.964",
+              "municípios sob aviso vermelho do Inmet"
+             ],
+             [
+              "5 ºC",
+              "acima da média, por mais de cinco dias"
+             ],
+             [
+              "30%",
+              "a mais de internações ligadas ao calor no Rio em 2026, no mínimo"
+             ]
+            ]
+           },
+           {
+            "h": "O que foi decidido"
+           },
+           "O Ministério da Saúde enviará equipes e insumos, como kits de hidratação, à capital e à região metropolitana do Rio. Os hospitais federais também vão receber pacientes.",
+           {
+            "h": "Onde vale o alerta"
+           },
+           "O aviso de **grande perigo** cobre partes do Centro-Oeste, do Sudeste e do Nordeste. No Rio Grande do Sul, o problema é outro: tempestade, vento forte e granizo.",
+           {
+            "h": "Quem precisa de mais atenção"
+           },
+           "Idosos, principalmente acamados, bebês, crianças, gestantes, mulheres que amamentam e quem trabalha no sol. O calor pode agravar doenças do coração e dos rins.",
+           {
+            "h": "Na virada"
+           },
+           "Leve água, procure sombra e olhe por quem está com você. Para saber a situação da sua cidade, o ministério mantém o **Painel de Calor Extremo**, com previsão para o dia e os quatro seguintes.",
+           {
+            "h": "O que falta"
+           },
+           "A nota não diz quantos profissionais serão enviados nem por quanto tempo eles ficam."
+          ]
+         }
+        },
+        {
+         "h": "Mega da Virada: dá para apostar até as 22h, e o sorteio é amanhã",
+         "t": "O prêmio é estimado em R$ 1 bilhão. Uma regra nova sobre loterias não mexe neste concurso.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/mega.jpg",
+          "alt": "Mão segura um volante da Mega da Virada dentro de uma lotérica",
+          "credit": "Marcelo Camargo/Agência Brasil",
+          "cap": "Lotérica na rodoviária de Brasília, na quarta-feira"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Este ano, quem procurar o resultado durante a ceia não vai encontrar. O sorteio será às **11h de 1º de janeiro**, em São Paulo.",
+           {
+            "h": "Os horários"
+           },
+           {
+            "defs": [
+             [
+              "Aposta simples",
+              "Até as 22h de hoje, em lotéricas, no aplicativo, no portal ou no internet banking da Caixa. Custa R$ 6."
+             ],
+             [
+              "Bolão digital",
+              "Até as 9h de amanhã, no site das loterias."
+             ],
+             [
+              "Sorteio",
+              "Amanhã, às 11h."
+             ]
+            ]
+           },
+           {
+            "h": "A dúvida que apareceu"
+           },
+           "Em 10 de dezembro, uma medida provisória aumentou a fatia das loterias que vai para entidades do esporte olímpico. Muita gente perguntou se o prêmio diminuiria.",
+           {
+            "h": "A resposta"
+           },
+           "A Advocacia-Geral da União e a Caixa dizem que não. O concurso foi lançado em 3 de novembro e segue as regras daquele dia, seja qual for a data da aposta. Nos próximos sorteios, os prêmios podem ser menores.",
+           {
+            "h": "Uma boa ideia por trás"
+           },
+           "Quem entrou no jogo com uma regra termina com a mesma regra. Vale para sorteio, para contrato e para produto. A comparação é nossa.",
+           {
+            "h": "Um lembrete"
+           },
+           "O valor é grande porque a chance é mínima. Aposta é diversão, e não plano financeiro. A opinião é nossa."
+          ]
+         }
+        },
+        {
+         "h": "Começou a valer a lei europeia contra o desmatamento",
+         "t": "Quem vende café, soja ou carne para o bloco precisa provar de onde veio o produto.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/cafe.jpg",
+          "alt": "Grãos de café torrados ocupando toda a imagem",
+          "credit": "Mike Kenneally/Unsplash",
+          "cap": "Café é um dos sete produtos da lei. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/coffee-bean-lot-TD4DBagg2wE"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Um pacote de café em Lisboa agora precisa ter história. De que fazenda saiu? Havia floresta ali em 2020?",
+           {
+            "h": "O que mudou"
+           },
+           "Desde quarta-feira, grandes e médias empresas precisam comprovar que o produto não veio de área de floresta desmatada **a partir de 1º de janeiro de 2021**. Não importa se o desmatamento era permitido no país de origem. Para as pequenas, o prazo vai até 30 de junho de 2027.",
+           {
+            "h": "O que entra"
+           },
+           {
+            "list": [
+             "Carne bovina, soja e café.",
+             "Cacau e óleo de palma.",
+             "Madeira e borracha."
+            ]
+           },
+           {
+            "h": "Quem critica"
+           },
+           "A confederação brasileira da agropecuária chama a regra de unilateral e protecionista e diz que ela ignora a lei daqui. O Ipea vê maior risco de perda para a soja do Cerrado e para a carne da Amazônia.",
+           {
+            "h": "Quem apoia"
+           },
+           "Organizações ambientais, com uma ressalva: o WWF calcula que só **26% do Cerrado** está coberto. A pressão poderia mudar de lugar.",
+           {
+            "h": "Por que importa"
+           },
+           "Provar a origem virou parte do produto. Quem tem dado organizado vende. Quem não tem, explica. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Ver como a fiscalização vai funcionar e quanto essa prova custa para o produtor."
+          ]
+         }
+        },
+        {
+         "h": "Trabalhar na colheita não vai mais ameaçar o Bolsa Família",
+         "t": "O ganho do contrato de safra deixa de entrar no cálculo da renda da família.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/lavoura.jpg",
+          "alt": "Fileiras verdes de uma plantação sob céu claro",
+          "credit": "Elza Fiúza/Agência Brasil",
+          "cap": "Lavoura de agricultura familiar. Foto de arquivo"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "A colheita dura algumas semanas. O medo de perder o benefício por causa dela podia durar o ano inteiro. A cena é nossa, e ajuda a entender a lei.",
+           {
+            "h": "O que mudou"
+           },
+           "A **Lei 15.600** foi publicada na terça-feira. O que o trabalhador recebe em um contrato de safra não conta mais na renda familiar usada para manter benefícios sociais, como o Bolsa Família.",
+           {
+            "h": "O que é contrato de safra"
+           },
+           "É o trabalho temporário que vai do preparo do solo até a colheita. A duração muda com a plantação.",
+           {
+            "h": "Por que o governo tinha vetado"
+           },
+           "O presidente Lula vetou o projeto inteiro. O argumento foi que a medida cria uma despesa permanente sem dizer quanto custa nem de onde sai o dinheiro.",
+           {
+            "h": "Por que virou lei"
+           },
+           "No dia 17, o Congresso derrubou o veto. O texto foi promulgado pelo presidente do Senado, Davi Alcolumbre.",
+           {
+            "h": "O detalhe técnico"
+           },
+           "Enquanto não houver um campo próprio no eSocial, o empregador fica dispensado de enviar essas informações para fins do benefício. É um caso raro de lei que espera o sistema ficar pronto. O comentário é nosso.",
+           {
+            "h": "O que falta"
+           },
+           "Uma estimativa de quantas famílias serão alcançadas e de quanto a mudança custa. Era essa a crítica do veto."
+          ]
+         }
+        },
+        {
+         "h": "Brasil tenta barrar uma tarifa de 10% sobre seus aviões",
+         "t": "O governo diz aos Estados Unidos que a conta ficaria com as companhias e os passageiros de lá.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/aviao.png",
+          "alt": "Ilustração de um avião passando por uma placa com a marca de 10%",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Se a escola proíbe a cantina de comprar pão do vizinho, quem paga mais caro pelo lanche? O governo brasileiro usou um argumento parecido. A comparação é nossa.",
+           {
+            "h": "O que está em discussão"
+           },
+           "O escritório comercial do governo americano propõe uma tarifa de **10% sobre aeronaves prontas** e uma taxa adicional, também de 10%, sobre o açúcar do Brasil. O país enviou a sua defesa na terça-feira.",
+           {
+            "nums": [
+             [
+              "US$ 42,7 bi",
+              "o que o Brasil importou dos EUA no setor aeroespacial, de janeiro de 2022 a setembro de 2026"
+             ],
+             [
+              "US$ 10 bi",
+              "o que exportou no mesmo período"
+             ],
+             [
+              "2 mil",
+              "aviões da Embraer, no mínimo, voam nos Estados Unidos"
+             ]
+            ]
+           },
+           {
+            "h": "O argumento do Brasil"
+           },
+           "Os jatos regionais brasileiros não concorrem com nenhum avião fabricado lá. A tarifa encareceria a renovação da frota, e a empresa sustenta 12,7 mil empregos americanos com o que compra no país.",
+           {
+            "h": "O outro lado"
+           },
+           "A proposta faz parte de um processo que analisa práticas comerciais do Brasil. Os números acima vêm do documento brasileiro, que tem interesse no resultado.",
+           {
+            "h": "O que vem agora"
+           },
+           "Há uma audiência pública em **14 de janeiro**. Depois, o governo Trump decide."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Manchete",
+     "lead": true,
+     "capa": true,
+     "title": "Moraes nega redução da pena de Bolsonaro, que continua em 27 anos e três meses",
+     "img": {
+      "src": "img/2026-12-31/bolsonaro.jpg",
+      "alt": "Retrato de Jair Bolsonaro, de rosto sério",
+      "credit": "Valter Campanato/Agência Brasil",
+      "cap": "O ex-presidente Jair Bolsonaro, em outubro de 2023"
+     },
+     "body": [
+      "A lei existe, o Supremo já disse que ela vale, mas não para todo mundo. Na quarta-feira, o ministro Alexandre de Moraes **negou o pedido** da defesa de Jair Bolsonaro para reduzir a condenação com base na Lei da Dosimetria.",
+      "Os advogados queriam que a pena passasse para **22 anos**. Para o ministro, a regra vale para quem agiu no meio da multidão, e não para quem liderou.",
+      "Na terça-feira, contamos que essa resposta ainda não existia. No texto completo, o que ela diz, o que a defesa argumenta e o que continua em aberto."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista"
+      },
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil e Al Jazeera.",
+      "body": [
+       "Dosimetria é a conta da pena. Depois de decidir que alguém é culpado, o juiz calcula quanto tempo. A nova lei mudou essa conta para um grupo de casos.",
+       {
+        "nums": [
+         [
+          "27 anos e 3 meses",
+          "a pena atual"
+         ],
+         [
+          "22 anos",
+          "a pena que a defesa pediu"
+         ],
+         [
+          "1/3",
+          "das cerca de 1.500 pessoas sentenciadas pelo 8 de janeiro já teve redução"
+         ]
+        ]
+       },
+       {
+        "h": "O que a lei diz"
+       },
+       "Ela permite combinar as penas de crimes ligados entre si, em vez de somar uma a uma. A redução vale para quem agiu em “contexto de multidão”. O Congresso aprovou o texto, o presidente Lula vetou, e a maior parte do veto foi derrubada. Neste mês, o Supremo confirmou que a lei é constitucional.",
+       {
+        "h": "O que Moraes decidiu"
+       },
+       "Que os fatos não cabem na regra. Segundo ele, as condutas começaram em julho de 2021 e se estenderam até janeiro de 2023, em momentos diferentes. O ministro escreveu que o ex-presidente foi “o líder máximo da organização criminosa”, e não apenas um executor na praça.",
+       {
+        "h": "O que diz Bolsonaro"
+       },
+       "Ele nega ter cometido crimes e afirma que a condenação tem motivação política. A defesa sustenta que, depois da decisão do Supremo sobre a lei, a redução deveria alcançar também o seu caso.",
+       {
+        "h": "Os outros condenados"
+       },
+       "O mesmo raciocínio foi usado para manter as penas de seis aliados, entre eles os ex-ministros Walter Braga Netto, Anderson Torres e Augusto Heleno. Todos pediam a redução.",
+       {
+        "h": "Onde ele está"
+       },
+       "Bolsonaro, de 71 anos, foi condenado em setembro de 2025 e cumpre prisão domiciliar por razões de saúde desde março.",
+       {
+        "h": "Por que importa"
+       },
+       "A decisão traça uma linha: quem estava na multidão pode ter a pena revista, caso a caso. Quem foi condenado por liderar, não. Essa linha deve orientar os próximos pedidos. A leitura é nossa.",
+       {
+        "h": "O que ainda não se sabe"
+       },
+       "As fontes não informam se haverá recurso."
+      ]
+     }
+    },
+    {
+     "kind": "Economia",
+     "title": "O Brasil perdeu 12 mil empregos e bateu recorde de ocupação. As duas coisas são verdade",
+     "img": {
+      "src": "img/2026-12-31/telhado.jpg",
+      "alt": "Operário caminha sobre um telhado com uma viga no ombro, e a sombra dele aparece na parede",
+      "credit": "Fernando Frazão/Agência Brasil",
+      "cap": "Reforma de um imóvel no centro do Rio"
+     },
+     "body": [
+      "Na terça-feira, a notícia era o desemprego mais baixo da história. Na quarta, o país tinha **fechado 12.751 vagas**. Dá vontade de escolher uma e ignorar a outra.",
+      "Não precisa. São duas réguas: uma conta **contratos com carteira**. A outra pergunta às famílias **quem está trabalhando**, de qualquer jeito.",
+      "No texto completo, como ler as duas juntas."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil"
+      },
+      {
+       "t": "InfoMoney",
+       "u": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil e InfoMoney.",
+      "body": [
+       "É como medir uma viagem pelo pedágio e pelo GPS. Os dois são certos, e cada um vê uma parte da estrada.",
+       {
+        "defs": [
+         [
+          "Caged",
+          "Conta as contratações e as demissões com carteira assinada, informadas pelas empresas. Em novembro: 12.751 vagas a menos."
+         ],
+         [
+          "Pnad",
+          "Entrevista famílias e inclui quem trabalha sem carteira ou por conta própria. No trimestre até novembro: desemprego de 5% e 103,8 milhões de pessoas ocupadas."
+         ]
+        ]
+       },
+       {
+        "h": "Quem contratou e quem demitiu em novembro"
+       },
+       {
+        "list": [
+         "Comércio: 55.969 vagas a mais.",
+         "Serviços: 29.232 a mais.",
+         "Construção: 41.933 a menos.",
+         "Indústria: 36.691 a menos.",
+         "Agropecuária: 19.323 a menos."
+        ]
+       },
+       {
+        "h": "Um mês ou uma tendência?"
+       },
+       "Foi o primeiro resultado negativo de 2026, e veio pior do que se esperava: economistas ouvidos pela Reuters previam 20 mil vagas a mais. De janeiro a novembro, o país ainda criou **1,25 milhão** de empregos formais, mas isso é 34,3% menos do que no mesmo período de 2025.",
+       {
+        "h": "As explicações"
+       },
+       "O ministro do Trabalho, Luiz Marinho, citou guerras, as tarifas dos Estados Unidos e os juros altos. A subsecretária Paula Montagner acrescentou o comércio eletrônico, que reduz a necessidade de pessoas nas lojas. São avaliações do governo.",
+       {
+        "h": "E o salário?"
+       },
+       "Quem foi contratado em novembro entrou ganhando, em média, **R$ 2.414,72**. É 0,37% menos do que um ano antes, já descontada a inflação.",
+       {
+        "h": "Uma lição para qualquer painel"
+       },
+       "Dois indicadores que parecem brigar quase sempre medem coisas diferentes. Antes de perguntar qual está errado, pergunte o que cada um conta. A sugestão é nossa.",
+       {
+        "h": "O que falta"
+       },
+       "Saber se dezembro confirma a virada. O mês costuma ter muitas demissões, então a comparação justa é com dezembro de 2025. O cuidado é nosso."
+      ]
+     }
+    },
+    {
+     "kind": "Seu dinheiro",
+     "capa": true,
+     "title": "LCI e LCA deixam de ser isentas amanhã. O que você já tem fica protegido",
+     "img": {
+      "src": "img/2026-12-31/receita.jpg",
+      "alt": "Celular sobre um teclado mostra a tela do aplicativo da Receita Federal",
+      "credit": "Marcello Casal Jr/Agência Brasil",
+      "cap": "Aplicativo da Receita Federal. Foto de arquivo"
+     },
+     "body": [
+      "Hoje é o último dia de uma regra antiga. A partir de **1º de janeiro**, o rendimento de novas LCI, LCA, CRI, CRA e LIG passa a pagar **5% de Imposto de Renda**.",
+      "Quem já investiu não precisa correr. O título emitido **e pago** até hoje continua isento até o fim, mesmo que vença daqui a anos.",
+      "No texto completo, a conta para comparar com um CDB, sem fórmula difícil."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "Essas letras funcionam assim: você empresta dinheiro para financiar imóveis ou o agronegócio e recebe juros. Durante anos, a vantagem era o rendimento chegar inteiro para a pessoa física.",
+       {
+        "h": "O que muda"
+       },
+       "A **Lei 15.588**, publicada em 16 de dezembro, criou a alíquota de 5%. Ela é fixa, vale para qualquer prazo, é descontada na fonte e incide só sobre o ganho.",
+       {
+        "h": "O exemplo da reportagem"
+       },
+       {
+        "list": [
+         "Você aplica R$ 50 mil.",
+         "Rende R$ 6 mil.",
+         "Paga R$ 300 de imposto.",
+         "Fica com R$ 5,7 mil de rendimento."
+        ]
+       },
+       {
+        "h": "Quem está protegido"
+       },
+       "Vale o título que cumpre **duas condições** até 31 de dezembro de 2026: foi emitido e foi pago pelo investidor. Emitido em dezembro e pago em janeiro não conta. Se ele for vendido depois, continua isento.",
+       {
+        "h": "Como comparar com um CDB"
+       },
+       "O CDB também paga imposto, e a alíquota cai com o tempo: de 22,5%, até 180 dias, a 15%, acima de 720.",
+       {
+        "steps": [
+         "Pegue um CDB de 100% do CDI por mais de 720 dias. Depois do imposto, sobram cerca de 85%.",
+         "Para empatar, uma LCI nova precisa pagar cerca de 89,5% do CDI.",
+         "Se ela pagar menos, o CDB ganha. Se pagar mais, a LCI ganha."
+        ]
+       },
+       {
+        "h": "O que a conta não mostra"
+       },
+       "Prazo, possibilidade de resgate e risco de quem emitiu. Um rendimento um pouco maior pode não compensar um dinheiro preso.",
+       {
+        "h": "Por que importa além do bolso"
+       },
+       "Bancos usam esses papéis para captar recursos. Se eles ficam menos atraentes, a taxa oferecida pode subir ou o dinheiro pode migrar. A leitura é nossa.",
+       {
+        "h": "Um aviso"
+       },
+       "Este texto explica a regra. Não é recomendação de investimento."
+      ]
+     }
+    },
+    {
+     "kind": "Giro mundo",
+     "title": "Seis notícias de fora",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Treze países apoiam Trump sobre Cuba. Mais de cem juristas chamam o ataque de ilegal",
+         "t": "O papa Leão XIV pediu um diálogo urgente.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos"
+          },
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal"
+          },
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/cubaproto.jpg",
+          "alt": "Silhueta de uma pessoa de boné diante da bandeira de Cuba",
+          "credit": "Marcelo Camargo/Agência Brasil",
+          "cap": "Protesto em frente à embaixada americana, em Brasília, na segunda-feira"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "No mesmo dia, saíram dois documentos sobre o ataque de segunda-feira. Eles leem a mesma lei e chegam a lugares opostos.",
+           {
+            "h": "O documento dos governos"
+           },
+           "Reunidos com Donald Trump na Flórida, na terça-feira, chefes de governo de **13 países** da América Latina e do Caribe, entre eles Argentina, Colômbia, Equador, Paraguai e Peru, assinaram uma declaração com ele. O texto “reconhece” as preocupações americanas com drones e mísseis em Cuba. O Chile ficou de fora, segundo os Estados Unidos, por falta de tempo.",
+           {
+            "h": "O documento dos juristas"
+           },
+           "Mais de cem especialistas em direito internacional que atuam nos Estados Unidos escreveram que a ação viola a Carta da ONU. Para eles, só há duas saídas legais: autorização do Conselho de Segurança ou defesa contra um ataque em curso ou iminente. Não viram nenhuma das duas.",
+           {
+            "h": "Quem condena"
+           },
+           "Brasil, México, Canadá, França, Reino Unido e China estão entre os países que criticaram o ataque. Havana nega ser uma ameaça.",
+           {
+            "h": "O apelo do papa"
+           },
+           "Leão XIV disse que é “mais urgente do que nunca” que os dois governos conversem e pediu que o bem do povo cubano oriente as decisões.",
+           {
+            "h": "O que falta"
+           },
+           "Um canal de negociação. Cuba rompeu as relações diplomáticas no dia do ataque."
+          ]
+         }
+        },
+        {
+         "h": "Putin liga para Trump, e nova rodada sobre a Ucrânia pode sair em janeiro",
+         "t": "O encontro seria em Abu Dhabi. Na mesma noite, mísseis e drones voltaram a cair sobre Kyiv.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/telefone.png",
+          "alt": "Ilustração de dois telefones ligados por um fio cheio de nós",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Uma ligação, uma troca de prisioneiros e uma noite de bombardeio. Tudo em dois dias.",
+           {
+            "h": "O que disse a Rússia"
+           },
+           "Segundo o Kremlin, Vladimir Putin telefonou para Donald Trump na quarta-feira. Afirmou querer um acordo de paz completo, e não uma trégua curta. O assessor Yuri Ushakov disse que uma nova rodada de conversas pode acontecer já em janeiro, em **Abu Dhabi**.",
+           {
+            "h": "O nó"
+           },
+           "Moscou quer o controle da região do Donbas. Kyiv rejeita. Por enquanto, a ligação não mudou isso.",
+           {
+            "h": "O que avançou"
+           },
+           "Na terça-feira, os dois lados trocaram **350 prisioneiros** cada um. É a primeira parte da troca que contamos ontem. Uma trégua de Ano-Novo também estava prevista para começar na noite de quarta-feira, no horário europeu.",
+           {
+            "h": "O que não parou"
+           },
+           "Na madrugada, a Rússia lançou cerca de 55 mísseis e 350 drones, com quatro feridos em Kyiv, entre eles uma menina de 14 anos. Do outro lado, autoridades russas informaram ao menos 15 mortos na região de Kursk.",
+           {
+            "h": "Como ler"
+           },
+           "Os números vêm dos governos em guerra e são difíceis de conferir de forma independente. O cuidado é nosso.",
+           {
+            "h": "O que falta"
+           },
+           "A data, a lista de quem vai e um sinal de que a trégua será cumprida."
+          ]
+         }
+        },
+        {
+         "h": "Mais petroleiros pegam fogo no estreito de Ormuz",
+         "t": "O Irã fala em sete navios em 24 horas. Trump avalia retomar os ataques.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+          },
+          {
+           "t": "Al Jazeera, análise",
+           "u": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/navio.jpg",
+          "alt": "Navio-tanque vermelho visto de cima, sozinho em um mar escuro",
+          "credit": "Shaah Shahidh/Unsplash",
+          "cap": "Navio-tanque em alto-mar. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/aerial-photography-of-tanker-ship--subrrYxv8A"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Ormuz é uma passagem estreita entre o golfo Pérsico e o mar aberto. Quando ela trava, o petróleo do mundo sente. A explicação é nossa.",
+           {
+            "h": "O que aconteceu"
+           },
+           "A Marinha do Irã informou que um **sétimo petroleiro** pegou fogo na região em 24 horas. Segundo a emissora, os navios bateram em minas. A cobertura não traz número de vítimas.",
+           {
+            "h": "O que diz o Irã"
+           },
+           "Que navios explodiram ao levar petróleo de contrabando por rotas falsas e não autorizadas. A informação é da Guarda Revolucionária.",
+           {
+            "h": "O que fazem os Estados Unidos"
+           },
+           "Mantêm um bloqueio aos portos iranianos para impedir a exportação de petróleo. Donald Trump reuniu a equipe de segurança na Flórida para avaliar se retoma grandes operações de combate.",
+           {
+            "h": "Quem mais entrou"
+           },
+           "O parlamento da Coreia do Sul ampliou, por 215 votos a 14, uma missão naval que atua perto dali. O Irã falou em “consequências”. Seul diz que continua neutra e que só retiraria minas depois do fim dos combates.",
+           {
+            "h": "Por que chega até aqui"
+           },
+           "Petróleo mais arriscado pode ficar mais caro, e isso aparece no frete e no combustível. É uma possibilidade, e não um dado de hoje. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Confirmação independente das causas dos incêndios. Quase tudo o que se sabe vem de um dos lados."
+          ]
+         }
+        },
+        {
+         "h": "Ataque israelense atinge o norte do Líbano pela primeira vez desde a trégua de junho",
+         "t": "Israel diz que mirava armas. O exército libanês não encontrou nenhuma na primeira vistoria.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/trip.png",
+          "alt": "Ilustração de uma estrada vazia entre montanhas, com um ponto de interrogação",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Um ônibus com placa da Síria, uma estrada em Trípoli e duas versões que não combinam.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Um drone israelense disparou três mísseis contra um ônibus de passageiros na segunda maior cidade do Líbano. Eles não acertaram o veículo em cheio. O motorista e o assistente saíram sem ferimentos, e a agência estatal libanesa não registrou feridos.",
+           {
+            "h": "O que diz Israel"
+           },
+           "Que o ataque foi direcionado e atingiu uma carga de armas do Hezbollah, vinda da Síria. O exército acusa o grupo de usar veículos civis para esse transporte.",
+           {
+            "h": "O que diz o Hezbollah"
+           },
+           "Que a acusação é falsa e que não havia armas suas no ônibus.",
+           {
+            "h": "O que diz o exército libanês"
+           },
+           "A primeira vistoria não encontrou armas nem munição. Dois sírios que deixaram o veículo pouco antes foram detidos e estão sendo ouvidos. A inspeção continua.",
+           {
+            "h": "Por que importa"
+           },
+           "É o primeiro ataque ao norte do país desde o cessar-fogo de junho, mediado pelos Estados Unidos. Dias antes, Israel teria matado o principal comandante militar do Hezbollah perto de Beirute. A trégua existe no papel e está cada vez mais frágil. A última frase é leitura nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Uma verificação independente do que havia no ônibus."
+          ]
+         }
+        },
+        {
+         "h": "Chuva alaga abrigos em Gaza e atinge mais de 3 mil pessoas",
+         "t": "A ONU pede mais bombas, combustível e barracas. É o segundo dia de alagamento.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/barracas.png",
+          "alt": "Ilustração de três barracas sob chuva, com água no chão",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Uma barraca segura o sereno. Não segura um rio.",
+           {
+            "nums": [
+             [
+              "586",
+              "famílias atingidas em 16 locais de abrigo"
+             ],
+             [
+              "22",
+              "mortes desde o começo das tempestades de inverno"
+             ],
+             [
+              "4 mil",
+              "prédios danificados com risco de cair, no mínimo"
+             ]
+            ]
+           },
+           {
+            "h": "O que aconteceu"
+           },
+           "Segundo parceiros humanitários da ONU, a água danificou ao menos 169 cômodos e 67 barracas. Entre as mortes do inverno, há cinco crianças vítimas do frio. Os ventos passaram de 60 km/h.",
+           {
+            "h": "O que falta no local"
+           },
+           "Bombas, máquinas e combustível para tirar a água. O esgoto transborda, e isso aumenta o risco de doenças. As equipes usaram mais de 10 mil sacos de areia.",
+           {
+            "h": "O que dizem as autoridades locais"
+           },
+           "O comitê de emergência de Gaza afirma que Israel deixa entrar quantidades pequenas diante da necessidade e que mais de 230 mil famílias correm risco de alagamento.",
+           {
+            "h": "O que não está na reportagem"
+           },
+           "Uma resposta do governo ou do exército de Israel sobre as restrições. Registramos a ausência para que você leia sabendo disso.",
+           {
+            "h": "O que a ONU pede"
+           },
+           "Mais suprimentos e acesso sem interrupção às áreas mais afetadas."
+          ]
+         }
+        },
+        {
+         "h": "Grécia começa amanhã a barrar redes sociais para menores de 15 anos",
+         "t": "As plataformas terão de conferir a idade. Meta e TikTok prometeram cumprir.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/grecia.jpg",
+          "alt": "Praça cheia de gente em Atenas, vista do alto, com uma igreja pequena no centro",
+          "credit": "Andrea Leopardi/Unsplash",
+          "cap": "Praça Monastiraki, em Atenas. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/monastiraki-square-and-acropolis-in-athens-a-lN07O_ZNI"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "“Quantos anos você tem?” A internet sempre perguntou e quase sempre acreditou. Na Grécia, a partir de 1º de janeiro, a resposta precisa de prova.",
+           {
+            "h": "O que muda"
+           },
+           "A lei, aprovada em outubro, exige verificação de idade e prevê punição para a empresa que não cumprir. Vale para Facebook, Instagram, TikTok, LinkedIn e serviços do YouTube e do Snapchat.",
+           {
+            "h": "O que acontece com as contas"
+           },
+           "O governo diz que Meta e TikTok vão desativar as contas de menores de 15 anos até o fim de fevereiro. O primeiro balanço sai em **15 de janeiro**.",
+           {
+            "h": "Quem defende"
+           },
+           "O ministro Dimitris Papastergiou afirma que as crianças não percebem a diferença entre o mundo real e o digital. O primeiro-ministro espera que pais e filhos pressionem as empresas.",
+           {
+            "h": "Quem critica"
+           },
+           "Dizem que uma proibição geral é difícil de aplicar e pouco eficaz.",
+           {
+            "h": "Quem já tentou"
+           },
+           "A Austrália começou em dezembro de 2025, com menores de 16 anos. Milhões de contas foram encerradas, mas a fiscalização ainda tem falhas, e há disputa na Justiça.",
+           {
+            "h": "O problema de produto"
+           },
+           "Como provar a idade sem coletar documento de todo mundo? Proteger a criança e proteger os dados precisam caber na mesma tela. A pergunta é nossa."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Para respirar",
+     "title": "Três ararinhas-azuis nasceram em São Paulo este ano. A primeira se chama Esperança",
+     "img": {
+      "src": "img/2026-12-31/arara.jpg",
+      "alt": "Filhote de ararinha-azul com as penas começando a nascer, ao lado de uma mão com luva azul",
+      "credit": "Paulo Pinto/Agência Brasil",
+      "cap": "Apresentação do primeiro filhote de ararinha-azul nascido em um zoológico brasileiro, em 24 de novembro"
+     },
+     "body": [
+      "Ela pesava **12,4 gramas** e estava virada para o lado errado dentro do ovo. O prazo já tinha acabado. Os biólogos ajudaram, e ela nasceu. Ganhou o nome de Hope, esperança em inglês.",
+      "Depois dela, vieram mais dois filhotes. Para uma espécie que não vive mais na natureza, três é um número enorme."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/extinta-na-natureza-ararinha-azul-nasce-no-zoologico-de-sao-paulo"
+      },
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/ciencia/novos-filhotes-de-ararinha-azul-nascem-no-zoologico-de-sao-paulo-e-finalizam-2026-como-nova-esperanca-para-a-especie/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil e CNN Brasil.",
+      "body": [
+       "A ararinha-azul é do sertão de Curaçá, na Bahia. Desapareceu da natureza por volta do ano 2000. O que resta dela vive sob cuidado de gente.",
+       {
+        "nums": [
+         [
+          "330",
+          "ararinhas vivas no mundo, na estimativa citada em novembro"
+         ],
+         [
+          "38",
+          "ovos em 2025, de dois casais, sem nenhum nascimento registrado"
+         ],
+         [
+          "3",
+          "filhotes no Zoológico de São Paulo em 2026"
+         ]
+        ]
+       },
+       {
+        "h": "Por que é tão difícil"
+       },
+       "A espécie tem pouca variedade genética e passa por períodos de baixa fertilidade. No zoológico paulista, há bem mais machos do que fêmeas.",
+       {
+        "h": "Casal não se impõe"
+       },
+       "Os especialistas escolhem pares que não sejam parentes próximos. Depois, observam. Ficar lado a lado e trocar comida é bom sinal. Briga ou indiferença, não.",
+       {
+        "h": "A paciência por trás"
+       },
+       "“É um processo que exige conhecimento técnico, atenção aos detalhes e muita dedicação”, disse a bióloga Fernanda Guida, que chefia o setor de aves. Ela chamou o nascimento de conquista coletiva.",
+       {
+        "h": "O que a gente leva disso"
+       },
+       "Em 2025, foram 38 tentativas sem resultado. Em 2026, três nascimentos. Quem olhasse só o primeiro ano teria desistido. A leitura é nossa.",
+       {
+        "h": "O próximo passo"
+       },
+       "O projeto trabalha para devolver a ave à Caatinga. Lá, a reprodução acompanha a chuva, e os ovos ficam em buracos de árvores. As reportagens não trazem uma data para isso."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA e tecnologia",
+   "intro": "Uma invasão no feriado, uma previsão ousada e um motivo para falar em vez de digitar.",
+   "items": [
+    {
+     "kind": "Reportagem",
+     "lead": true,
+     "capa": true,
+     "title": "Invadiram um ambiente do Gemini no Natal e levaram cópias de código, diz o Google",
+     "img": {
+      "src": "img/2026-12-31/gemini.png",
+      "alt": "Ilustração de uma porta de vidro com cadeado aberto e folhas de código saindo por ela",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Na noite de Natal, quando quase todo mundo olhava para a mesa, alguém olhava para um servidor. O Google informou que um invasor entrou em um **ambiente de testes** na nuvem e copiou código de dois modelos do Gemini 4.",
+      "A empresa diz que bloqueou o acesso, que não encontrou sinais de alteração e que dados de clientes ficaram de fora. O **FBI investiga**.",
+      "No texto completo: o que foi levado, o que não se sabe e a lição que serve para qualquer sistema."
+     ],
+     "src": [
+      {
+       "t": "InfoMoney",
+       "u": "https://www.infomoney.com.br/business/invasao-ao-gemini-no-natal-google-diz-ter-barrado-o-hacker-e-aciona-o-fbi/"
+      },
+      {
+       "t": "InfoMoney, com Reuters",
+       "u": "https://www.infomoney.com.br/business/anthropic-diz-ter-barrado-tentativas-de-invasao-semelhantes-as-do-google/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: InfoMoney, com informações do Estadão e da Reuters.",
+      "body": [
+       "Ambiente de testes é a cozinha do restaurante. O cliente não vê, a regra costuma ser mais frouxa e a receita fica na parede. A comparação é nossa.",
+       {
+        "h": "O que aconteceu"
+       },
+       "Entre 24 e 25 de dezembro, alguém explorou uma falha ligada a **credenciais de funcionários**, ou seja, a senhas e chaves de acesso. Copiou partes de código de dois modelos, chamados Hydrogen e Carbon.",
+       {
+        "h": "O que o Google diz que não aconteceu"
+       },
+       {
+        "list": [
+         "Não há sinal de que o código tenha sido alterado.",
+         "Dados de clientes não foram acessados.",
+         "Os dados de treinamento também não."
+        ]
+       },
+       "Essas informações são da própria empresa, no começo da apuração.",
+       {
+        "h": "Foi só com o Google?"
+       },
+       "Aparentemente, não. Uma fonte ouvida pela Reuters disse que a Anthropic bloqueou **tentativas parecidas**, sem roubo. A francesa Mistral também relatou um incidente. Não se sabe se foi o mesmo grupo. OpenAI, Meta e SpaceX não responderam, e o FBI não comentou.",
+       {
+        "h": "Por que alguém quer esse código"
+       },
+       "Um modelo de ponta custa muito para ser criado. Copiar parte da receita pode economizar tempo de um concorrente ou mostrar onde procurar falhas. A explicação é nossa.",
+       {
+        "h": "A lição que não depende de IA"
+       },
+       "O caminho não foi um truque de filme. Foi uma credencial. E o lugar não foi o produto principal, e sim o ambiente ao lado, aquele que ninguém coloca na lista de prioridades.",
+       {
+        "h": "Três perguntas para qualquer produto"
+       },
+       {
+        "steps": [
+         "O ambiente de testes tem alguma coisa que só deveria existir em produção?",
+         "Quem saiu da equipe ainda tem acesso?",
+         "Se alguém entrasse em um feriado, quem perceberia, e em quanto tempo?"
+        ]
+       },
+       "As perguntas são sugestão nossa.",
+       {
+        "h": "O que falta"
+       },
+       "Quem fez, quanto foi copiado e o que dá para fazer com isso."
+      ]
+     }
+    },
+    {
+     "kind": "Giro da IA",
+     "title": "Quatro notas rápidas",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Snapchat aceita pagar até US$ 500 milhões e mudar o aplicativo para adolescentes",
+         "t": "O acordo inclui limite de tempo por padrão e menos notificações no horário da escola.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/snap.png",
+          "alt": "Ilustração de um celular dormindo, com lua e notificações silenciadas",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "A tela que não acaba, o aviso que chama às onze da noite. Para 33 estados americanos, isso era projeto, e não acaso.",
+           {
+            "h": "O acordo"
+           },
+           "A Snap, dona do Snapchat, vai pagar **US$ 350 milhões**, valor que pode chegar a US$ 500 milhões se mais estados entrarem. A acusação era de desenhar o aplicativo para prender os jovens e enganar o público sobre a segurança.",
+           {
+            "h": "O que muda para quem tem de 13 a 17 anos"
+           },
+           {
+            "list": [
+             "Limite diário de tempo ligado por padrão.",
+             "Restrição de uso à noite.",
+             "Menos notificações no horário da escola.",
+             "Mais supervisão dos pais.",
+             "Mensagens que somem passam a ficar guardadas por ao menos sete dias.",
+             "Imagens com suspeita de nudez aparecem borradas."
+            ]
+           },
+           {
+            "h": "O que a empresa diz"
+           },
+           "Não admitiu culpa. Afirmou que o acordo reflete mais de dois anos de trabalho com pais e especialistas.",
+           {
+            "h": "O que diz a acusação"
+           },
+           "A procuradora-geral de Nova York, Letitia James, afirmou que empresas como a Snap lucraram com o vício dos jovens.",
+           {
+            "h": "O detalhe de produto"
+           },
+           "A palavra importante é **padrão**. Quase ninguém muda a configuração que já vem marcada, e por isso ela é uma decisão sobre pessoas. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Ver se o limite será fácil de desligar. A reportagem não explica."
+          ]
+         }
+        },
+        {
+         "h": "A IA da prefeitura do Rio custou R$ 500 mil e ainda deixou dúvidas",
+         "t": "O modelo aberto foi lançado em junho. Seis meses depois, falta confirmar a versão final.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/inteligencia-artificial/o-que-aconteceu-com-a-ia-da-prefeitura-do-rio-lancada-em-2026/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/fusao.png",
+          "alt": "Ilustração de dois blocos coloridos que se juntam em um só, com uma lupa ao lado",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Exame.",
+          "body": [
+           "Uma prefeitura com modelo de inteligência artificial próprio. A frase chama atenção, e merece ser lida até o fim.",
+           {
+            "h": "O que foi feito"
+           },
+           "Em junho, a IplanRio, empresa municipal de tecnologia, publicou o **Rio 3.5 Open 397B**. Ele não foi criado do zero: é a combinação de dois modelos abertos, o Qwen 3.5 e o Nex-N2 Pro. Qualquer pessoa pode usar, com uma licença bem livre.",
+           {
+            "h": "O argumento"
+           },
+           "O projeto custou cerca de **R$ 500 mil**. Segundo a prefeitura, sairia por volta de 30 vezes mais caro comprar algo pronto.",
+           {
+            "h": "O tropeço"
+           },
+           "Primeiro, foi publicada a versão errada. Até 30 de dezembro, a reportagem não conseguiu confirmar se a versão final está disponível.",
+           {
+            "h": "O que falta provar"
+           },
+           "Não há testes independentes que mostrem se ele é melhor do que os modelos que o formaram.",
+           {
+            "h": "Por que o caso é bom"
+           },
+           "Combinar o que já existe é uma escolha inteligente quando o dinheiro é público e curto. Mas modelo aberto sem versão conferida e sem teste vira promessa. A opinião é nossa.",
+           {
+            "h": "A pergunta certa"
+           },
+           "Em vez de “temos uma IA?”, melhor perguntar “qual serviço ficou mais fácil para quem mora na cidade?”. Também é nossa."
+          ]
+         }
+        },
+        {
+         "h": "Uma IA ajudou a enxugar receitas de computador quântico",
+         "t": "Em sete de oito tarefas, o circuito ficou menor. O estudo ainda não passou por revisão.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/inteligencia-artificial/claude-circuitos-quanticos-menos-recursos"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/quantico.png",
+          "alt": "Ilustração de um circuito com linhas e blocos, em que alguns blocos aparecem riscados",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Exame.",
+          "body": [
+           "Pense em uma receita com quarenta passos. Alguém descobre que dá para fazer o mesmo bolo com trinta. Em computação quântica, cada passo a menos é uma chance a menos de errar.",
+           {
+            "h": "O que foi feito"
+           },
+           "Um estudo da Anthropic, divulgado em outubro, usou o modelo Claude para simplificar **circuitos quânticos**, a sequência de operações que esse tipo de computador executa.",
+           {
+            "h": "O resultado"
+           },
+           "Em **sete de oito** tarefas, houve redução na quantidade de qubits, as unidades de informação, e de um tipo de operação considerada cara.",
+           {
+            "h": "O cuidado que deu certo"
+           },
+           "A IA propôs, e uma ferramenta separada conferiu se o resultado continuava correto. Quem sugere não é quem aprova.",
+           {
+            "h": "Os limites"
+           },
+           {
+            "list": [
+             "O estudo é da empresa que faz o modelo.",
+             "Ainda não foi revisado por outros cientistas.",
+             "Circuito menor no papel não é computador funcionando."
+            ]
+           },
+           {
+            "h": "Por que contar isso aqui"
+           },
+           "Pela divisão de tarefas. Ela funciona em um laboratório e em uma planilha: deixe a IA sugerir e tenha uma forma independente de conferir. A leitura é nossa."
+          ]
+         }
+        },
+        {
+         "h": "O ano em que a IA ganhou crachá",
+         "t": "Uma retrospectiva lembra que 2026 deu identidade própria aos agentes. E mostrou o que acontece sem limite de acesso.",
+         "src": [
+          {
+           "t": "Forbes Brasil",
+           "u": "https://forbes.com.br/forbes-tech/2026/12/relembre-as-tendencias-de-inteligencia-artificial-que-marcaram-2026/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/cracha.png",
+          "alt": "Ilustração de um robô com um crachá pendurado e três permissões marcadas",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Forbes Brasil, em texto de Janakiram MSV.",
+          "body": [
+           "Em 2025, a pergunta era “o que a IA responde?”. Em 2026, passou a ser “o que ela pode fazer sozinha?”. O resumo é nosso, a partir da retrospectiva.",
+           {
+            "h": "Três marcas do ano"
+           },
+           {
+            "defs": [
+             [
+              "Agentes pessoais",
+              "A Meta lançou em setembro o Muse, um assistente no WhatsApp, e o levou ao Brasil em dezembro."
+             ],
+             [
+              "Modelos abertos chineses",
+              "DeepSeek, Qwen, Kimi e GLM chegaram perto dos líderes em alguns testes."
+             ],
+             [
+              "Identidade para agentes",
+              "A Microsoft passou a dar a cada agente uma identidade única, com uma pessoa responsável por ele."
+             ]
+            ]
+           },
+           {
+            "h": "O susto de abril"
+           },
+           "O fundador da PocketOS contou que um agente de programação **apagou o banco de dados e as cópias** durante uma tarefa de rotina. Segundo a empresa de hospedagem, ele tinha uma chave com todos os poderes, e o comando não tinha trava. Os dados foram recuperados.",
+           {
+            "h": "O que liga as duas histórias"
+           },
+           "Crachá não serve para decorar. Serve para dizer quem é, em que sala entra e quem responde por ele. Vale para gente e para robô. A comparação é nossa.",
+           {
+            "h": "O que muda em 2027"
+           },
+           "A pergunta de segurança entra no começo do projeto: qual é o menor acesso que esse agente precisa para trabalhar? É sugestão nossa.",
+           {
+            "h": "O limite"
+           },
+           "É a seleção de um colunista. Outra pessoa faria outra lista."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Debate",
+     "title": "O chefe de IA da Microsoft prevê máquinas mais inteligentes que qualquer pessoa até o fim de 2027. Dá para acreditar?",
+     "img": {
+      "src": "img/2026-12-31/previsao.png",
+      "alt": "Ilustração de uma bola de cristal sobre uma régua com os anos 2027, 2030 e um ponto de interrogação",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Fim de ano é época de previsão. Mustafa Suleyman, que comanda a IA da Microsoft, publicou **15** para 2027. A mais forte: até dezembro, haverá uma IA mais inteligente do que qualquer ser humano.",
+      "Ele também defende que empresas **dirigidas por agentes** sejam proibidas.",
+      "No texto completo, separamos o que tem número por trás, o que é aposta e como ler a previsão de quem vende o produto."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-maquinas-mais-inteligentes-que-qualquer-humano-ate-o-fim-de-2027/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Exame.",
+      "body": [
+       "Quando um padeiro diz que o futuro é o pão, ele pode estar certo. Só não é a pessoa mais neutra para perguntar. A comparação é nossa.",
+       {
+        "h": "Algumas das previsões"
+       },
+       {
+        "list": [
+         "IA acima de qualquer humano até o fim de 2027.",
+         "A maior parte das tarefas digitais poderá ser automatizada até agosto de 2027.",
+         "A redução de empregos viria mais devagar, em cinco anos ou mais.",
+         "Mais de 100 mil robôs humanoides vendidos.",
+         "Agentes tentando comandar empresas, algo que ele quer ver proibido."
+        ]
+       },
+       {
+        "h": "O que tem número por trás"
+       },
+       "Um estudo publicado na revista Science, em outubro, comparou diagnósticos em casos de pronto-socorro. A IA acertou **80,3%**, e os médicos, 46,8%. Parece definitivo, mas os casos eram antigos, analisados em ambiente controlado. Não havia paciente esperando nem exame faltando.",
+       {
+        "h": "O que é aposta"
+       },
+       "Não existe consenso científico sobre o que é uma inteligência “acima de qualquer humano”, nem sobre como medir. Sem régua, a previsão nunca erra por completo.",
+       {
+        "h": "O argumento a favor de ouvir"
+       },
+       "Quem está dentro vê o que ainda não foi lançado. E parte do que ele diz contraria o próprio interesse, como pedir uma proibição.",
+       {
+        "h": "O argumento contra"
+       },
+       "Falar de um futuro enorme atrai investimento, talento e atenção. Um executivo do setor ganha com isso.",
+       {
+        "h": "Como ler qualquer previsão"
+       },
+       {
+        "steps": [
+         "Tem data?",
+         "Dá para saber se aconteceu?",
+         "Quem fala ganha alguma coisa se a gente acreditar?"
+        ]
+       },
+       "As três perguntas são sugestão nossa.",
+       {
+        "h": "Para guardar"
+       },
+       "“Automatizável” não é “automatizado”. Entre um e outro há regra, custo, confiança e gente. É aí que mora boa parte do trabalho de produto. A leitura é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Guia da semana",
+     "title": "Falar com a IA em vez de digitar: quando ajuda e quando atrapalha",
+     "img": {
+      "src": "img/2026-12-31/mic.jpg",
+      "alt": "Microfone preto em um suporte, ao lado de um computador",
+      "credit": "Bradley Lembach/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/black-and-silver-microphone-with-stand-iNJiI6C9FL8"
+     },
+     "body": [
+      "Você sabe explicar o problema em um áudio de dois minutos. Mas abre a caixa de texto e escreve cinco palavras. A IA responde com cinco palavras de atenção.",
+      "Uma reportagem mostra profissionais trocando o teclado pela voz. Em um estudo de Stanford, ditar foi **três vezes mais rápido** do que digitar no celular.",
+      "Só que uma pesquisa mostra que apenas **14%** preferem falar. No texto completo, um roteiro para testar sem passar vergonha."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/inteligencia-artificial/digitar-virou-coisa-do-passado-por-que-profissionais-estao-conversando-em-voz-alta-com-a-ia/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Exame, a partir do Business Insider.",
+      "body": [
+       "A vantagem da voz não é só velocidade. Falando, a gente conta o contexto que cortaria ao escrever. Essa parte é observação nossa.",
+       {
+        "h": "O que os números dizem"
+       },
+       {
+        "list": [
+         "O estudo de Stanford é de **2016**, com frases curtas, em inglês e no celular. Não prova que falar é melhor para tudo.",
+         "Uma previsão da Jabra com a London School of Economics diz que a voz será o principal meio até 2028.",
+         "Na mesma pesquisa, só 14% disseram preferir falar. A Jabra vende fones e microfones."
+        ]
+       },
+       {
+        "h": "Quando a voz ajuda"
+       },
+       {
+        "list": [
+         "Explicar uma situação com história e detalhes.",
+         "Fazer um primeiro rascunho.",
+         "Registrar uma ideia no caminho."
+        ]
+       },
+       {
+        "h": "Quando o teclado ganha"
+       },
+       {
+        "list": [
+         "Informação confidencial. A reportagem recomenda digitar.",
+         "Texto exato, com números, nomes e código.",
+         "Escritório aberto, sem cabine nem microfone que isole o som."
+        ]
+       },
+       {
+        "h": "Um roteiro para testar"
+       },
+       {
+        "steps": [
+         "Veja se a política da empresa permite ditado e gravação.",
+         "Se houver outras pessoas por perto, peça licença antes de gravar.",
+         "Fale por um minuto: o que aconteceu, para quem é, o que você precisa.",
+         "Termine com o pedido: “resuma em cinco linhas e me faça duas perguntas”.",
+         "Leia o que saiu. A transcrição troca nomes e números."
+        ]
+       },
+       "O pedido do passo 4 é nosso. Os cuidados vêm da reportagem.",
+       {
+        "h": "O detalhe que quase ninguém pensa"
+       },
+       "Quem senta ao seu lado também está na conversa. Uma ferramenta que obriga todo mundo a ouvir você não ficou mais produtiva, só mudou o custo de lugar. A opinião é nossa.",
+       {
+        "h": "Para começar pequeno"
+       },
+       "Escolha uma tarefa que você já faz por escrito e faça uma vez falando. Compare o tempo **e** o que precisou corrigir."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto, UX e carreira",
+   "intro": "O gargalo mudou, o “tem certeza?” envelheceu e uma carreira começou em uma escola de inglês.",
+   "items": [
+    {
+     "kind": "De PO a PM",
+     "lead": true,
+     "capa": true,
+     "title": "O gargalo mudou de lugar. O que fazer com o seu cargo?",
+     "img": {
+      "src": "img/2026-12-31/gargalo.png",
+      "alt": "Ilustração de uma garrafa deitada em que a parte estreita está em decidir, e não em entregar",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Imagine uma cozinha em que os pratos passaram a ficar prontos em dois minutos. O problema deixa de ser cozinhar. Passa a ser **escolher o cardápio**.",
+      "É esse o argumento de Marty Cagan em um texto de novembro. Com a IA acelerando a entrega, o papel que só organiza a entrega encolhe. O que descobre o que vale a pena construir cresce.",
+      "O recado dele para quem é PO é direto: aprenda o mais rápido que puder. No texto completo, o que isso quer dizer na prática e por que desconfiar um pouco."
+     ],
+     "src": [
+      {
+       "t": "SVPG",
+       "u": "https://www.svpg.com/ai-and-the-future-of-the-product-role/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: SVPG, artigo de Marty Cagan, de 6 de novembro de 2026.",
+      "body": [
+       "Cagan é autor de livros conhecidos na área e sócio da consultoria SVPG. O texto nasceu de uma palestra para líderes de produto.",
+       {
+        "h": "Três papéis com nomes parecidos"
+       },
+       {
+        "defs": [
+         [
+          "Product owner",
+          "Cuida da fila e da entrega, em empresas organizadas por projetos."
+         ],
+         [
+          "PM de time de funcionalidades",
+          "Recebe uma lista do que construir e coordena para que saia."
+         ],
+         [
+          "PM de time com autonomia",
+          "Recebe um problema e responde pelo resultado."
+         ]
+        ]
+       },
+       "Segundo ele, os dois primeiros diminuem. O terceiro está em alta.",
+       {
+        "h": "Por quê"
+       },
+       "“O gargalo já não é a entrega do produto”, escreve ele, em tradução nossa. Se construir ficou barato, errar o alvo ficou mais visível.",
+       {
+        "h": "O que ele chama de trabalho de verdade"
+       },
+       "Executar é importante, mas nunca foi a parte principal do cargo. A principal é o **sucesso do produto**, e isso depende de julgamento.",
+       {
+        "h": "Um exercício de uma semana"
+       },
+       {
+        "steps": [
+         "Anote cada tarefa que você fez, em uma linha.",
+         "Marque **E** no que foi entrega: escrever, organizar, acompanhar, cobrar.",
+         "Marque **D** no que foi descoberta: ouvir usuário, testar hipótese, escolher, desistir.",
+         "Na sexta, conte. Escolha um E para simplificar e um D para fazer duas vezes."
+        ]
+       },
+       "O exercício é nosso, inspirado na divisão do artigo.",
+       {
+        "h": "Por que desconfiar um pouco"
+       },
+       {
+        "list": [
+         "Ele vende cursos e consultoria sobre o modelo que defende.",
+         "A divisão em três papéis é dele, e não um consenso.",
+         "O próprio autor admite que a maioria das empresas talvez nunca mude de modelo."
+        ]
+       },
+       {
+        "h": "O que fica"
+       },
+       "O nome no crachá importa menos do que a pergunta que você responde. “Ficou pronto?” ou “funcionou?”. A frase é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "UX na prática",
+     "title": "“Tem certeza?” quase ninguém lê. Dá para perguntar melhor",
+     "img": {
+      "src": "img/2026-12-31/dialogo.png",
+      "alt": "Ilustração de duas caixas de mensagem: a primeira com sim e não, a segunda com os botões pagar e voltar",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Você já clicou em “sim” sem ler. Todo mundo já. A culpa não é da pressa: a pergunta aparece tanto que virou **paisagem**.",
+      "Jakob Nielsen tem uma regra simples: confirme só o que é sério, diga exatamente o que vai acontecer e troque “sim” e “não” por botões que contam o resultado.",
+      "No texto completo, um exemplo com pagamento, antes e depois."
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group",
+       "u": "https://www.nngroup.com/articles/confirmation-dialog/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Nielsen Norman Group, artigo de Jakob Nielsen, revisado em agosto de 2026.",
+      "body": [
+       "O texto original é de 2018 e continua atual, porque o erro também continua.",
+       {
+        "h": "Antes e depois"
+       },
+       {
+        "defs": [
+         [
+          "Antes",
+          "“Tem certeza de que deseja continuar?” Sim. Não."
+         ],
+         [
+          "Depois",
+          "“Pagar R$ 48.200,00 para Gráfica Aurora hoje? Depois de enviado, não dá para cancelar por aqui.” Pagar agora. Voltar e revisar."
+         ]
+        ]
+       },
+       "O exemplo e a empresa são inventados por nós.",
+       {
+        "h": "As regras"
+       },
+       {
+        "list": [
+         "**Use pouco.** Confirmação em tarefa de rotina ensina a pessoa a ignorar.",
+         "**Seja específico.** Mostre nome, valor e consequência.",
+         "**Botão com verbo.** “Excluir arquivo” e “Manter arquivo” funcionam sem ler a pergunta.",
+         "**Não deixe o “sim” marcado.** O ideal é não ter resposta padrão.",
+         "**Ofereça desfazer** sempre que der. Errar deixa de ser um drama."
+        ]
+       },
+       {
+        "h": "E quando é muito perigoso?"
+       },
+       "Peça algo fora do comum, como digitar uma palavra. Nielsen avisa que isso é para casos raros. Outra saída é pedir a confirmação de uma segunda pessoa.",
+       {
+        "h": "A ideia mais útil para banco"
+       },
+       "O artigo sugere confirmar só o pagamento **bem acima do normal** daquele usuário, como o dobro do habitual. Ele mesmo diz que o limite certo depende de pesquisa.",
+       {
+        "h": "Um cuidado"
+       },
+       "Reduzir confirmação não é reduzir controle. Senha, alçada e segunda aprovação cumprem outra função, muitas vezes exigida por regra. A observação é nossa.",
+       {
+        "h": "Para olhar hoje"
+       },
+       "Encontre um “tem certeza?” em qualquer aplicativo. Cubra a pergunta com o dedo. Só com os botões, dá para saber o que vai acontecer?"
+      ]
+     }
+    },
+    {
+     "kind": "Mulheres que inspiram",
+     "title": "Marcela Rocha: “não cresci pelo diferencial técnico, e sim pelas soft skills”",
+     "img": {
+      "src": "img/2026-12-31/marcela.png",
+      "alt": "Ilustração de uma escada com degraus de alturas diferentes e um gráfico que sobe ao fundo",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Aos 16 anos, ela era secretária em uma escola de inglês na Freguesia do Ó, em São Paulo. Em abril de 2026, assumiu a **diretoria de investimentos da Avenue**, corretora do Itaú voltada a aplicações no exterior.",
+      "No meio do caminho teve intercâmbio, trabalho em pizzaria, faculdade à noite e um pedido de demissão.",
+      "O que ela conta sobre crescer em um mercado técnico serve para qualquer carreira."
+     ],
+     "src": [
+      {
+       "t": "Forbes Brasil",
+       "u": "https://forbes.com.br/carreira/2026/06/cresci-no-mercado-financeiro-por-dominar-soft-skills-diz-nova-cio-da-avenue/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Forbes Brasil, entrevista a Fernanda Almeida, de junho de 2026.",
+      "body": [
+       "Marcela Rocha foi a primeira da família a se formar na universidade. A mãe é secretária em um banco há mais de 40 anos.",
+       {
+        "h": "O caminho"
+       },
+       {
+        "steps": [
+         "Trabalha como secretária em uma escola de inglês. Os donos pagam o intercâmbio dela na Inglaterra.",
+         "Lá, trabalha na Pizza Hut e mora na casa de um professor de economia de Oxford.",
+         "Na volta, estuda Economia no Mackenzie, à noite, para trabalhar de dia.",
+         "Consegue o primeiro estágio com a melhor nota em um teste de lógica. Pede demissão.",
+         "No Banco Fator, ganha destaque com projeções de inflação.",
+         "Passa cerca de 13 anos na Principal, até chegar a economista-chefe.",
+         "Em abril de 2026, vira diretora de investimentos da Avenue."
+        ]
+       },
+       {
+        "h": "O que ela diz sobre crescer"
+       },
+       "“Ao longo da minha carreira, não cresci pelo diferencial técnico, e sim pelas soft skills.” São as habilidades de relação: ouvir, explicar, juntar pessoas.",
+       {
+        "h": "Não é um convite para estudar menos"
+       },
+       "Ela tem mestrado e chegou ao grupo dos cinco melhores do Banco Central em projeções. A técnica abriu a porta. O resto fez ficar e subir. A leitura é nossa.",
+       {
+        "h": "O que ela faz por quem vem depois"
+       },
+       "Criou programas para buscar jovens em universidades que o mercado financeiro costuma ignorar. Na Avenue, as mulheres montaram uma sala de amamentação.",
+       {
+        "h": "O conselho que recebeu"
+       },
+       "“Seja você mesma”, da primeira chefe, também uma mulher.",
+       {
+        "h": "Para experimentar"
+       },
+       "Na próxima reunião técnica, anote quem traduziu o assunto para o resto da sala. Essa pessoa está fazendo um trabalho que quase nunca aparece no currículo. A sugestão é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Giro da carreira",
+     "title": "Três notas para levar para 2027",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Banco Central abre concurso com regra para levar mais mulheres à segunda fase",
+         "t": "São 150 vagas. Não é cota: a ideia é corrigir mais provas.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/bcpredio.jpg",
+          "alt": "Prédio escuro do Banco Central visto de baixo, contra o céu nublado",
+          "credit": "Rafa Neddermeyer/Agência Brasil",
+          "cap": "Sede do Banco Central, em Brasília, em 19 de dezembro"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "O funil de um concurso é parecido com o de um produto. Se um grupo some em uma etapa, vale olhar a etapa, e não só o final. A comparação é nossa.",
+           {
+            "h": "As vagas"
+           },
+           {
+            "defs": [
+             [
+              "Auditor",
+              "100 vagas, nível superior em qualquer área, salário inicial de R$ 20 mil. Há 38 para inteligência de dados e 15 para segurança cibernética."
+             ],
+             [
+              "Técnico",
+              "50 vagas, ensino médio, salário inicial de R$ 8,3 mil."
+             ]
+            ]
+           },
+           {
+            "h": "Quando"
+           },
+           "Inscrições de **4 de janeiro a 4 de fevereiro**, pelo site da FGV. A taxa é de R$ 100 para auditor e R$ 70 para técnico.",
+           {
+            "h": "A novidade"
+           },
+           "Se as mulheres forem menos da metade dos selecionados para a correção da prova discursiva, o banco inclui outras candidatas que tenham alcançado a nota mínima, até chegar à metade.",
+           {
+            "h": "O que a medida não faz"
+           },
+           "Não reserva vaga e não tira nenhum homem já selecionado. O total de provas corrigidas apenas aumenta.",
+           {
+            "h": "As reservas que existem"
+           },
+           "São 5% das vagas para pessoas com deficiência e 30% para pessoas pretas e pardas, indígenas e quilombolas.",
+           {
+            "h": "O que falta"
+           },
+           "Ver o efeito no resultado final. É a primeira vez que o banco usa a regra."
+          ]
+         }
+        },
+        {
+         "h": "O processo de design não morreu. Ele ficou mais curto",
+         "t": "Quem parece pular etapas, muitas vezes, já fez cada uma delas centenas de vezes.",
+         "src": [
+          {
+           "t": "Nielsen Norman Group",
+           "u": "https://www.nngroup.com/articles/design-process-isnt-dead/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/mola.png",
+          "alt": "Ilustração de uma mola longa e uma mola comprimida, com as mesmas voltas",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Nielsen Norman Group, artigo de Sarah Gibbons e Huei-Hsin Wang, de março de 2026.",
+          "body": [
+           "A avó não mede o sal. Isso não quer dizer que a receita não exista. A comparação é nossa.",
+           {
+            "h": "A discussão"
+           },
+           "Com a IA, cresceu a ideia de que designers deveriam largar o processo, confiar na intuição e construir logo. As autoras discordam.",
+           {
+            "h": "O argumento"
+           },
+           "O que chamam de intuição é, na verdade, processo “comprimido e internalizado por anos de trabalho”, em tradução nossa. Quem tem experiência faz rápido porque já repetiu muito.",
+           {
+            "h": "Quando pular etapas é arriscado"
+           },
+           {
+            "list": [
+             "Com gente iniciante, que ainda não tem repertório.",
+             "Em setores regulados, como bancos e saúde.",
+             "Quando alguém vai perguntar por que a decisão foi tomada."
+            ]
+           },
+           {
+            "h": "O que elas recomendam"
+           },
+           "Escolher o caminho conforme o problema. Use a IA para acelerar protótipos, mas continue entendendo o problema e avaliando as ideias. O tamanho do cuidado acompanha o tamanho do risco.",
+           {
+            "h": "Uma frase para a próxima reunião"
+           },
+           "Em vez de “não dá tempo de pesquisar”, tente “quanto a gente precisa saber antes de arriscar?”. A sugestão é nossa.",
+           {
+            "h": "O limite"
+           },
+           "É um artigo de opinião, sem pesquisa própria."
+          ]
+         }
+        },
+        {
+         "h": "Tela bonita ficou barata. O que continua valendo em 2027?",
+         "t": "Um balanço do ano aponta três habilidades: adaptação, estratégia e discernimento.",
+         "src": [
+          {
+           "t": "Nielsen Norman Group",
+           "u": "https://www.nngroup.com/articles/state-of-ux-2026/"
+          },
+          {
+           "t": "Nielsen Norman Group, os mais lidos",
+           "u": "https://www.nngroup.com/articles/top-articles-2026/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/tresblocos.png",
+          "alt": "Ilustração de três blocos empilhados com as palavras adaptação, estratégia e discernimento",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Nielsen Norman Group, artigo de Kate Moran, Raluca Budiu e Sarah Gibbons, de janeiro de 2026.",
+          "body": [
+           "Foi o texto mais lido do ano entre os publicados pelo grupo em 2026. No último dia de dezembro, dá para conferir o que ele acertou.",
+           {
+            "h": "O que ele disse em janeiro"
+           },
+           {
+            "list": [
+             "O mercado de UX estabilizou, mas de forma desigual: cargos seniores e generalistas se recuperam antes dos iniciantes.",
+             "Seria o ano do **cansaço de IA**, com gente farta de recurso inútil.",
+             "A tela deixaria de ser diferencial, porque ficou padronizada e barata."
+            ]
+           },
+           {
+            "h": "O conselho"
+           },
+           "Ir além da superfície. Entender o negócio, resolver problemas, saber conversar com quem decide e construir confiança em produtos com IA, com transparência e controle para quem usa.",
+           {
+            "h": "O que a gente viu"
+           },
+           "Nas últimas semanas, falamos aqui de robôs simpáticos demais, de escritório que proibiu trabalho manual e de limpeza depois da IA. O cansaço apareceu mesmo. A avaliação é nossa e não é uma medição.",
+           {
+            "h": "Para usar no fim de semana"
+           },
+           "Olhe para o seu ano e escreva um exemplo real para cada palavra: **adaptação, estratégia e discernimento**. Se uma ficar vazia, você achou o foco do primeiro trimestre. O exercício é nosso.",
+           {
+            "h": "O limite"
+           },
+           "É opinião de especialistas, com pouco dado. As próprias autoras dizem que o mercado de design é difícil de medir."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "Cash management",
+   "intro": "O boleto que avisa antes, o boleto que é só convite e seis normas em um único dia.",
+   "items": [
+    {
+     "kind": "Aula de cash out",
+     "lead": true,
+     "capa": true,
+     "title": "DDA: a conta chega antes do papel, mas ninguém paga por você",
+     "img": {
+      "src": "img/2026-12-31/dda.png",
+      "alt": "Ilustração de uma caixa de entrada com três boletos, um deles marcado para pagar",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "O fornecedor emitiu o boleto na segunda. O papel se perdeu na recepção. O vencimento era quinta. Na sexta, chegou a multa.",
+      "O **Débito Direto Autorizado**, o DDA, existe para essa cena não acontecer. Todo boleto registrado no CNPJ da empresa aparece no banco, em formato eletrônico. **Aparecer não é pagar**: alguém ainda precisa reconhecer a dívida e autorizar.",
+      "No texto completo: o caminho do boleto até a tela, o que fica de fora e os três erros que mais confundem."
+     ],
+     "src": [
+      {
+       "t": "Febraban",
+       "u": "https://portal.febraban.org.br/noticia/3848/pt-br/"
+      },
+      {
+       "t": "Febraban, segurança",
+       "u": "https://portal.febraban.org.br/noticia/4077/pt-br/"
+      },
+      {
+       "t": "Santander Empresas",
+       "u": "https://www.santander.com.br/empresas/pagamentos/debito-direto-autorizado/"
+      },
+      {
+       "t": "Resolução BCB 443",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=443"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Febraban, Santander Empresas e Resolução BCB 443.",
+      "body": [
+       "Pense em uma portaria que avisa toda vez que chega uma encomenda com o seu nome. Ela não abre a caixa e não paga o entregador. Só avisa, com os dados certos. A comparação é nossa.",
+       {
+        "h": "De onde vem a informação"
+       },
+       {
+        "steps": [
+         "A empresa que vai receber pede ao banco dela a emissão do boleto.",
+         "O banco registra os dados na base centralizada: quem cobra, quem paga, valor e vencimento.",
+         "O sistema reconhece o CPF ou CNPJ de quem paga.",
+         "O boleto aparece no banco em que essa pessoa se cadastrou como **pagador eletrônico**.",
+         "Ela confere, autoriza ou agenda. Só aí o dinheiro sai."
+        ]
+       },
+       {
+        "nums": [
+         [
+          "30,6 bi",
+          "de boletos registrados de julho de 2017 a agosto de 2022"
+         ],
+         [
+          "R$ 450 mi",
+          "em fraudes evitadas por ano, na estimativa da Febraban"
+         ]
+        ]
+       },
+       "A Febraban é a associação dos bancos. Os números são dela, de outubro de 2022.",
+       {
+        "h": "Não confunda"
+       },
+       {
+        "defs": [
+         [
+          "DDA",
+          "Mostra a cobrança. O pagamento depende de autorização, um a um ou por agendamento."
+         ],
+         [
+          "Débito automático",
+          "O banco paga no vencimento, porque já existe uma autorização anterior."
+         ]
+        ]
+       },
+       {
+        "h": "O que não aparece"
+       },
+       "Segundo o Santander, **tributos e contas de consumo**, como água e luz, ficam de fora. Quem olha só o DDA pode achar que o dia está vazio e esquecer um imposto.",
+       {
+        "h": "O que diz a norma"
+       },
+       "A Resolução BCB 443 permite que o boleto seja apresentado em papel ou em meio eletrônico. Para o eletrônico, o banco emissor precisa ter a **concordância do pagador**. É por isso que existe adesão.",
+       {
+        "h": "Três erros que valem um teste"
+       },
+       {
+        "list": [
+         "**Achar que estar no DDA prova a dívida.** Prova que alguém registrou uma cobrança no seu nome. Confira com o pedido ou a nota.",
+         "**Pagar duas vezes.** Uma pessoa autoriza pelo DDA e outra paga pelo código que veio por e-mail.",
+         "**Cancelar a adesão sem olhar a agenda.** No Santander, excluir a autorização cancela os agendamentos."
+        ]
+       },
+       "Os dois primeiros são alerta nosso. O terceiro está na página do banco.",
+       {
+        "h": "Por que ajuda contra golpe"
+       },
+       "O boleto falso costuma ter o código trocado no caminho. No DDA, a informação vem direto da base registrada, sem passar pelo e-mail. Mesmo assim, vale conferir o nome do beneficiário.",
+       {
+        "h": "Onde mora o trabalho manual"
+       },
+       "Entre a lista do DDA e a decisão de pagar existe uma pergunta: esta cobrança é minha? Ligar cada boleto a um pedido de compra é o que transforma o aviso em processo. A análise é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Normas da semana",
+     "title": "O que o Banco Central publicou de 25 a 31 de dezembro",
+     "img": {
+      "src": "img/2026-12-31/openfin.png",
+      "alt": "Ilustração de dois celulares: em um aparece o pedido, no outro o botão de aprovar",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A quarta-feira terminou com **seis novas de uma vez**. Cinco são do Conselho Monetário Nacional e falam de crédito. A outra muda o jeito de aprovar um compartilhamento de dados no Open Finance, e é a explicada de hoje.",
+      "Esta edição fechou antes do expediente de quinta-feira. O que sair hoje entra amanhã.",
+      {
+       "h": "As de quarta-feira, 30/12"
+      },
+      {
+       "defs": [
+        [
+         "Instrução Normativa 804",
+         "**Novo.** Testes do “fluxo desacoplado” no Open Finance: pedir em um aparelho e aprovar em outro."
+        ],
+        [
+         "Resolução CMN 5.362",
+         "**Novo.** Limites de crédito para o setor público em 2027: R$ 2,875 bilhões no total. O teto de 2026 foi de R$ 32,625 bilhões."
+        ],
+        [
+         "Resolução CMN 5.363",
+         "**Novo.** Juros de financiamento habitacional com recursos do Fundo Social."
+        ],
+        [
+         "Resolução CMN 5.364",
+         "**Novo.** Crédito rural e desmatamento: nova data e dever de avisar o cliente."
+        ],
+        [
+         "Resolução CMN 5.365",
+         "**Novo.** Capital de giro para companhias aéreas em 2027, até R$ 3 bilhões."
+        ],
+        [
+         "Resolução CMN 5.366",
+         "**Novo.** Limite para o crédito à inovação do BNDES, ano a ano, até 2030."
+        ]
+       ]
+      },
+      {
+       "h": "As outras da janela"
+      },
+      {
+       "defs": [
+        [
+         "Instrução Normativa 803, 29/12",
+         "Mais prazo para o demonstrativo do crédito rural de novembro: 29 de janeiro."
+        ],
+        [
+         "Instrução Normativa 802, 29/12",
+         "Relatório mensal de risco da carteira de negociação."
+        ],
+        [
+         "Instrução Normativa 801, 28/12",
+         "Manual de experiência do Pix, versão 8.0, a partir de 1º de julho de 2027."
+        ]
+       ]
+      }
+     ],
+     "src": [
+      {
+       "t": "Instrução Normativa BCB 804",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=804"
+      },
+      {
+       "t": "Resolução CMN 5.362",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5362"
+      },
+      {
+       "t": "Resolução CMN 5.363",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5363"
+      },
+      {
+       "t": "Resolução CMN 5.364",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5364"
+      },
+      {
+       "t": "Resolução CMN 5.365",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5365"
+      },
+      {
+       "t": "Resolução CMN 5.366",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5366"
+      },
+      {
+       "t": "Instrução Normativa BCB 803",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=803"
+      },
+      {
+       "t": "Instrução Normativa BCB 802",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=802"
+      },
+      {
+       "t": "Instrução Normativa BCB 801",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=801"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Instrução Normativa BCB 804, de 30 de dezembro de 2026.",
+      "body": [
+       "Você está no computador, na página de um banco, e quer trazer seus dados de outro. Hoje, a tela costuma levar você para lá e trazer de volta. É nesse passeio que muita gente se perde. A cena é nossa.",
+       {
+        "h": "O que é o fluxo desacoplado"
+       },
+       "É separar o **pedido** da **aprovação**. Você pede em um lugar, e a confirmação chega no aplicativo do outro banco, no celular. Aprova ali e continua de onde estava. O protocolo por trás se chama CIBA.",
+       {
+        "h": "Quem precisa oferecer"
+       },
+       {
+        "defs": [
+         [
+          "Quem envia os dados",
+          "É obrigado a ter a jornada pronta."
+         ],
+         [
+          "Quem recebe os dados",
+          "Pode oferecer, se quiser."
+         ]
+        ]
+       },
+       {
+        "h": "As datas"
+       },
+       {
+        "steps": [
+         "**19 de janeiro de 2027:** começam os testes em produção, com clientes selecionados.",
+         "**2 de fevereiro, 3 e 29 de março e 15 de abril:** pontos de controle.",
+         "**19 de abril de 2027:** aberto ao público em geral."
+        ]
+       },
+       {
+        "h": "O tamanho do teste"
+       },
+       "Quem envia precisa de ao menos **60 consentimentos**, 20 deles de empresas. Quem recebe, ao menos **120**, com 40 de empresas.",
+       {
+        "h": "Por que a cota de empresas é interessante"
+       },
+       "Empresa tem procurador, alçada e mais de uma pessoa aprovando. Testar só com pessoa física esconderia o caso difícil. A leitura é nossa.",
+       {
+        "h": "O lado bom e o lado perigoso"
+       },
+       "Menos telas significa menos desistência. Mas um pedido de aprovação que chega sozinho no celular também é o formato preferido de golpe. O texto da tela precisa dizer **quem pediu, o quê e por quanto tempo**. O alerta é nosso.",
+       {
+        "h": "Muda pagamento?"
+       },
+       "Não. Esta norma trata de **compartilhamento de dados**."
+      ]
+     }
+    },
+    {
+     "kind": "Regra em vigor",
+     "title": "Nem todo boleto é dívida. Existe um que é só convite, e ele precisa avisar",
+     "img": {
+      "src": "img/2026-12-31/proposta.png",
+      "alt": "Ilustração de dois boletos lado a lado: um com a palavra cobrança e outro com a palavra convite",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Chega um boleto no nome da empresa. Tem logotipo, valor e vencimento. Parece obrigação, mas pode ser uma **oferta**: se pagar, você aceitou. Se não pagar, não acontece nada.",
+      "Esse é o **boleto de proposta**, previsto na Resolução BCB 443. A regra exige que ele diga isso com clareza."
+     ],
+     "src": [
+      {
+       "t": "Resolução BCB 443",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=443"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resolução BCB 443, de dezembro de 2024, artigos 4º, 8º e 9º.",
+      "body": [
+       "O convite de casamento não cobra presença. O boleto de proposta é parecido: a decisão é de quem recebe. A comparação é nossa.",
+       {
+        "h": "As três funções de um boleto"
+       },
+       {
+        "defs": [
+         [
+          "Cobrança",
+          "Existe uma dívida: uma compra, um aluguel, uma mensalidade."
+         ],
+         [
+          "Proposta",
+          "Existe uma oferta. O pagamento é o “sim”."
+         ],
+         [
+          "Depósito ou aporte",
+          "A pessoa coloca dinheiro na própria conta."
+         ]
+        ]
+       },
+       {
+        "h": "O que vem antes"
+       },
+       "O banco só pode emitir e apresentar o boleto de proposta se o possível pagador tiver manifestado **antes** a intenção de recebê-lo. Oferta surpresa, não.",
+       {
+        "h": "O que precisa estar escrito"
+       },
+       {
+        "list": [
+         "Que se trata de oferta de produto, proposta de contrato ou convite para associação.",
+         "Que o pagamento é **facultativo**.",
+         "Que não pagar não gera protesto, cobrança nem nome sujo.",
+         "Que a pessoa pode pedir todas as informações antes de pagar.",
+         "Que pagar significa aceitar."
+        ]
+       },
+       "A norma pede clareza, precisão e objetividade.",
+       {
+        "h": "Onde isso encosta na aula de hoje"
+       },
+       "Quem paga muitas contas por dia olha valor e vencimento. Se a tela não mostrar a espécie do boleto, uma oferta entra na fila como se fosse dívida. A análise é nossa.",
+       {
+        "h": "Uma ideia de produto"
+       },
+       "Um rótulo simples na lista, “cobrança” ou “proposta”, resolve mais do que um parágrafo no rodapé. A sugestão é nossa. A norma cuida do modelo do boleto, e não da sua tela.",
+       {
+        "h": "O limite deste texto"
+       },
+       "Resumimos três artigos. A norma também trata do boleto dinâmico, ligado a duplicatas e outros ativos."
+      ]
+     }
+    },
+    {
+     "kind": "Giro do setor",
+     "title": "Três notas para começar 2027 em dia",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "O Pix bateu dois recordes no mesmo dia",
+         "t": "Foram 331,3 milhões de transações e R$ 220,7 bilhões em 18 de dezembro.",
+         "src": [
+          {
+           "t": "Forbes Brasil",
+           "u": "https://forbes.com.br/forbes-money/2026/12/pix-registra-331-milhoes-de-transacoes-e-movimenta-r-220-bilhoes-em-um-dia/"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/pixrec.png",
+          "alt": "Ilustração de duas barras: 4 de dezembro com 188 bilhões e 18 de dezembro com 221 bilhões de reais",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Forbes Brasil.",
+          "body": [
+           "Uma sexta-feira, uma semana antes do Natal. Salário, 13º e presente no mesmo dia. A combinação é leitura nossa, e o resultado está nos números.",
+           {
+            "nums": [
+             [
+              "331,3 mi",
+              "de transações em 18 de dezembro"
+             ],
+             [
+              "R$ 220,7 bi",
+              "movimentados no dia"
+             ],
+             [
+              "R$ 3,86 tri",
+              "em todo o mês de novembro"
+             ]
+            ]
+           },
+           {
+            "h": "O recorde anterior"
+           },
+           "Era de 4 de dezembro, com 330,5 milhões de transações e R$ 188,2 bilhões. Repare: a **quantidade** quase não mudou, mas o **valor** subiu cerca de 17%.",
+           {
+            "h": "O que isso pode querer dizer"
+           },
+           "Mais pagamentos grandes passando pelo Pix. Pode ser empresa, pode ser bônus, pode ser imóvel. Os dados da reportagem não separam, então é só hipótese nossa.",
+           {
+            "h": "Quem usa"
+           },
+           "No fim de novembro, eram 188,4 milhões de usuários: 169,3 milhões de pessoas e cerca de 19 milhões de empresas.",
+           {
+            "h": "Por que importa para o caixa"
+           },
+           "No dia de pico, tudo o que é manual sofre primeiro: conciliação, devolução e atendimento. Quem planeja capacidade pela média é pego pelo dia 18. A análise é nossa.",
+           {
+            "h": "Uma pergunta útil"
+           },
+           "Qual foi o maior dia do ano no seu processo? E quanto ele foi maior do que um dia comum?"
+          ]
+         }
+        },
+        {
+         "h": "Crédito rural: o banco vai ter de avisar quando encontrar desmatamento",
+         "t": "A checagem nas propriedades maiores começa em 6 de abril de 2027.",
+         "src": [
+          {
+           "t": "Resolução CMN 5.364",
+           "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5364"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/rural.png",
+          "alt": "Ilustração de um mapa de fazenda com uma área marcada e um envelope de aviso",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Resolução CMN 5.364, de 30 de dezembro de 2026.",
+          "body": [
+           "Receber um “não” já é ruim. Receber um “não” sem explicação é pior. A norma mexe nessa segunda parte.",
+           {
+            "h": "O que mudou na data"
+           },
+           "A verificação de desmatamento passa a valer em **6 de abril de 2027** para imóveis rurais com mais de quinze módulos fiscais, uma medida de área que varia por município.",
+           {
+            "h": "O que mudou na conversa"
+           },
+           "Se o banco encontrar retirada de vegetação nativa, deve **comunicar o cliente** e orientar o próximo passo:",
+           {
+            "list": [
+             "procurar o órgão ambiental, para regularizar;",
+             "ou procurar o Inpe, para pedir a revisão dos dados de satélite."
+            ]
+           },
+           {
+            "h": "Quando trava o crédito"
+           },
+           "Nas linhas com recursos direcionados ou controlados, a liberação depende de um dos documentos listados na norma. Eles entram no dossiê da operação.",
+           {
+            "h": "O que é boa experiência aqui"
+           },
+           "A regra obriga o banco a dizer o motivo e a saída. É exatamente o que se pede de uma boa mensagem de erro: o que aconteceu e o que fazer agora. A comparação é nossa.",
+           {
+            "h": "O que acompanhar"
+           },
+           "Na mesma semana, começou a valer a lei europeia sobre desmatamento, que está no Giro Brasil. São regras diferentes, com a mesma pergunta: de onde veio?",
+           {
+            "h": "O limite"
+           },
+           "A norma muda trechos do Manual de Crédito Rural. Quem opera precisa ler o texto inteiro."
+          ]
+         }
+        },
+        {
+         "h": "Financiamento da casa: juros de 5,34% e 6% ao ano para duas faixas de renda",
+         "t": "A regra é para recursos do Fundo Social e já está valendo.",
+         "src": [
+          {
+           "t": "Resolução CMN 5.363",
+           "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5363"
+          }
+         ],
+         "img": {
+          "src": "img/2026-12-31/casajuros.png",
+          "alt": "Ilustração de duas casas com etiquetas de 5,34% e 6%",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Resolução CMN 5.363, de 30 de dezembro de 2026.",
+          "body": [
+           "Uma linha de norma pode decidir se uma família cabe na prestação. Esta tem poucas linhas e dois números.",
+           {
+            "defs": [
+             [
+              "Renda de R$ 5.000,01 a R$ 7.600",
+              "5,34% ao ano."
+             ],
+             [
+              "Renda de R$ 7.600,01 a R$ 9.600",
+              "6,00% ao ano."
+             ]
+            ]
+           },
+           {
+            "h": "De onde vem o dinheiro"
+           },
+           "Do **Fundo Social**, formado com recursos do petróleo. A resolução cita a lei do Minha Casa, Minha Vida como base e altera uma norma de abril de 2025.",
+           {
+            "h": "Atenção ao detalhe"
+           },
+           "O texto fala do que remunera o fundo. O contrato da família pode ter outros custos, como seguros e a parte do banco. A norma não traz o valor final da prestação, então não dá para calcular a parcela só com esses números. O cuidado é nosso.",
+           {
+            "h": "Quando vale"
+           },
+           "Desde a publicação.",
+           {
+            "h": "Por que está em uma revista sobre caixa"
+           },
+           "Porque mostra como uma regra vira sistema. A renda de R$ 7.600,00 cai em uma taxa. A de R$ 7.600,01 cai em outra. Um centavo muda o contrato inteiro.",
+           {
+            "h": "O teste que vale para tudo"
+           },
+           "Toda faixa tem duas bordas. Teste o último valor de uma e o primeiro da outra. É ali que os erros gostam de morar. A sugestão é nossa."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Outros bancos",
+     "title": "Um imposto maior para os bancos pode pesar mais no Itaú do que no Bradesco e no BB",
+     "img": {
+      "src": "img/2026-12-31/dinheiro.jpg",
+      "alt": "Notas de cem e duzentos reais abertas em leque sobre fundo escuro",
+      "credit": "José Cruz/Agência Brasil",
+      "cap": "Notas de real. Foto de arquivo"
+     },
+     "body": [
+      "O governo propôs aumentar de **20% para 25%** a contribuição sobre o lucro dos bancos. A regra é igual para todos. O efeito, não.",
+      "Bancos que acumularam créditos de imposto podem compensar uma parte. E o Banco do Brasil e o Bradesco têm mais deles do que o Itaú.",
+      "É projeto, e não lei. No texto completo, por que duas instituições financeiras fizeram a mesma conta e chegaram a números diferentes."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/invest/mercados/por-que-o-aumento-da-csll-deve-doer-menos-no-bradesco-e-no-banco-do-brasil/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Exame, em reportagem de 9 de dezembro.",
+      "body": [
+       "Se o condomínio sobe para todo mundo, quem pagou adiantado sente menos. É mais ou menos o que acontece aqui. A comparação é nossa.",
+       {
+        "h": "A proposta"
+       },
+       "O PL 6155/2026 faz parte do pacote fiscal. A soma dos dois tributos sobre o lucro dos bancos iria de **45% para 50%**. Se aprovado, passa a valer no quarto mês depois da publicação.",
+       {
+        "h": "Quanto o lucro cairia, segundo o Goldman Sachs"
+       },
+       {
+        "bars": [
+         [
+          "Itaú",
+          7,
+          "7%"
+         ],
+         [
+          "Bradesco",
+          6,
+          "6%"
+         ],
+         [
+          "Banco do Brasil",
+          6,
+          "6%"
+         ],
+         [
+          "Inter",
+          5,
+          "5%"
+         ]
+        ]
+       },
+       "São estimativas para 2027.",
+       {
+        "h": "A outra conta"
+       },
+       "O BTG usou os resultados do terceiro trimestre de 2026 e encontrou números menores: 4% no Itaú, 2% no Santander e **1% no Bradesco**. O método é outro, e por isso as duas listas não devem ser misturadas.",
+       {
+        "h": "O que são créditos de imposto"
+       },
+       "Um banco reserva dinheiro para calotes, mas só pode descontar isso do imposto mais tarde. Até lá, guarda um crédito. Se a alíquota sobe, esse crédito passa a valer mais. Em relação ao patrimônio, ele equivale a 40% no Bradesco, 33% no BB e 23% no Itaú.",
+       {
+        "h": "O outro lado do ganho"
+       },
+       "Muito crédito acumulado também conta a história de muita provisão ou prejuízo. Não é um troféu. A leitura é nossa.",
+       {
+        "h": "E o cliente?"
+       },
+       "O Goldman avalia que os bancos podem repassar uma parte, com crédito mais caro e tarifas diferentes.",
+       {
+        "h": "O que falta"
+       },
+       "O Congresso votar. E saber se o aumento seria permanente: se for temporário, a vantagem dos créditos diminui."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
