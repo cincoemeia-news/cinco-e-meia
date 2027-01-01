@@ -1,0 +1,2373 @@
+{
+ "date": "2027-01-01",
+ "n": 10,
+ "lead": "Um palco que caiu antes da festa, uma resposta certa que ninguém entende e dez segundos que valem um ano.",
+ "sections": [
+  {
+   "id": "mundo",
+   "name": "Brasil e mundo",
+   "intro": "O Sul conta os estragos, as regras mudam de ano e uma corredora melhora sem sair do terceiro lugar.",
+   "items": [
+    {
+     "kind": "Giro Brasil",
+     "title": "Seis notícias do país para abrir o ano",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Streaming terá de reservar espaço para filmes e séries do Brasil",
+         "t": "A lei foi sancionada. A cota chega a 10% do catálogo, aos poucos.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/streaming.png",
+          "alt": "Ilustração de uma tela com dez cartazes, e um deles colorido",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Você abre o aplicativo, passa vinte minutos escolhendo e acaba vendo o de sempre. Uma lei nova quer mudar um pouco o que aparece nessa vitrine.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Na terça-feira, o presidente Lula sancionou a lei do **vídeo sob demanda**. Ela vale para serviços como Netflix, Prime Video e Disney+, para plataformas de vídeo como YouTube e TikTok e para a TV pela internet.",
+           {
+            "h": "As duas obrigações"
+           },
+           {
+            "defs": [
+             [
+              "Catálogo",
+              "Pelo menos 10% de obras brasileiras, metade delas de produtoras independentes. Começa em 2%, um ano depois de a lei entrar em vigor, e sobe 1,6 ponto por ano."
+             ],
+             [
+              "Contribuição",
+              "Até 3% do faturamento no país para streaming e TV pela internet. Até 0,8% para plataformas de compartilhamento de vídeo."
+             ]
+            ]
+           },
+           "A cota vale para os serviços de vídeo sob demanda. Empresas que faturam menos de R$ 4,8 milhões ficam livres da contribuição.",
+           {
+            "h": "O desconto"
+           },
+           "Quem investir direto em obras brasileiras pode abater até 60% do que deve.",
+           {
+            "h": "O que foi vetado"
+           },
+           "Lula retirou, entre outros pontos, a dispensa da cota para plataformas com menos de 200 mil usuários.",
+           {
+            "h": "Uma pergunta de produto"
+           },
+           "Estar no catálogo é uma coisa. Aparecer na primeira tela é outra. A reportagem fala em percentual do catálogo, e não em destaque. A observação é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "O credenciamento das empresas na Ancine, a agência do cinema, tem prazo de 180 dias. A matéria não traz a reação das plataformas."
+          ]
+         }
+        },
+        {
+         "h": "Lula quer um posto internacional para Marina Silva",
+         "t": "Ela não continua no Ministério do Meio Ambiente, que fica com Jorge Viana.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional"
+          },
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/marina.jpg",
+          "alt": "Marina Silva, de óculos e colar vermelho, sentada diante de um painel colorido",
+          "credit": "Rafa Neddermeyer/Agência Brasil",
+          "cap": "Marina Silva em Campo Grande, em março de 2026"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Ontem contamos que Marina Silva tinha ficado fora da lista de ministros. Faltava saber o que viria depois. Agora há uma intenção, ainda sem cargo.",
+           {
+            "h": "O que o presidente disse"
+           },
+           "Em transmissão ao vivo na quarta-feira, Lula afirmou que ela é “uma das pessoas mais respeitadas no mundo na questão ambiental”. Disse que procura algo “em nível internacional” para que ela represente o Brasil.",
+           {
+            "h": "Por que ela saiu"
+           },
+           "Segundo o presidente, ele a convidou em todos os seus governos, mas desta vez achou que ela está cansada do cargo. É a versão dele. A reportagem não traz a dela.",
+           {
+            "h": "O que houve antes"
+           },
+           "Apoiadores do próprio governo fizeram campanha nas redes para que ela ficasse. O escolhido foi **Jorge Viana**, engenheiro florestal, ex-governador e ex-senador pelo Acre, o mesmo estado de Marina.",
+           {
+            "h": "Uma ideia na mesa"
+           },
+           "Lula disse que vai chamá-la para falar da **Autoridade Climática Nacional**, órgão que ela defende há tempos. “Vamos ver o que é possível fazer”, afirmou.",
+           {
+            "h": "Por que importa"
+           },
+           "Marina é um rosto conhecido do Brasil nas conversas sobre clima. Um posto fora do ministério pode manter essa voz ou diminuir o peso dela. Depende do que for criado. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "O nome do cargo, a data e, principalmente, a resposta dela. A posse do novo governo é na terça-feira, 5 de janeiro."
+          ]
+         }
+        },
+        {
+         "h": "Desconto de imposto na gasolina vai até 31 de janeiro, mas encolhe",
+         "t": "O abatimento passa de R$ 0,89 para R$ 0,79 por litro.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/posto.jpg",
+          "alt": "Mão segura o bico da bomba no tanque de um carro",
+          "credit": "Tomaz Silva/Agência Brasil",
+          "cap": "Abastecimento no Rio. Foto de arquivo"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Quem volta da praia no domingo vai olhar o preço no posto. Uma parte dele depende de um desconto que foi renovado, só que menor.",
+           {
+            "h": "O que mudou"
+           },
+           "O governo prorrogou até **31 de janeiro** o alívio nos tributos federais sobre a gasolina. Ele cai de R$ 0,89 para **R$ 0,79** por litro.",
+           {
+            "h": "Por que o preço na bomba não segue essa conta"
+           },
+           "O desconto vale para a **gasolina A**, a que sai da refinaria. A do posto é uma mistura com etanol e ainda inclui frete, margem e imposto estadual. Os dez centavos não chegam necessariamente inteiros à bomba. A explicação é nossa.",
+           {
+            "h": "E os outros combustíveis"
+           },
+           {
+            "defs": [
+             [
+              "Etanol hidratado",
+              "Continua com PIS e Cofins zerados."
+             ],
+             [
+              "Diesel",
+              "O subsídio de R$ 2,12 por litro foi renovado por 30 dias, a partir de 27 de dezembro."
+             ]
+            ]
+           },
+           {
+            "h": "Quanto custa"
+           },
+           "O governo estima impacto de **R$ 1,78 bilhão**, contra R$ 2 bilhões antes.",
+           {
+            "h": "Os dois lados"
+           },
+           "Para o governo, tirar o desconto de uma vez poderia pressionar os preços, porque o risco no fornecimento de petróleo continua. Do outro lado, está o dinheiro que deixa de entrar nas contas públicas em um ano de aperto. Este segundo ponto é nosso.",
+           {
+            "h": "O que falta"
+           },
+           "Saber o que acontece em fevereiro. A redução pode ser o começo de uma retirada gradual, mas o governo não anunciou isso."
+          ]
+         }
+        },
+        {
+         "h": "Moraes reduz a pena de cinco oficiais da PM do DF pelo 8 de janeiro",
+         "t": "Cai de 16 para 14 anos, com base na Lei da Dosimetria.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/dosimetria.png",
+          "alt": "Ilustração de uma balança com duas pilhas de blocos, uma de dezesseis e outra de catorze",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Ontem, a manchete foi um “não”: a pena de Jair Bolsonaro continuou igual. No mesmo dia, a mesma lei produziu um “sim” para outros condenados.",
+           {
+            "h": "O que aconteceu"
+           },
+           "O ministro Alexandre de Moraes, do Supremo, reduziu de **16 para 14 anos** a pena de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal. Eles foram condenados no processo da trama golpista, ligado aos ataques de 8 de janeiro de 2023, e estão presos.",
+           {
+            "h": "Por que agora"
+           },
+           "A Lei da Dosimetria mudou a forma de calcular penas quando os crimes estão ligados entre si. Em vez de somar todas, o juiz pode combinar parte delas. Aqui, o ministro entendeu que dois crimes aconteceram “no mesmo contexto”, como a lei exige.",
+           {
+            "h": "Por que para uns e não para outros"
+           },
+           "Na decisão sobre Bolsonaro, o ministro afirmou que a regra não alcança quem liderou uma organização criminosa. O ex-presidente nega ter cometido crimes. Cada pedido é analisado separadamente.",
+           {
+            "h": "Por que vale acompanhar"
+           },
+           "Os dois resultados, lado a lado, mostram que a lei não é um desconto automático. Ela muda a conta, e alguém ainda precisa dizer se o caso cabe nela. A leitura é nossa.",
+           {
+            "h": "O que não muda"
+           },
+           "A condenação continua. O que diminui é o tempo de pena.",
+           {
+            "h": "O que falta"
+           },
+           "Não sabemos quantos pedidos parecidos ainda esperam resposta, nem se alguém vai recorrer desta decisão."
+          ]
+         }
+        },
+        {
+         "h": "Sol e vento demais também dão trabalho: a rede elétrica ganha um freio",
+         "t": "O mecanismo reduz a geração em casos extremos. Os planos saem até 15 de janeiro.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/eolica.jpg",
+          "alt": "Torres de energia eólica em uma praia, com o mar à frente",
+          "credit": "Fernando Frazão/Agência Brasil",
+          "cap": "Parque eólico em Macau, no Rio Grande do Norte, em novembro"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Faltar luz a gente entende. Mas sobrar? Sobrar também derruba o sistema, e o Brasil está se preparando para isso.",
+           {
+            "nums": [
+             [
+              "56 GW",
+              "de geração pequena, como a dos telhados, em 2026"
+             ],
+             [
+              "73 GW",
+              "é a previsão para 2031"
+             ],
+             [
+              "15",
+              "distribuidoras na primeira leva do plano"
+             ]
+            ]
+           },
+           {
+            "h": "O problema"
+           },
+           "A energia da rede precisa ser usada no instante em que é produzida. Em um feriado de sol, com fábricas paradas, a produção pode passar do consumo. Isso mexe na **frequência**, o ritmo em que todo o sistema bate junto.",
+           {
+            "h": "O freio"
+           },
+           "O Operador Nacional do Sistema Elétrico, o ONS, vai implantar um esquema automático que corta parte da geração em situações excepcionais. As distribuidoras entregam os planos até **15 de janeiro**, e a conclusão está prevista para 31 de março.",
+           {
+            "h": "O que diz o operador"
+           },
+           "O diretor-geral, Marcio Rea, chama o mecanismo de “proteção adicional”, para casos raros.",
+           {
+            "h": "A outra ponta"
+           },
+           "O ONS recebeu 159 pedidos de conexão de **data centers**, que somam 18 GW. Eles podem ajudar a usar a energia que sobra. Também exigem muito da rede.",
+           {
+            "h": "Por que importa"
+           },
+           "Cada busca e cada conversa com uma IA termina em uma tomada. Ver quem produz e quem consome ajuda a entender essa disputa. A ligação é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A matéria não diz quem paga quando a geração é cortada, nem ouve os donos dos painéis solares."
+          ]
+         }
+        },
+        {
+         "h": "Benefício social sem biometria: o prazo foi até 30 de junho",
+         "t": "Vale para quem pede ou renova Bolsa Família, BPC, seguro-desemprego e outros.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/biometria.jpg",
+          "alt": "Dedo sobre um leitor de digitais iluminado de verde",
+          "credit": "Marcello Casal Jr./Agência Brasil",
+          "cap": "Coleta de digital. Foto de arquivo"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Tem gente cujo dedo não registra mais: a digital se gastou no trabalho. Tem gente que mora a horas de um posto. Para elas, seis meses fazem diferença. A cena é nossa.",
+           {
+            "h": "O que mudou"
+           },
+           "O governo ampliou até **30 de junho de 2027** a dispensa do cadastro biométrico para conceder, manter ou renovar benefícios sociais e previdenciários.",
+           {
+            "h": "Quem entra"
+           },
+           {
+            "list": [
+             "Famílias do Bolsa Família.",
+             "Quem já recebe o BPC.",
+             "Quem pedir salário-maternidade ou paternidade, pensão por morte, benefício por incapacidade ou seguro-desemprego.",
+             "Quem recebe o afastamento previsto na Lei Maria da Penha."
+            ]
+           },
+           {
+            "h": "Os próximos passos"
+           },
+           {
+            "steps": [
+             "**Até 30 de junho de 2027:** dá para registrar a biometria com calma.",
+             "**Até 30 de junho de 2028:** valem também as digitais da CNH, da Justiça Eleitoral e da Polícia Federal, se colhidas dentro do primeiro prazo.",
+             "**A partir de 1º de julho de 2028:** só a da Carteira de Identidade Nacional."
+            ]
+           },
+           "A primeira via dessa carteira é gratuita. Continuam dispensadas as pessoas com mais de 80 anos, as que não conseguem se deslocar e outros casos previstos.",
+           {
+            "h": "Os dois lados"
+           },
+           "A biometria dificulta fraude. Também pode deixar de fora quem mais precisa, se vier antes da estrutura. O adiamento tenta equilibrar. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Saber quantas pessoas ainda não têm registro. O número não está na reportagem."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Manchete",
+     "lead": true,
+     "capa": true,
+     "title": "Temporal deixa dois mortos no Rio Grande do Sul, e Porto Alegre decreta emergência",
+     "img": {
+      "src": "img/2027-01-01/vendaval.png",
+      "alt": "Ilustração de uma árvore caída sobre um fio de luz, com casas de janelas apagadas ao fundo",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "O palco do Réveillon caiu antes da festa. Na quarta-feira, ventos de mais de **100 quilômetros por hora** atravessaram Porto Alegre, derrubaram centenas de árvores e deixaram bairros sem luz e sem água.",
+      "No estado, duas pessoas morreram e 16 ficaram feridas. Na manhã de ontem, cerca de **500 mil imóveis** ainda estavam sem energia.",
+      "No texto completo, o que o decreto permite, o que se sabe do conserto e a previsão para os próximos dias."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz"
+      },
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/chuvas-no-rs-deixam-cerca-de-meio-milhao-de-imoveis-sem-energia-2-morreram-e-festa-de-reveillon-foi-cancela-em-porto-alegre/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil e CNN Brasil.",
+      "body": [
+       "Os temporais começaram na segunda-feira e pioraram na quarta. Os números abaixo são da Defesa Civil e das distribuidoras, e ainda podem mudar.",
+       {
+        "nums": [
+         [
+          "2",
+          "mortos, em Cachoeira do Sul e na região de Erechim"
+         ],
+         [
+          "178",
+          "ocorrências em 165 municípios desde segunda-feira"
+         ],
+         [
+          "2,9 mil",
+          "casas destruídas, danificadas, sem telhado ou alagadas"
+         ]
+        ]
+       },
+       {
+        "h": "O que aconteceu com as vítimas"
+       },
+       "Uma árvore caiu sobre um carro na estrada entre Erechim e Gaurama. Em Cachoeira do Sul, desabou a cobertura de um galpão.",
+       {
+        "h": "A situação na capital"
+       },
+       "A prefeitura fala em mais de **500 árvores** tombadas. Sem energia, 25 estações de água e esgoto pararam, e hospitais e postos suspenderam atendimentos. O prefeito Sebastião Melo disse que vários lares entrariam o ano “sem água e sem luz”. A festa da virada passou para domingo, dia 3, segundo a CNN Brasil.",
+       {
+        "h": "Para que serve o decreto"
+       },
+       "Ele permite convocar voluntários, arrecadar doações e contratar sem licitação o que for necessário para responder ao desastre. Esses contratos precisam terminar em até 180 dias.",
+       {
+        "h": "E a luz?"
+       },
+       "Na manhã de quinta-feira, 457.659 clientes estavam sem energia nas duas distribuidoras do estado, a CEEE Equatorial e a RGE. Na véspera, segundo o governador Eduardo Leite, tinha sido mais de 1 milhão. Na capital, a empresa falava em cerca de 10% da cidade. Não há data prometida para o fim do conserto.",
+       {
+        "h": "A previsão"
+       },
+       "O Instituto Nacional de Meteorologia espera de **100 a 200 milímetros** de chuva no estado até 4 de janeiro. No noroeste, pode chegar a 250.",
+       {
+        "h": "Por que importa"
+       },
+       "A cidade ainda carrega a memória da enchente de 2024. Água, hospital e celular dependem da mesma tomada, e uma falha puxa a outra. A leitura é nossa.",
+       {
+        "h": "O que falta"
+       },
+       "O balanço de hoje. As nossas fontes vão até a tarde de ontem."
+      ]
+     }
+    },
+    {
+     "kind": "Economia",
+     "title": "O que muda hoje, e o que ficou para março",
+     "img": {
+      "src": "img/2027-01-01/mudancas.png",
+      "alt": "Ilustração de um calendário dividido em duas folhas, janeiro e março, com marcas diferentes",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Todo 1º de janeiro vem com uma leva de regras novas. Neste, a maior delas **se atrasou**: a cobrança dos impostos da reforma tributária só começa em 1º de março.",
+      "Outras não esperaram. A licença-paternidade cresce, a aposentadoria muda de idade e o microempreendedor pode faturar mais.",
+      "No texto completo, uma lista para consultar quando alguém perguntar."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/brasil/novos-impostos-aposentadoria-e-mei-as-mudancas-que-entram-em-vigor-em-2027/"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Exame e Agência Brasil.",
+      "body": [
+       "Guarde esta lista. Ela deve resolver metade das dúvidas do almoço de hoje.",
+       {
+        "h": "Vale a partir de hoje"
+       },
+       {
+        "defs": [
+         [
+          "Licença-paternidade",
+          "Passa de 5 para **10 dias**. A lei prevê 15 em 2028 e 20 em 2029, este último com condições."
+         ],
+         [
+          "Aposentadoria",
+          "Na regra de transição por idade mínima, são 60 anos para mulheres e 65 para homens, além do tempo de contribuição."
+         ],
+         [
+          "MEI",
+          "O teto de faturamento sobe de R$ 81 mil para **R$ 110 mil** por ano. Em 2028, vai a R$ 140 mil."
+         ]
+        ]
+       },
+       {
+        "h": "Ficou para 1º de março"
+       },
+       "A cobrança da CBS e do IBS, os tributos que vão substituir PIS, Cofins, ICMS e ISS. O **Imposto Seletivo**, sobre produtos que fazem mal à saúde ou ao ambiente, também passou para março.",
+       {
+        "h": "Por que atrasou"
+       },
+       "Empresas disseram que os sistemas não estavam prontos. O governo aceitou negociar, e o ministro Dias Toffoli, do Supremo, homologou o acordo em 21 de dezembro. O adiamento é descrito como único e improrrogável. O plenário ainda precisa analisar a decisão.",
+       {
+        "h": "E até lá?"
+       },
+       "Continuam os impostos antigos. As empresas já precisam **mostrar** os novos na nota, com a alíquota real, de 10,4% para a CBS e 0,1% para o IBS. Até 28 de fevereiro, quem errar não será punido.",
+       {
+        "h": "Quanto custa adiar"
+       },
+       "Entre R$ 8,8 bilhões e R$ 11,3 bilhões aos cofres federais em 2027, segundo a Advocacia-Geral da União.",
+       {
+        "h": "Os dois lados"
+       },
+       "Para as empresas, dois meses evitam erro em massa. Para o governo, são dois meses de receita a menos. Quem já tinha se preparado pagou por uma pressa que não veio. Esta última parte é nossa.",
+       {
+        "h": "Um cuidado"
+       },
+       "Regras de aposentadoria mudam com a história de cada pessoa. Antes de decidir, use o simulador do Meu INSS. A sugestão é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Seu dinheiro",
+     "title": "Dívida do MEI some sozinha a partir de hoje. Desconfie de quem cobrar para ajudar",
+     "img": {
+      "src": "img/2027-01-01/mei.jpg",
+      "alt": "Loja cheia de enfeites de Natal, com uma cliente ao fundo",
+      "credit": "Rovena Rosa/Agência Brasil",
+      "cap": "Comércio na região da 25 de Março, em São Paulo, em dezembro de 2025"
+     },
+     "body": [
+      "Você conhece alguém com MEI atrasado. Pode ser a manicure, o moço do bolo ou a prima que faz convite. Vale mandar esta notícia.",
+      "A partir de hoje, as dívidas de Previdência do MEI vencidas até **13 de outubro de 2026** começam a ser canceladas. Ninguém precisa pedir, e **nada é cobrado**.",
+      "Há uma condição que muita gente pode esquecer. Ela está no texto completo."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "Em 26 de dezembro, contamos que o perdão viria. Agora ele começa, e dá para dizer como conferir.",
+       {
+        "nums": [
+         [
+          "4 milhões",
+          "de pessoas podem ser beneficiadas"
+         ],
+         [
+          "R$ 12,57 bi",
+          "é o total dessas dívidas"
+         ],
+         [
+          "86%",
+          "já eram consideradas difíceis ou impossíveis de receber"
+         ]
+        ]
+       },
+       {
+        "h": "Como conferir"
+       },
+       {
+        "steps": [
+         "Espere até **10 de janeiro**. Os extratos levam alguns dias para mudar.",
+         "Entre em regularize.pgfn.gov.br, digitando o endereço.",
+         "Abra o detalhe da dívida e procure o código de receita **1573**. É ele que indica a contribuição perdoada."
+        ]
+       },
+       "Dívidas que ainda não foram para a Dívida Ativa ficam com a Receita Federal.",
+       {
+        "h": "A condição"
+       },
+       "Quem continua com o MEI ativo precisa pagar em dia as guias de **janeiro a junho de 2027**. Elas vencem de 20 de fevereiro a 20 de julho. Se faltar, o perdão pode ser cancelado.",
+       {
+        "h": "Outros dois pontos"
+       },
+       {
+        "list": [
+         "Quem discute a dívida na Justiça precisa desistir da ação.",
+         "O que já foi pago não volta."
+        ]
+       },
+       {
+        "h": "O golpe que pode vir junto"
+       },
+       "A Procuradoria da Fazenda avisa que não cobra taxa nem exige intermediário. Mensagem com link, boleto de “liberação” ou pedido de dados bancários é sinal de fraude.",
+       {
+        "h": "Os dois lados"
+       },
+       "O governo diz que o perdão ajuda a voltar ao crédito e a manter negócios formais. Quem pagou tudo em dia pode perguntar o que ganha com isso. É uma dúvida justa, e a matéria não responde. A observação é nossa.",
+       {
+        "h": "O que também muda"
+       },
+       "O MEI passa a poder contratar até **dois empregados**, em vez de um."
+      ]
+     }
+    },
+    {
+     "kind": "Giro mundo",
+     "title": "Cinco notícias de fora",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Rússia e Ucrânia começam o ano em trégua de 48 horas",
+         "t": "Ela vai até pouco depois da meia-noite de amanhã. Os dois lados já se acusam.",
+         "src": [
+          {
+           "t": "CBS News",
+           "u": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+          },
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/kiev.jpg",
+          "alt": "Praça central de Kiev vista de cima, com o monumento da Independência",
+          "credit": "Glib Albovsky/Unsplash",
+          "cap": "Kiev, na Ucrânia. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-view-of-a-city-with-a-statue-in-the-middle-sbPI02mZqxs"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: CBS News e Al Jazeera.",
+          "body": [
+           "“Que festa pode existir agora?”, perguntou Liubov Murzina, moradora de Kiev, à CBS. Um ataque tinha quebrado as janelas do apartamento dela. A tradução é nossa.",
+           {
+            "h": "O que foi combinado"
+           },
+           "Uma trégua de **48 horas**, que começou na quinta-feira e termina pouco depois da meia-noite de 2 de janeiro, no horário local. Outra, de dois dias, está marcada para perto de 7 de janeiro, o Natal ortodoxo russo.",
+           {
+            "h": "O que aconteceu antes"
+           },
+           "Na quarta-feira, ataques russos deixaram sem luz sete dos dez distritos de Kiev. Do lado russo, o governador de Kursk afirmou que um drone ucraniano matou ao menos 18 pessoas na cidade de Lgov. A CBS não conseguiu confirmar esse número.",
+           {
+            "h": "O que diz cada lado"
+           },
+           "A Rússia promete respeitar a pausa e responder a violações. O comando militar ucraniano pediu que ninguém ignore os alertas aéreos nestes dias. Segundo a Al Jazeera, os dois já trocam acusações de descumprimento.",
+           {
+            "h": "Uma boa notícia"
+           },
+           "Prisioneiros dos dois países voltaram para casa em uma troca de dois dias, feita pela fronteira de Belarus. Autoridades ucranianas falam em outra na próxima semana. Moscou não confirmou.",
+           {
+            "h": "Por que importa"
+           },
+           "Tréguas curtas não encerram guerras, mas mostram que existe um canal aberto. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "O Kremlin disse apenas que as conversas mediadas pelos Estados Unidos podem voltar em janeiro. Não há data."
+          ]
+         }
+        },
+        {
+         "h": "Estados Unidos sobem para 35% a tarifa sobre carros do Canadá",
+         "t": "Era 25%. O primeiro-ministro Mark Carney fala em revidar.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/fabrica.jpg",
+          "alt": "Carroceria de carro sem pintura entre robôs de uma linha de montagem",
+          "credit": "Lenny Kuhne/Unsplash",
+          "cap": "Linha de montagem. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/jHZ70nRk7Ns"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Um carro norte-americano costuma cruzar a fronteira em pedaços antes de ficar pronto. Por isso, taxar o vizinho pode encarecer o próprio produto. A explicação é nossa.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Na quinta-feira, os Estados Unidos anunciaram que a tarifa sobre veículos e autopeças do Canadá passa de **25% para 35%**. Ela começa a valer em até uma semana depois da publicação oficial.",
+           {
+            "h": "A exceção"
+           },
+           "Para os veículos que seguem as regras do acordo comercial entre os três países da América do Norte, a tarifa incide só sobre as peças que não são americanas.",
+           {
+            "h": "O que diz Trump"
+           },
+           "Que o Canadá explora os Estados Unidos há anos e que as tarifas estão trazendo fábricas de volta.",
+           {
+            "h": "O que diz o Canadá"
+           },
+           "Carney chamou a medida de “totalmente injustificada”, em tradução nossa, e disse que ela viola acordos. O país avalia a resposta e não descarta retaliação.",
+           {
+            "h": "O tamanho da conversa"
+           },
+           "O setor movimenta cerca de **US$ 280 bilhões** por ano entre os três países. As negociações entre os dois governos pararam em agosto.",
+           {
+            "h": "O que pode mudar"
+           },
+           "Os democratas assumem as duas casas do Congresso em 3 de janeiro e prometem limitar essas tarifas. Conseguir é outra história.",
+           {
+            "h": "E o Brasil?"
+           },
+           "O país também espera decisão dos Estados Unidos sobre uma tarifa de 10% para aeronaves. O caso canadense mostra como um índice anunciado pode subir depois. A ligação é nossa."
+          ]
+         }
+        },
+        {
+         "h": "Opositor cubano é solto depois de 57 horas sem contato",
+         "t": "Manuel Cuesta Morúa vai para prisão domiciliar e responde a uma acusação.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/havana.jpg",
+          "alt": "Carros antigos coloridos em uma avenida de Havana",
+          "credit": "Persnickety Prints/Unsplash",
+          "cap": "Havana. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/-vWmir7fGRM"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Na segunda-feira, aviões dos Estados Unidos atacaram instalações militares em Havana. No mesmo dia, um opositor que tinha **criticado a intervenção estrangeira** foi detido pelo próprio governo cubano.",
+           {
+            "h": "Quem é"
+           },
+           "Manuel Cuesta Morúa, de 63 anos, preside o Conselho para a Transição Democrática em Cuba.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Segundo a organização dele, a detenção veio pouco depois de uma entrevista ao Wall Street Journal. Foram **57 horas** incomunicável. Um comitê da ONU chegou a pedir que Cuba informasse onde ele estava.",
+           {
+            "h": "Como foi solto"
+           },
+           "Com multa, prisão domiciliar sem prazo e proibição de visitas. A acusação é de incitação ao crime e se apoia no relato de um policial. Ele só soube dela no dia da soltura.",
+           {
+            "h": "O que dizem os lados"
+           },
+           "Os apoiadores chamam a acusação de arbitrária. A reportagem não traz resposta do governo cubano sobre a prisão. Sobre o ataque, Cuba chamou a justificativa americana de “completamente ridícula”, em tradução nossa.",
+           {
+            "h": "O número que preocupa"
+           },
+           "Grupos de defesa de direitos contaram ao menos **73 episódios de repressão** em dez províncias desde os ataques.",
+           {
+            "h": "Por que importa"
+           },
+           "Quem discorda dos dois lados costuma ficar sem abrigo em nenhum. A frase é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A data de um julgamento e a versão oficial."
+          ]
+         }
+        },
+        {
+         "h": "Ex-presidente do Panamá é condenado a dez anos no caso Odebrecht",
+         "t": "Ricardo Martinelli está asilado na Colômbia e diz que é inocente.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/panama.jpg",
+          "alt": "Prédios altos da Cidade do Panamá à beira do mar, no fim da tarde",
+          "credit": "Sol Cerrud/Unsplash",
+          "cap": "Cidade do Panamá. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/d_4hdowbIaY"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Uma construtora brasileira, obras em vários países e uma conta que ainda está chegando. O caso Odebrecht ganhou mais um capítulo fora do Brasil.",
+           {
+            "h": "O que aconteceu"
+           },
+           "A Justiça do Panamá condenou o ex-presidente **Ricardo Martinelli** a dez anos de prisão por lavagem de dinheiro. Ele governou o país de 2009 a 2014. Também recebeu multa de US$ 11,2 milhões.",
+           {
+            "h": "Do que trata o processo"
+           },
+           "De cerca de **US$ 59 milhões** em pagamentos da Odebrecht, entre 2010 e 2019, para conseguir contratos de obras. Segundo a acusação, o ex-presidente recebeu propina.",
+           {
+            "h": "O que diz a defesa"
+           },
+           "Martinelli gravou um vídeo depois da sentença: “Sou inocente”.",
+           {
+            "h": "Ele vai preso?"
+           },
+           "Não deve ir por enquanto. Aos 74 anos, está na Colômbia, onde pediu asilo em 2025.",
+           {
+            "h": "Quem mais foi condenado"
+           },
+           "Outras dez pessoas, entre elas quatro ex-ministros. Outro ex-presidente, Juan Carlos Varela, e dois filhos de Martinelli respondem a processos separados, sem data de julgamento. Responder a processo não é o mesmo que ser condenado.",
+           {
+            "h": "Por que importa por aqui"
+           },
+           "Parte das provas do caso nasceu no Brasil, e decisões daqui sobre a sua validade mudaram com o tempo. Cada país tem seguido o próprio caminho. O contexto é nosso.",
+           {
+            "h": "O que falta"
+           },
+           "A reportagem não diz se a defesa vai recorrer."
+          ]
+         }
+        },
+        {
+         "h": "Chuva em Sydney, sinos em Seul: como o mundo entrou em 2027",
+         "t": "Roma limitou os fogos por causa dos bichos.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/fogos.jpg",
+          "alt": "Fogos vermelhos e brancos sobre a água, à noite",
+          "credit": "Johnny/Unsplash",
+          "cap": "Fogos sobre a água. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/fireworks-light-up-the-night-sky-above-water-IHIVpuKkGM4"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "O ano não começa de uma vez. Ele dá uma volta no planeta, e cada lugar abre a porta do seu jeito.",
+           {
+            "h": "Quem chegou primeiro"
+           },
+           "**Kiritimati**, uma ilha de Kiribati, no Pacífico. Ali já era 2027 quando ainda estávamos na manhã de quinta-feira.",
+           {
+            "h": "Uma volta rápida"
+           },
+           {
+            "defs": [
+             [
+              "Auckland",
+              "Fogos saindo da Sky Tower, com as ruas cheias."
+             ],
+             [
+              "Sydney",
+              "Gente na chuva desde cedo para garantir lugar. Foram mais de 9 toneladas de fogos em 12 minutos."
+             ],
+             [
+              "Seul",
+              "O sino do pavilhão Bosingak tocou à meia-noite, depois de shows de k-pop e música tradicional."
+             ],
+             [
+              "Japão",
+              "Templos budistas tocaram o sino 108 vezes."
+             ],
+             [
+              "Nova York",
+              "A bola iluminada da Times Square, como sempre."
+             ]
+            ]
+           },
+           {
+            "h": "E o silêncio?"
+           },
+           "Roma restringiu os fogos para proteger animais de estimação e a fauna. Quem já passou a virada abraçada a um cachorro com medo entende. A cena é nossa.",
+           {
+            "h": "O número 108"
+           },
+           "Na tradição budista, ele costuma representar os desejos e as aflições que a gente carrega. Cada badalada ajuda a deixar um para trás. A explicação é nossa, e não está na reportagem.",
+           {
+            "h": "O que vale guardar"
+           },
+           "Uns fazem barulho para chamar o que vem. Outros tocam um sino para largar o que passou. As duas coisas cabem no mesmo dia. A leitura é nossa."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Para respirar",
+     "capa": true,
+     "title": "Dez segundos: o que Núbia ganhou na São Silvestre",
+     "img": {
+      "src": "img/2027-01-01/nubia.jpg",
+      "alt": "Núbia de Oliveira sorri com os braços abertos e a bandeira do Brasil na mão",
+      "credit": "Paulo Pinto/Agência Brasil",
+      "cap": "Núbia de Oliveira comemora o terceiro lugar na São Silvestre, ontem, em São Paulo"
+     },
+     "body": [
+      "Terceiro lugar em 2024. Terceiro em 2025. Terceiro ontem. No papel, parece que nada mudou.",
+      "Para **Núbia de Oliveira**, mudou: ela completou a São Silvestre em 52 minutos e 32 segundos, **dez a menos** do que no ano anterior. “Foi a minha melhor São Silvestre até agora”, disse.",
+      "Uma história boa para quem acorda hoje com uma lista de metas."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "A São Silvestre tem 15,4 quilômetros pelas ruas do centro de São Paulo. A edição de ontem foi a de número 101, com cerca de 46 mil inscritos.",
+       {
+        "h": "Quem ganhou"
+       },
+       {
+        "defs": [
+         [
+          "Feminino",
+          "Sheila Chepkirui, do Quênia, em 50min40s. Sisilia Panga, da Tanzânia, foi a segunda, em 51min25s."
+         ],
+         [
+          "Masculino",
+          "Samwel Mailu, do Quênia, em 44min22s. O melhor brasileiro foi Wendell Souza, em sexto."
+         ]
+        ]
+       },
+       {
+        "h": "O calor"
+       },
+       "Vários atletas reclamaram dele. Núbia, não: “Eu venho de uma região também quente, então para mim foi bem mais tranquilo”.",
+       {
+        "h": "Duas réguas"
+       },
+       "A colocação depende de quem corre ao lado. O tempo depende de você. Quem só olha a primeira perde a melhora que aconteceu na segunda. A leitura é nossa.",
+       {
+        "h": "O país que corre"
+       },
+       {
+        "nums": [
+         [
+          "14,6 mi",
+          "de corredores no Brasil, na estimativa da Ticket Sports"
+         ],
+         [
+          "9 mi",
+          "eram em 2022, aproximadamente"
+         ],
+         [
+          "52,4%",
+          "dos inscritos em eventos esportivos em 2025 eram mulheres"
+         ]
+        ]
+       },
+       "A Ticket Sports vende inscrições. O dado é dela.",
+       {
+        "h": "Para quem quer começar"
+       },
+       "O treinador Fabiano Fernandes, ouvido pela Agência Brasil, sugere:",
+       {
+        "list": [
+         "Passar por um médico antes do primeiro treino.",
+         "Alternar trote e caminhada, de duas a três vezes por semana, por 20 a 30 minutos.",
+         "Fortalecer os músculos, para aguentar o impacto.",
+         "Usar tênis com bom amortecimento."
+        ]
+       },
+       "Segundo ele, quem chega sem correr um quilômetro costuma completar 5 em cerca de três meses.",
+       {
+        "h": "O que fica"
+       },
+       "Dez segundos em um ano é pouco no relógio e muito no corpo. A frase é nossa."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA e tecnologia",
+   "intro": "Um enigma de 1859, computadores em órbita e o que salvar antes que um aplicativo feche.",
+   "items": [
+    {
+     "kind": "Reportagem",
+     "lead": true,
+     "capa": true,
+     "title": "A IA ajudou a resolver um enigma de 167 anos. Falta alguém entender a resposta",
+     "img": {
+      "src": "img/2027-01-01/lousa.jpg",
+      "alt": "Lousa escura coberta de fórmulas escritas com giz",
+      "credit": "Thomas T/Unsplash",
+      "cap": "Fórmulas em uma lousa. Foto ilustrativa",
+      "u": "https://unsplash.com/photos/a-blackboard-with-a-lot-of-writing-on-it-OPpCbAAKWv8"
+     },
+     "body": [
+      "Imagine receber a resposta de um mistério em um livro de **17 milhões de linhas**. Um computador conferiu cada passo e disse: está certo. Você lê e não entende por quê.",
+      "É mais ou menos onde estão os matemáticos desde novembro. Programas de IA ajudaram a provar a **hipótese de Riemann**, o problema em aberto mais famoso da área.",
+      "No texto completo, o que ela diz, quem conferiu e por que “está certo” e “entendi” são coisas diferentes."
+     ],
+     "src": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      {
+       "t": "Smithsonian Magazine",
+       "u": "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: TechCrunch e Smithsonian Magazine.",
+      "body": [
+       "Um número primo só se divide por ele mesmo e por 1: 2, 3, 5, 7, 11. Eles parecem surgir ao acaso. Em 1859, Bernhard Riemann propôs que existe um padrão por trás. Ninguém tinha conseguido provar.",
+       {
+        "h": "O que aconteceu"
+       },
+       {
+        "steps": [
+         "**20 de novembro:** Levent Alpöge, matemático da Anthropic, anuncia uma prova feita com a ajuda do Claude, a IA da empresa.",
+         "**No mesmo dia:** aparece outra prova, de 940 páginas, de Alessandro Masullo, pesquisador de Stanford, descrita como feita sem IA. Em 24 de novembro, ela ainda era avaliada.",
+         "**31 de dezembro:** o TechCrunch, citando o New York Times, conta que agentes da OpenAI também chegaram lá, por outro caminho. Especialistas dizem ainda não entender o método por completo."
+        ]
+       },
+       {
+        "h": "Quem conferiu"
+       },
+       "A primeira prova foi escrita em **Lean**, uma linguagem em que o computador verifica se cada passo segue do anterior. Depois, especialistas independentes repetiram a checagem. Para o matemático Alex Kontorovich, ela é tão sólida quanto qualquer coisa que temos. Mas a compreensão “apenas começou”, em tradução nossa.",
+       {
+        "h": "Certo não é o mesmo que entendido"
+       },
+       "O matemático Maksym Radziwiłł resume: a prova certifica que a afirmação é correta, mas não explica o motivo. Na matemática, o motivo costuma valer mais do que o resultado, porque abre caminho para o próximo problema.",
+       {
+        "h": "O que as máquinas não fizeram"
+       },
+       "Escolher a pergunta. Ela veio de gente, há 167 anos. O TechCrunch lembra ainda que física e biologia devem ser mais difíceis, porque ali uma ideia precisa ser testada no mundo.",
+       {
+        "h": "Uma conta que ninguém mostrou"
+       },
+       "Kontorovich diz que ficaria “chocado” se o custo de computação fosse menor do que US$ 10 milhões. É um palpite dele.",
+       {
+        "h": "O que isso ensina no trabalho"
+       },
+       "Uma planilha pode estar certa e ninguém saber explicar. Enquanto der tudo igual, passa. No dia em que o número mudar, a explicação faz falta. A comparação é nossa.",
+       {
+        "h": "O que falta"
+       },
+       "Entender. Pode levar anos. E saber se alguém vai receber o prêmio de US$ 1 milhão oferecido pelo Instituto Clay."
+      ]
+     }
+    },
+    {
+     "kind": "Giro da IA",
+     "title": "Três notas rápidas",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Data centers no espaço: os Estados Unidos aprovam mais 88 mil satélites",
+         "t": "O plano é da Starcloud. Astrônomos alertam para o lixo.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/satelite.jpg",
+          "alt": "Terra vista do espaço, com nuvens, e parte de um satélite no canto",
+          "credit": "NASA/Unsplash",
+          "cap": "A Terra vista da órbita. Foto ilustrativa",
+          "u": "https://unsplash.com/photos/view-of-earth-and-satellite-yZygONrUBe8"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Se falta terreno, energia e paciência da vizinhança para construir data centers, por que não colocar os computadores em órbita? Parece filme. Já tem licença.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Na quinta-feira, a agência de comunicações dos Estados Unidos autorizou a **Starcloud** a lançar até **88 mil satélites**. Eles funcionariam como data centers em órbita baixa. A empresa tem dois anos, apoio da Nvidia e planeja começar em 2028.",
+           {
+            "h": "Não é a primeira"
+           },
+           "A SpaceX já tinha recebido autorização para um projeto parecido, de até 1 milhão de módulos.",
+           {
+            "h": "O argumento a favor"
+           },
+           "A demanda da IA por energia cresce, e os data centers em terra enfrentam resistência de moradores. Para o presidente da agência, eles são essenciais para a liderança do país.",
+           {
+            "h": "O argumento contra"
+           },
+           "A Sociedade Astronômica Americana lembra que cada satélite dura cerca de cinco anos. Com a rede completa, seria preciso trocar **17,6 mil por ano**. Ao cair, eles soltam alumínio e outros metais na atmosfera, com efeito possível sobre o clima.",
+           {
+            "h": "Como ler o número"
+           },
+           "88 mil é o teto da licença, e não uma encomenda. Entre a autorização e a órbita existem foguete, dinheiro e anos de trabalho. A observação é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A reportagem não diz quanto custaria processar dados lá em cima em comparação com o chão."
+          ]
+         }
+        },
+        {
+         "h": "Trump assina lei que barra carros conectados da China",
+         "t": "A regra olha o que está dentro do carro, e não só onde ele foi montado.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/carro.png",
+          "alt": "Ilustração de um carro com sinal de internet no teto e um chip em destaque",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "O carro novo sabe por onde você anda, com quem fala e a que velocidade. Ele virou um celular com rodas. É por isso que entrou em uma lei de segurança. A comparação é nossa.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Donald Trump assinou na quarta-feira a lei de **segurança de veículos conectados**. Ela impede, em grande parte, a venda nos Estados Unidos de carros ligados à China e a outros países tratados como adversários: Irã, Coreia do Norte e Rússia.",
+           {
+            "h": "O que há de novo"
+           },
+           "A lei alcança a **tecnologia** do veículo. Um carro montado em outro lugar também pode ser barrado se o software ou a peça vierem desses países.",
+           {
+            "h": "E quem é sócio?"
+           },
+           "Empresas com mais de 25% de capital chinês não poderão vender até 2029. Em 2030, o limite cai para 20%. O índice subiu durante a votação, por preocupação com marcas como Mercedes-Benz e Volvo.",
+           {
+            "h": "Por quanto tempo"
+           },
+           "Quinze anos, com possibilidade de continuar. A Câmara aprovou por 405 votos a 7.",
+           {
+            "h": "O que diz a China"
+           },
+           "Que rejeita a medida com firmeza e que ela prejudica consumidores e a própria indústria americana.",
+           {
+            "h": "Por que importa"
+           },
+           "Saber de onde vem cada componente de um produto digital está virando exigência de lei. Hoje é o carro. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Como fiscalizar. Um carro leva milhares de peças e muitas linhas de código."
+          ]
+         }
+        },
+        {
+         "h": "2027 pode ser o ano em que a IA sai da tela do celular",
+         "t": "Pingentes, óculos e fones disputam o lugar. A feira CES começa na quarta-feira.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/tecnologia/2027-sera-o-ano-em-que-a-inteligencia-artificial-vai-sair-da-tela-do-celular/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/pingente.png",
+          "alt": "Ilustração de um pingente redondo com uma pequena tela, um par de óculos e um fone",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Exame.",
+          "body": [
+           "Toda vez que você pega o celular para ver uma coisa, vê outras cinco. Os fabricantes de tecnologia acham que a solução é **mais um aparelho**. Pode ser. Pode não ser.",
+           {
+            "h": "O que vem aí"
+           },
+           {
+            "defs": [
+             [
+              "Muse Charm, da Meta",
+              "Pingente com tela de 2 polegadas, duas câmeras e 5G. Custa US$ 299 e só é vendido nos Estados Unidos."
+             ],
+             [
+              "Aparelho da OpenAI",
+              "Feito com Jony Ive, ex-chefe de design da Apple. Ainda sem confirmação oficial do formato."
+             ],
+             [
+              "Óculos da Apple",
+              "Em desenvolvimento, segundo a Bloomberg citada pela Exame. A empresa não anunciou."
+             ]
+            ]
+           },
+           {
+            "h": "Onde ver"
+           },
+           "A CES, maior feira de eletrônicos do mundo, vai de **6 a 9 de janeiro**, em Las Vegas.",
+           {
+            "h": "O problema que ninguém resolveu"
+           },
+           "Câmera pendurada no pescoço filma quem usa e quem passa. A pessoa do outro lado da mesa não aceitou termo nenhum. A reportagem aponta a privacidade como ponto sensível. A cena é nossa.",
+           {
+            "h": "Um pouco de memória"
+           },
+           "O Humane AI Pin, um broche com IA, prometia coisa parecida. O negócio foi encerrado em fevereiro de 2025.",
+           {
+            "h": "Uma pergunta antes de comprar"
+           },
+           "O que este aparelho faz melhor do que o celular que já está no bolso? Se a resposta demorar, espere a segunda versão. A sugestão é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Preço e data no Brasil."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Debate",
+     "title": "80% dizem que a IA aumentou a produtividade. Só 37% viram isso no lucro",
+     "img": {
+      "src": "img/2027-01-01/reguas.png",
+      "alt": "Ilustração de duas barras, uma alta com um relógio e outra menor com uma moeda",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "A tarefa ficou pronta antes do almoço. Ótimo. E o que aconteceu com a tarde que sobrou?",
+      "Essa pergunta resume a pesquisa global da McKinsey de 2026, citada pela Exame. A maioria percebe ganho no trabalho. Bem menos gente encontra o ganho no resultado da empresa.",
+      "No texto completo, para onde a diferença pode estar indo."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/inteligencia-artificial/o-que-esperar-ia-2027/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Exame, em reportagem de 21 de dezembro.",
+      "body": [
+       "A pesquisa ouviu 1.719 pessoas em 97 países. São respostas de quem trabalha nas empresas, e não uma auditoria das contas delas.",
+       {
+        "bars": [
+         [
+          "Sentem ganho de produtividade",
+          80,
+          "80%"
+         ],
+         [
+          "Estão ampliando o uso de chatbots",
+          47,
+          "47%"
+         ],
+         [
+          "Veem efeito positivo no lucro operacional",
+          37,
+          "37%"
+         ]
+        ]
+       },
+       {
+        "h": "A leitura otimista"
+       },
+       "Ferramenta nova demora para aparecer no balanço. Primeiro muda a tarefa, depois o processo, depois o custo. Nessa visão, 37% é começo.",
+       {
+        "h": "A leitura desconfiada"
+       },
+       "Dez minutos economizados por pessoa não viram dinheiro sozinhos. Se ninguém decide o que fazer com eles, somem entre uma reunião e outra. As duas leituras são nossas.",
+       {
+        "h": "O que já mudou de verdade"
+       },
+       "Segundo a pesquisa, 32% desistiram de **comprar** um software porque construíram algo parecido dentro de casa. E 39% esperam reduzir o número de funcionários.",
+       {
+        "h": "E os agentes?"
+       },
+       "Cerca de duas em cada dez empresas ampliam o uso deles. A consultoria Gartner prevê que mais de 40% dos projetos de agentes serão cancelados até o fim de 2027.",
+       {
+        "h": "No Brasil"
+       },
+       "Um levantamento da Strand Partners para a AWS, que vende serviços de nuvem, aponta que metade das empresas usa IA. Entre elas, 58% ficam no básico e 15% chegam ao uso avançado.",
+       {
+        "h": "Uma pergunta que ajuda"
+       },
+       "Antes de medir quanto tempo foi poupado, escreva o que o time vai fazer com ele. Uma frase basta. A sugestão é nossa.",
+       {
+        "h": "O que falta"
+       },
+       "Saber quanto do lucro veio da IA e quanto veio do resto. Poucas empresas conseguem separar. A ressalva é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Guia da semana",
+     "title": "O aplicativo de IA fechou. E as suas anotações?",
+     "img": {
+      "src": "img/2027-01-01/guardar.png",
+      "alt": "Ilustração de uma caixa de mudança com papéis, ao lado de uma loja de porta fechada",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "O **Mem**, um aplicativo de notas com IA, fecha em 15 de janeiro. O criador de aplicativos Anything sai do ar na segunda-feira. A lista do TechCrunch de projetos encerrados tem mais de quinze nomes, e alguns são de gigantes.",
+      "Ferramenta nova acaba. O que você escreveu nela não precisa acabar junto.",
+      "No texto completo, cinco cuidados para tomar hoje, em vinte minutos."
+     ],
+     "src": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      },
+      {
+       "t": "Instituto Jones dos Santos Neves, direitos da LGPD",
+       "u": "https://ijsn.es.gov.br/privacidade-e-protecao-de-dados/direitos-do-titular"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: TechCrunch e Instituto Jones dos Santos Neves, do governo do Espírito Santo.",
+      "body": [
+       "A lista foi atualizada em 31 de dezembro. Ela mistura empresas que ficaram sem dinheiro com produtos que empresas enormes decidiram encerrar.",
+       {
+        "h": "Por que fecham"
+       },
+       {
+        "defs": [
+         [
+          "Falta de dinheiro",
+          "A Rocket encerrou ontem, depois que investidores desistiram de uma rodada."
+         ],
+         [
+          "Uma grande faz parecido",
+          "O Relay, de automação, fechou quando plataformas maiores fizeram algo parecido."
+         ],
+         [
+          "A dona muda de ideia",
+          "O aplicativo Sora, da OpenAI, e o Opal, do Google, foram descontinuados em 2026."
+         ]
+        ]
+       },
+       "Ou seja: nem marca famosa é garantia.",
+       {
+        "h": "Cinco cuidados"
+       },
+       {
+        "steps": [
+         "**Liste** as ferramentas em que existe algo que só está lá.",
+         "**Procure o botão de exportar** antes de precisar dele. Costuma ficar em configurações.",
+         "**Baixe uma cópia** e tente abrir em outro programa. Arquivo que não abre não é cópia.",
+         "**Guarde os comandos bons**, aqueles textos que você escreve para a IA, em um documento comum.",
+         "**Apague a conta** que não usa mais, depois de salvar o que importa."
+        ]
+       },
+       "A lista é nossa, a partir dos casos da reportagem, que não informa prazos de exportação.",
+       {
+        "h": "O que a lei garante"
+       },
+       "Pela Lei Geral de Proteção de Dados, artigo 18, você pode pedir **acesso** aos seus dados e a **eliminação** dos que foram tratados com o seu consentimento. A portabilidade também está na lei, mas a regra detalhada dela ainda não funciona.",
+       {
+        "h": "O limite"
+       },
+       "Direito no papel ajuda menos quando a empresa já fechou a porta. Por isso a ordem é copiar primeiro e pedir depois. O conselho é nosso.",
+       {
+        "h": "No trabalho"
+       },
+       "Documento da empresa em ferramenta pessoal é outro assunto, com regra própria. Pergunte antes de subir."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto, UX e carreira",
+   "intro": "Descoberta sem pedir licença, três opções parecidas demais e a ciência dos recomeços.",
+   "items": [
+    {
+     "kind": "De PO a PM",
+     "lead": true,
+     "capa": true,
+     "title": "Vinte minutos, papel e nenhuma autorização: por onde começar a descoberta",
+     "img": {
+      "src": "img/2027-01-01/suposicoes.png",
+      "alt": "Ilustração de quatro cartões amarelos em sequência, cada um com um cartão cinza embaixo",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "“Aqui ninguém me deixa falar com cliente.” “O roadmap já veio pronto.” Quem trabalha com produto já ouviu, ou já disse.",
+      "Teresa Torres, autora do livro **Continuous Discovery Habits**, tem uma resposta que não depende do chefe: comece pelas suposições escondidas naquilo que **já está na fila**.",
+      "No texto completo, o exercício passo a passo, com um exemplo de pagamento."
+     ],
+     "src": [
+      {
+       "t": "Product Talk",
+       "u": "https://www.producttalk.org/getting-started-with-discovery/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Product Talk, palestra de Teresa Torres transcrita em agosto de 2023.",
+      "body": [
+       "Ela chama de “fábrica de funcionalidades” a empresa que pede datas para doze meses e mede o time pelo volume de entregas. A sugestão dela é encontrar as pessoas onde elas estão, em vez de exigir que tudo mude.",
+       {
+        "h": "O exercício"
+       },
+       {
+        "steps": [
+         "Pegue uma ideia que já vai ser construída. Finja que ela existe.",
+         "Em cartões amarelos, escreva cada passo que o cliente dá para chegar ao benefício.",
+         "Embaixo de cada um, em um cartão cinza, responda: **o que precisa ser verdade para ele dar esse passo?**"
+        ]
+       },
+       "“Você só precisa de uns 20 a 30 minutos”, diz ela, em tradução nossa.",
+       {
+        "h": "Um exemplo nosso"
+       },
+       "A ideia: avisar o cliente quando um pagamento agendado vai falhar por falta de saldo.",
+       {
+        "defs": [
+         [
+          "Ele recebe o aviso",
+          "Precisa ser verdade que o telefone cadastrado é de quem decide."
+         ],
+         [
+          "Ele entende",
+          "Precisa ser verdade que “falha por saldo” quer dizer algo para ele."
+         ],
+         [
+          "Ele resolve a tempo",
+          "Precisa ser verdade que ainda dá para transferir dinheiro naquele horário."
+         ]
+        ]
+       },
+       "A terceira suposição costuma ser a que derruba a ideia, e quase ninguém a escreve. A observação é nossa.",
+       {
+        "h": "Os cinco tipos"
+       },
+       {
+        "list": [
+         "Desejo: a pessoa quer isso?",
+         "Viabilidade de negócio: compensa para a empresa?",
+         "Viabilidade técnica: dá para fazer?",
+         "Usabilidade: ela consegue usar?",
+         "Ética: pode prejudicar alguém?"
+        ]
+       },
+       {
+        "h": "E se eu não puder testar?"
+       },
+       "Ainda vale. Só de olhar o mapa, dá para perceber onde se espera demais do cliente e melhorar a ideia antes de construir.",
+       {
+        "h": "Com um pé atrás"
+       },
+       "É a transcrição de uma palestra, baseada na experiência dela, e não em um estudo. Torres também vende cursos sobre o método."
+      ]
+     }
+    },
+    {
+     "kind": "UX na prática",
+     "title": "Três planos quase iguais. Em qual deles a pessoa clica?",
+     "img": {
+      "src": "img/2027-01-01/diferenca.png",
+      "alt": "Ilustração de três cartões iguais, com uma única linha destacada em um deles",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Você está escolhendo um plano de celular. São três colunas, quinze linhas e dezenas de sinais de certo. Depois de dois minutos, a dúvida continua: **qual é a diferença?**",
+      "Taylor Dykes, do Nielsen Norman Group, tem um conselho direto: não espere que a pessoa descubra sozinha. Diga.",
+      "No texto completo, quatro formas de fazer isso e um exemplo de antes e depois."
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group",
+       "u": "https://www.nngroup.com/articles/explicit-differences/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Nielsen Norman Group, artigo de Taylor Dykes, de agosto de 2024.",
+      "body": [
+       "Quem trabalha no produto enxerga a diferença de longe. Quem chega de fora vê três cartões iguais.",
+       {
+        "h": "O que fazer"
+       },
+       {
+        "list": [
+         "**Poucas diferenças? Coloque-as no topo.** O que é igual em todas as opções pode ser juntado em uma linha só.",
+         "**Muitas diferenças? Escolha as que decidem.** O resto fica a um toque, para quem quiser.",
+         "**Traduza.** A marca de panelas Le Creuset informa quantas pessoas cada tamanho serve, em vez de só dizer a medida.",
+         "**Comece antes da página.** O título no buscador já deve dizer para quem é aquela opção."
+        ]
+       },
+       {
+        "h": "Um tropeço real"
+       },
+       "Uma loja comparou canetas em 11 características. Elas só mudavam em **uma**: a gravação era entalhada ou impressa. A tabela não destacou isso nem explicou por que importava.",
+       {
+        "h": "Antes e depois"
+       },
+       {
+        "defs": [
+         [
+          "Antes",
+          "“Transferência tipo A.” “Transferência tipo B.”"
+         ],
+         [
+          "Depois",
+          "“Chega em segundos, a qualquer hora.” “Chega no mesmo dia, se enviada até as 17h.”"
+         ]
+        ]
+       },
+       "O exemplo é inventado por nós.",
+       {
+        "h": "O custo de não dizer"
+       },
+       "A pessoa escolhe errado, perde tempo e às vezes dinheiro. E passa a confiar menos na marca inteira.",
+       {
+        "h": "Como testar"
+       },
+       "Chame alguém que não conhece o assunto. Mostre as opções por dez segundos e pergunte: qual é a diferença? Se a pessoa descrever a cor do botão, volte ao texto. O artigo sugere testar com quem tem pouca familiaridade. Os dez segundos são ideia nossa.",
+       {
+        "h": "O limite"
+       },
+       "São recomendações de especialista, com exemplos. O texto não traz números."
+      ]
+     }
+    },
+    {
+     "kind": "Mulheres que inspiram",
+     "title": "Marina Rockett: da publicidade em Porto Alegre a um jogo que ensina japonês no ar da sala",
+     "img": {
+      "src": "img/2027-01-01/rockett.png",
+      "alt": "Ilustração de uma esteira de sushi com letras japonesas flutuando acima dos pratos",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Você coloca os óculos, e uma esteira de sushi aparece no meio da sua sala. Em cada prato, uma letra japonesa para aprender.",
+      "Quem cuida de como isso se usa é **Marina Rockett**, designer gaúcha e a única brasileira da equipe do aplicativo **Multiverse Kaitenzushi**.",
+      "A carreira dela é boa para quem acha que já escolheu a profissão errada."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/tecnologia/quem-e-a-design-gaucha-que-lidera-experiencia-do-usuario-em-aplicativo-global-eleito-top-3-pela-meta/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Exame, em reportagem de 17 de setembro de 2025.",
+      "body": [
+       "Ela não começou em tecnologia. Formou-se em Publicidade na ESPM e teve a própria agência por cerca de seis anos.",
+       {
+        "h": "O caminho"
+       },
+       {
+        "steps": [
+         "Publicidade e agência própria, em Porto Alegre.",
+         "Em 2022, entra na Hogarth, empresa do grupo WPP.",
+         "Em 2023, vai para a Subvrsive, estúdio de experiências imersivas.",
+         "Lidera a experiência do usuário do Multiverse Kaitenzushi, criado pela Kore Meta, de Toronto."
+        ]
+       },
+       {
+        "h": "O que é o aplicativo"
+       },
+       "Um jogo de **realidade mista**: o que é digital aparece misturado com o ambiente real. Ele ensina hiragana e katakana, dois dos sistemas de escrita do japonês. Abriu para os primeiros usuários em 11 de setembro de 2025.",
+       {
+        "h": "O reconhecimento"
+       },
+       "Ficou entre os três melhores na categoria de desenvolvimento de habilidades de uma competição da Meta para desenvolvedores, em 2024.",
+       {
+        "h": "O que ela diz"
+       },
+       "“Essa fusão entre o real e o virtual é o diferencial do projeto.”",
+       {
+        "h": "Por que é difícil"
+       },
+       "Na tela do celular, a gente sabe onde o dedo vai. Em uma sala, cada casa tem um sofá em um lugar. O desenho precisa funcionar em espaços que a equipe nunca viu. A explicação é nossa.",
+       {
+        "h": "O que dá para aproveitar"
+       },
+       "Publicidade ensina a prender a atenção. Dono de agência aprende a ouvir cliente. Nada disso foi jogado fora: virou matéria-prima de UX. A leitura é nossa.",
+       {
+        "h": "Para experimentar"
+       },
+       "Escreva uma habilidade de um trabalho antigo que você usa toda semana sem perceber. É um bom começo para a sua próxima apresentação pessoal. A sugestão é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Giro da carreira",
+     "title": "Três notas para começar o ano",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "O ano novo ajuda mesmo a começar. A segunda-feira também",
+         "t": "Um estudo mediu o efeito dos recomeços em buscas, academia e metas.",
+         "src": [
+          {
+           "t": "Management Science, 2014",
+           "u": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf"
+          },
+          {
+           "t": "Wharton",
+           "u": "https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/recomeco.png",
+          "alt": "Ilustração de uma linha do tempo com marcos, e um deles virando uma porta aberta",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: estudo de Hengchen Dai, Katherine Milkman e Jason Riis, e Wharton.",
+          "body": [
+           "Tem quem ache bobagem esperar o dia 1º para começar alguma coisa. A pesquisa diz que a bobagem funciona, e que não acontece só uma vez por ano.",
+           {
+            "h": "O que eles mediram"
+           },
+           {
+            "bars": [
+             [
+              "Início do ano",
+              145.3,
+              "+145,3%"
+             ],
+             [
+              "Início da semana",
+              62.9,
+              "+62,9%"
+             ],
+             [
+              "Início do mês",
+              23.6,
+              "+23,6%"
+             ]
+            ]
+           },
+           "É o aumento de compromissos assumidos em um site de metas, o stickK, em comparação com dias comuns.",
+           {
+            "h": "Na academia da universidade"
+           },
+           "As visitas subiram 33,4% no começo da semana e 11,6% no começo do ano. O maior salto foi no começo do **semestre**: 47,1%.",
+           {
+            "h": "Por que acontece"
+           },
+           "Para os autores, uma data marcante separa quem você foi de quem quer ser. O tropeço do mês passado parece de outra pessoa.",
+           {
+            "h": "O que fazer com isso"
+           },
+           {
+            "list": [
+             "Use a segunda-feira, o aniversário ou o primeiro dia de um projeto.",
+             "Conte para alguém. Compromisso público ajuda a cumprir, segundo a reportagem da Wharton.",
+             "Se janeiro escorregar, fevereiro também tem dia 1º. Esta é nossa."
+            ]
+           },
+           {
+            "h": "O limite"
+           },
+           "O estudo mostra que as pessoas **começam** mais. Não mostra que continuam. Os dados são quase todos dos Estados Unidos, e a academia era de uma só universidade.",
+           {
+            "h": "Uma pergunta para hoje"
+           },
+           "Se o começo já vem com empurrão, o que vai segurar a terceira semana? A pergunta é nossa."
+          ]
+         }
+        },
+        {
+         "h": "Dez opiniões que um mestre de produto decidiu revisar",
+         "t": "Marty Cagan publicou o que mudou de ideia. Vale copiar o formato.",
+         "src": [
+          {
+           "t": "SVPG",
+           "u": "https://www.svpg.com/strong-opinions-loosely-held/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/opinioes.png",
+          "alt": "Ilustração de uma lista com frases riscadas e reescritas ao lado",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: SVPG, artigo de Marty Cagan, de 11 de setembro de 2026.",
+          "body": [
+           "Retrospectiva costuma listar o que a gente fez. Cagan listou **em que acreditava e não acredita mais do mesmo jeito**. É outra conversa.",
+           {
+            "h": "Algumas das revisões"
+           },
+           {
+            "defs": [
+             [
+              "Negócio",
+              "Ele admite que deu pouca ênfase a saber se a solução funciona para a empresa, e não só para o cliente."
+             ],
+             [
+              "Problema",
+              "Acha que os times passam tempo demais confirmando que o problema existe, e de menos na solução."
+             ],
+             [
+              "Humildade",
+              "Diz que a frase “o gerente de produto é o CEO do produto” não passa exatamente uma mensagem de humildade."
+             ],
+             [
+              "Política",
+              "Reconhece que ela é real e que fingir o contrário não ajuda."
+             ]
+            ]
+           },
+           "As sínteses são nossas.",
+           {
+            "h": "A frase para guardar"
+           },
+           "“No fundo, bom trabalho de produto é pensar”, em tradução nossa.",
+           {
+            "h": "Por que o formato é bom"
+           },
+           "Mudar de ideia com motivo mostra critério. Em entrevista, “o que você pensava diferente há um ano?” diz mais do que uma lista de ferramentas. A leitura é nossa.",
+           {
+            "h": "Como fazer o seu"
+           },
+           {
+            "steps": [
+             "Escreva uma certeza sobre o trabalho que você tinha em janeiro de 2026.",
+             "Anote o fato que a abalou.",
+             "Reescreva a frase como você a diria hoje."
+            ]
+           },
+           "O passo a passo é nosso, inspirado no artigo.",
+           {
+            "h": "Um cuidado"
+           },
+           "Cagan escreve a partir da própria experiência e vende consultoria. Mudar de ideia também é uma forma de continuar relevante. A ressalva é nossa."
+          ]
+         }
+        },
+        {
+         "h": "“Precisa aprender a desaprender”: o conselho da chefe de pessoas da SAP",
+         "t": "Para Gina Vargiu-Breuer, uma habilidade hoje dura de 6 a 18 meses.",
+         "src": [
+          {
+           "t": "Forbes Brasil",
+           "u": "https://forbes.com.br/carreira/2026/11/70-da-transformacao-na-era-da-ia-envolve-pessoas-diz-cpo-global-da-sap/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/desaprender.png",
+          "alt": "Ilustração de uma estante em que um livro sai e outro entra",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Forbes Brasil, entrevista de 18 de novembro de 2026.",
+          "body": [
+           "Ela cresceu no restaurante da família, filha de um imigrante italiano na Alemanha. Hoje cuida da área de pessoas de uma empresa de tecnologia com mais de **112 mil** funcionários.",
+           {
+            "h": "Quem é"
+           },
+           "Gina Vargiu-Breuer estudou psicologia econômica, passou mais de 20 anos na Siemens e chegou à SAP em 2024. Ela integra o conselho executivo.",
+           {
+            "h": "O argumento"
+           },
+           "“70% da transformação envolve pessoas, processos e liderança.” O resto é tecnologia. Comprar a ferramenta seria, então, a parte menor.",
+           {
+            "h": "O que ela valoriza"
+           },
+           "A **agilidade de aprendizado**. Se uma habilidade técnica dura de 6 a 18 meses, o que fica é a capacidade de aprender a próxima.",
+           {
+            "h": "Como a empresa faz"
+           },
+           "A SAP testa em si mesma as ferramentas de IA para RH antes de oferecer aos clientes. Ela chama isso de ser o “cliente zero”.",
+           {
+            "h": "O que desaprender quer dizer"
+           },
+           "Não é esquecer. É notar que um jeito antigo, que já deu certo, virou o motivo da demora. A explicação é nossa.",
+           {
+            "h": "Os dois lados"
+           },
+           "O prazo de 6 a 18 meses é uma avaliação dela, e não um estudo citado na entrevista. E a SAP vende software para essa transformação. Conhecimento de negócio, como saber por que um pagamento volta, costuma durar muito mais. A última parte é nossa.",
+           {
+            "h": "O conselho final"
+           },
+           "“Não tenha medo, tenha coragem.”"
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "Cash management",
+   "intro": "O código que começa com 8, o vencimento que caiu no feriado e um empréstimo com data para acabar.",
+   "items": [
+    {
+     "kind": "Aula de cash out",
+     "lead": true,
+     "capa": true,
+     "title": "Conta de luz não é boleto. O código que começa com 8 explica por quê",
+     "img": {
+      "src": "img/2027-01-01/codigo.png",
+      "alt": "Ilustração de um código de barras com o número 8 destacado no começo",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Pegue uma conta de luz e um boleto do cartão. Os dois têm código de barras, e os dois se pagam no mesmo lugar. Por dentro, são **bichos diferentes**.",
+      "A conta de luz, a de água, o imposto e a multa de trânsito seguem o padrão de **arrecadação**. O código começa sempre com **8**. Ontem vimos que eles ficam fora do DDA. Hoje, o porquê de tudo ser à parte.",
+      "No texto completo: o que cada pedaço do código diz, o que o banco devolve a quem cobrou e onde a conciliação tropeça."
+     ],
+     "src": [
+      {
+       "t": "Febraban, Layout de Arrecadação, versão 8",
+       "u": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Layout%20-%20C%C3%B3digo%20de%20Barras%20-%20Vers%C3%A3o%208%20-%2011_05_2026.pdf"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Febraban, Layout Padrão de Arrecadação com código de barras, versão 8, em vigor desde 1º de junho de 2026.",
+      "body": [
+       "No boleto, um banco emite a cobrança e outro pode receber. Na arrecadação, quem emite é a **própria empresa ou órgão**, que combina com cada banco para receber por ela. É o convênio. A explicação é nossa.",
+       {
+        "h": "Como ler o código"
+       },
+       "São 44 posições. As primeiras contam quase tudo:",
+       {
+        "defs": [
+         [
+          "Posição 1",
+          "Sempre **8**. Quer dizer arrecadação."
+         ],
+         [
+          "Posição 2",
+          "O tipo de quem cobra: 1 prefeitura, 2 saneamento, 3 energia e gás, 4 telecomunicações, 5 órgão do governo, 7 multa de trânsito."
+         ],
+         [
+          "Posição 3",
+          "Diz se o valor do código é o valor a pagar ou só uma referência."
+         ],
+         [
+          "Posição 4",
+          "Dígito que confere se o código foi lido direito."
+         ],
+         [
+          "Posições 5 a 15",
+          "O valor."
+         ],
+         [
+          "Depois delas",
+          "Quem é a empresa, pelo código da Febraban ou pela raiz do CNPJ, e um **campo livre**."
+         ]
+        ]
+       },
+       {
+        "h": "Para digitar"
+       },
+       "O número aparece em quatro blocos de 11, cada um com um dígito de conferência no fim. São **48 números**. O boleto de cobrança tem 47. Contar resolve muita dúvida. Esta comparação é nossa.",
+       {
+        "h": "O campo livre é da empresa"
+       },
+       "O banco que recebe não mexe nele. Devolve igual, porque é ali que a empresa reconhece o cliente e a conta. Se houver data de vencimento, ela vem primeiro.",
+       {
+        "h": "O que o banco devolve"
+       },
+       "Um arquivo de retorno, com três tipos de linha:",
+       {
+        "defs": [
+         [
+          "A",
+          "Abertura: qual convênio e qual banco."
+         ],
+         [
+          "G",
+          "Uma por conta paga: data do pagamento, **data do crédito**, valor e canal."
+         ],
+         [
+          "Z",
+          "Fechamento: quantidade e soma."
+         ]
+        ]
+       },
+       {
+        "h": "Onde a conciliação tropeça"
+       },
+       {
+        "list": [
+         "**Duas datas.** O cliente pagou em um dia, e o dinheiro chega à empresa em outro. Comparar as duas como se fossem uma cria diferença falsa.",
+         "**A soma da linha Z.** Se ela não bate com as linhas G, o problema está no arquivo, e não no pagamento.",
+         "**O valor de referência.** Quando a posição 3 indica referência, o número do código não é necessariamente reais a pagar."
+        ]
+       },
+       "Os três alertas são nossos, a partir do layout.",
+       {
+        "h": "Atraso"
+       },
+       "Em muitas contas de consumo, a multa não entra na hora. A Febraban recomenda que o acréscimo venha na **próxima conta**. No boleto, o valor costuma ser recalculado no pagamento.",
+       {
+        "h": "Por que olhar agora"
+       },
+       "Os tributos novos começam a ser cobrados em 1º de março. Guias e sistemas de pagamento de imposto devem entrar na conversa das empresas antes disso. A leitura é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Normas da semana",
+     "title": "O que o Banco Central publicou de 26 de dezembro a 1º de janeiro",
+     "img": {
+      "src": "img/2027-01-01/aereo.png",
+      "alt": "Ilustração de um avião ao lado de um calendário com o dia 17 de dezembro marcado",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "O último dia do ano foi calmo. Na quinta-feira, **não saiu nenhuma norma nova**, só comunicados de rotina, como as taxas de juros de referência de janeiro.",
+      "É uma boa hora para voltar à leva de quarta-feira. A explicada de hoje é a **Resolução CMN 5.365**, que empresta dinheiro a companhias aéreas por um prazo bem curto.",
+      {
+       "h": "De quarta-feira, 30/12"
+      },
+      {
+       "defs": [
+        [
+         "Resolução CMN 5.365",
+         "Capital de giro para companhias aéreas em 2027, até R$ 3 bilhões. É a explicada de hoje."
+        ],
+        [
+         "Resolução CMN 5.366",
+         "O BNDES pode destinar ao crédito à inovação até 2,5% ao ano dos recursos que recebe do FAT, até 2030."
+        ],
+        [
+         "Resolução CMN 5.364",
+         "Crédito rural e desmatamento: nova data e dever de avisar o cliente."
+        ],
+        [
+         "Resolução CMN 5.363",
+         "Juros de financiamento habitacional com o Fundo Social. Há novidade no Giro do setor."
+        ],
+        [
+         "Resolução CMN 5.362",
+         "Limites de crédito para o setor público em 2027."
+        ],
+        [
+         "Instrução Normativa 804",
+         "Testes do “fluxo desacoplado” no Open Finance."
+        ]
+       ]
+      },
+      {
+       "h": "As outras da janela"
+      },
+      {
+       "defs": [
+        [
+         "Instrução Normativa 803, 29/12",
+         "Mais prazo para o demonstrativo do crédito rural de novembro: 29 de janeiro."
+        ],
+        [
+         "Instrução Normativa 802, 29/12",
+         "Relatório mensal de risco da carteira de negociação."
+        ],
+        [
+         "Instrução Normativa 801, 28/12",
+         "Manual de experiência do Pix, versão 8.0, a partir de 1º de julho de 2027."
+        ]
+       ]
+      }
+     ],
+     "src": [
+      {
+       "t": "Resolução CMN 5.365",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5365"
+      },
+      {
+       "t": "Resolução CMN 5.366",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5366"
+      },
+      {
+       "t": "Resolução CMN 5.364",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5364"
+      },
+      {
+       "t": "Resolução CMN 5.363",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5363"
+      },
+      {
+       "t": "Resolução CMN 5.362",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5362"
+      },
+      {
+       "t": "Instrução Normativa BCB 804",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=804"
+      },
+      {
+       "t": "Instrução Normativa BCB 803",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=803"
+      },
+      {
+       "t": "Instrução Normativa BCB 802",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=802"
+      },
+      {
+       "t": "Instrução Normativa BCB 801",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=801"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resolução CMN 5.365, de 30 de dezembro de 2026.",
+      "body": [
+       "Uma companhia aérea vende a passagem hoje, voa em março e paga combustível toda semana. O dinheiro entra e sai em ritmos diferentes. **Capital de giro** é o que segura esse vão. A cena é nossa.",
+       {
+        "h": "O que foi criado"
+       },
+       "Uma linha de até **R$ 3 bilhões** para empresas de voos domésticos regulares, só em 2027. Ela vem da Medida Provisória 1.404, de 3 de dezembro.",
+       {
+        "h": "Quanto cada uma pode pegar"
+       },
+       {
+        "defs": [
+         [
+          "Mais de 5% do mercado",
+          "Até R$ 972 milhões por grupo."
+         ],
+         [
+          "As demais, somadas",
+          "Até R$ 84 milhões, com um limite por empresa: 4,8% do faturamento de 2026, ou um valor cujo pagamento caiba em 60% do caixa livre projetado. A empresa escolhe."
+         ]
+        ]
+       },
+       {
+        "h": "Quanto custa"
+       },
+       "**100% do CDI**. Se atrasar, soma juros de 1% ao mês e multa de 2%.",
+       {
+        "h": "Quando vence"
+       },
+       "Tudo até **17 de dezembro de 2027**. Dá para quitar antes, sem tarifa, com aviso de três dias úteis.",
+       {
+        "h": "Quem opera e quem corre o risco"
+       },
+       "O Banco do Brasil faz a operação. A norma diz que a análise dele sobre o caixa livre **não significa assumir o risco**. Separar quem processa de quem perde se o cliente não pagar é uma das perguntas mais úteis ao ler uma norma de crédito. A segunda frase é nossa.",
+       {
+        "h": "Uma ideia para guardar"
+       },
+       "O limite por **caixa livre projetado** olha para o dinheiro que deve sobrar, depois de investimentos e dívidas. Faturar muito e sobrar pouco é comum. A leitura é nossa.",
+       {
+        "h": "O que este texto não cobre"
+       },
+       "As regras de habilitação das empresas, que dependem de uma lista do Ministério de Portos e Aeroportos."
+      ]
+     }
+    },
+    {
+     "kind": "Regra em vigor",
+     "title": "Venceu no feriado? Dá para pagar na segunda sem juros. Se passar da segunda, a conta muda",
+     "img": {
+      "src": "img/2027-01-01/feriado.png",
+      "alt": "Ilustração de quatro dias de calendário, com a segunda-feira destacada e uma seta até ela",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Hoje é feriado, amanhã é sábado, e o próximo dia útil é **segunda-feira, 4 de janeiro**. Se um título venceu hoje, a lei protege quem paga na segunda.",
+      "A regra tem só uma frase e mais de quarenta anos. O detalhe que ela esconde já foi parar no Superior Tribunal de Justiça."
+     ],
+     "src": [
+      {
+       "t": "Lei 7.089, de 1983, Câmara dos Deputados",
+       "u": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7089-23-marco-1983-356734-publicacaooriginal-1-pl.html"
+      },
+      {
+       "t": "Superior Tribunal de Justiça",
+       "u": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/25022022-Juros-sobre-divida-nao-paga-no-primeiro-dia-util-subsequente-incidem-a-partir-do-vencimento-original.aspx"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Lei 7.089, de 23 de março de 1983, e Superior Tribunal de Justiça.",
+      "body": [
+       "Um cliente tentou pagar na segunda-feira um cartão que tinha vencido no sábado. O cheque voltou. Ele só quitou três semanas depois. De que dia contam os juros?",
+       {
+        "h": "O que diz a lei"
+       },
+       "Bancos e instituições financeiras não podem cobrar juros de mora de título que vença em **sábado, domingo ou feriado**, desde que ele seja pago no **primeiro dia útil seguinte**.",
+       {
+        "h": "O detalhe"
+       },
+       "A proteção depende do “desde que”. Para a Terceira Turma do STJ, se a pessoa não paga no primeiro dia útil, os juros contam **a partir do vencimento original**, e não da segunda-feira.",
+       {
+        "h": "No caso do cartão"
+       },
+       {
+        "steps": [
+         "Vencimento: sábado, 5 de maio de 2007.",
+         "Segunda-feira, dia 7: o cheque é devolvido.",
+         "Dia 28: pagamento de verdade.",
+         "Juros: desde domingo, dia 6."
+        ]
+       },
+       "O relator foi o ministro Marco Aurélio Bellizze. O tribunal divulgou a decisão em fevereiro de 2022.",
+       {
+        "h": "O que fica de fora"
+       },
+       {
+        "list": [
+         "**Tributos.** Cada um tem regra própria, e vários precisam ser pagos **antes** quando o dia cai em feriado.",
+         "**Contas de consumo.** O padrão da Febraban diz que o vencimento em fim de semana ou feriado é prorrogado. Confira o que está escrito na sua."
+        ]
+       },
+       "O alerta sobre tributos é nosso. Na dúvida, vale a guia.",
+       {
+        "h": "O que isso pede de um sistema"
+       },
+       "Um calendário de feriados certo, inclusive os municipais, e duas datas guardadas: a do vencimento e a do último dia sem juros. Quem guarda só uma erra a conta em um dos casos. A análise é nossa.",
+       {
+        "h": "Dá para pagar hoje?"
+       },
+       "O Pix funciona todos os dias. Mas pagar antes é escolha, e não obrigação, quando a lei dá prazo."
+      ]
+     }
+    },
+    {
+     "kind": "Giro do setor",
+     "title": "Duas notas para acompanhar em janeiro",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Minha Casa, Minha Vida: agora dá para dizer quanto o juro cai",
+         "t": "Para parte da Faixa 3, a taxa vai de 8,16% para 7,50% ao ano.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida"
+          },
+          {
+           "t": "Resolução CMN 5.363",
+           "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5363"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/casas.png",
+          "alt": "Ilustração de duas casas: a da esquerda com 8,16% e a da direita, menor, com 7,50%",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e Resolução CMN 5.363.",
+          "body": [
+           "Ontem explicamos a Resolução 5.363 e avisamos: ela falava da remuneração do fundo, e não da taxa que chega ao comprador. Faltava essa parte. Aqui está ela.",
+           {
+            "h": "O que muda para quem compra"
+           },
+           {
+            "defs": [
+             [
+              "Renda de R$ 5.000,01 a R$ 7.600",
+              "Cai de 8,16% para **7,50%** ao ano. Para quem é cotista do FGTS, de 7,66% para **7,00%**."
+             ],
+             [
+              "Renda de R$ 7.600,01 a R$ 9.600",
+              "Continua igual."
+             ]
+            ]
+           },
+           "Vale para financiamentos da Faixa 3 com dinheiro do **Fundo Social**.",
+           {
+            "h": "Por que fazer isso"
+           },
+           "Em 17 de dezembro, o conselho do FGTS já tinha reduzido as taxas do dinheiro dele. Sem o ajuste, duas famílias com a mesma renda pagariam juros diferentes só por causa da origem do recurso. A decisão iguala as duas.",
+           {
+            "h": "Parece pouco?"
+           },
+           "Em um financiamento longo, sim e não. Dois terços de ponto por ano, sobre um saldo que demora décadas para cair, mudam a parcela e o tamanho do imóvel que cabe no orçamento. A explicação é nossa.",
+           {
+            "h": "O lado do dinheiro público"
+           },
+           "Juro menor significa fundo rendendo menos. É uma escolha de política habitacional. A leitura é nossa.",
+           {
+            "h": "Uma lição de leitura"
+           },
+           "Norma de crédito costuma ter duas taxas: a que o banco paga pelo recurso e a que o cliente paga pelo empréstimo. Antes de contar para alguém, confira qual das duas está na frase. O conselho é nosso.",
+           {
+            "h": "O que falta"
+           },
+           "A reportagem não diz quantas famílias estão nessa faixa de renda."
+          ]
+         }
+        },
+        {
+         "h": "Oito em cada dez notas já mostram o imposto novo",
+         "t": "A cobrança foi para março, mas o preenchimento não parou.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-01/notafiscal.png",
+          "alt": "Ilustração de uma pilha de notas fiscais com dez folhas, oito delas coloridas",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil, com dados da Receita Federal.",
+          "body": [
+           "Adiaram a prova. Metade da turma continuou estudando mesmo assim. Foi mais ou menos o que aconteceu com a CBS. A comparação é nossa.",
+           {
+            "bars": [
+             [
+              "4 de dezembro",
+              75.2,
+              "75,2%"
+             ],
+             [
+              "17 de dezembro",
+              79.9,
+              "79,9%"
+             ],
+             [
+              "27 de dezembro",
+              80.3,
+              "80,3%"
+             ]
+            ]
+           },
+           "É a parcela de documentos fiscais com o novo tributo destacado, em 30 dias acumulados.",
+           {
+            "h": "Mas olhe as empresas"
+           },
+           "Só **57,2%** preenchem em todas as notas. Outras 22,7% fazem em parte, e 20% ainda não fazem. Ou seja: o volume está concentrado em quem se preparou. A última frase é nossa.",
+           {
+            "h": "O que continua valendo"
+           },
+           "Em janeiro e fevereiro, a nota deve trazer a alíquota real, de **10,4%** para a CBS e 0,1% para o IBS. Esse valor é abatido dos impostos atuais. Ninguém é punido por erro até 28 de fevereiro.",
+           {
+            "h": "Por que interessa a quem cuida de pagamentos"
+           },
+           "Contas a pagar conferem a nota contra o pedido. Quando a nota ganha campos novos, a conferência também muda. Dois meses de teste com dados reais valem mais do que qualquer apresentação. A leitura é nossa.",
+           {
+            "h": "Para perguntar ao fornecedor"
+           },
+           "Sua nota já sai com o destaque? Em todas ou só em algumas? É uma pergunta curta que evita surpresa em março. A sugestão é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "O painel não separa por tamanho de empresa na reportagem. Seria o dado mais útil."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Outros bancos",
+     "title": "O Itaú colocou uma IA para conversar com o dono da pequena empresa",
+     "img": {
+      "src": "img/2027-01-01/conversa.png",
+      "alt": "Ilustração de uma lojinha com um balão de conversa que mostra um gráfico",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Dono de empresa pequena é também o financeiro, o RH e quem troca a lâmpada. Ele não quer um relatório. Quer saber **se dá para contratar**.",
+      "É essa a aposta do Itaú com a **ia.i**, assistente que já atendia pessoas físicas e chegou, para um grupo de clientes, ao aplicativo Itaú Empresas.",
+      "No texto completo, o que o banco diz que ela faz e o que ainda não foi explicado."
+     ],
+     "src": [
+      {
+       "t": "CNN Brasil",
+       "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/itau-anuncia-ia-generativa-para-pequenos-negocios/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: CNN Brasil, em reportagem de 9 de novembro.",
+      "body": [
+       "A assistente nasceu em julho, para pessoas físicas. Em novembro, o banco anunciou a versão para pequenas e médias empresas.",
+       {
+        "h": "O que ela faz"
+       },
+       "Usa as informações financeiras da empresa no banco para montar um **diagnóstico do negócio**. O cliente conversa em linguagem comum, sobre isso ou sobre o dia a dia bancário.",
+       {
+        "h": "O dado que o banco usou"
+       },
+       {
+        "bars": [
+         [
+          "Acreditam que a IA acelera o crescimento",
+          70,
+          "70%"
+         ],
+         [
+          "Têm uso avançado",
+          13,
+          "13%"
+         ]
+        ]
+       },
+       "São fundadores de pequenas e médias empresas, em pesquisa da Strand Partners citada pelo Itaú.",
+       {
+        "h": "Por que a distância entre os dois números interessa"
+       },
+       "Ela mostra vontade sem prática. Um produto que já chega com os dados dentro pula a etapa mais chata, que é preencher. A leitura é nossa.",
+       {
+        "h": "Um caminho diferente"
+       },
+       "Em 29 de dezembro, contamos que o BTG deixou a empresa perguntar ao **ChatGPT** sobre a própria conta. Um banco traz a IA para dentro do aplicativo. O outro leva os dados até onde o cliente já conversa. A comparação é nossa.",
+       {
+        "defs": [
+         [
+          "Dentro do aplicativo",
+          "Mais controle sobre o que é dito. O cliente precisa ir até lá."
+         ],
+         [
+          "Fora dele",
+          "Menos atrito. Depende de autorização e de uma plataforma de terceiros."
+         ]
+        ]
+       },
+       {
+        "h": "O que não foi dito"
+       },
+       {
+        "list": [
+         "Quantas empresas já usam.",
+         "O que acontece quando a resposta está errada.",
+         "Se a assistente só informa ou se vai executar pagamentos."
+        ]
+       },
+       {
+        "h": "O teste que importa"
+       },
+       "Conversa bonita não basta. A pergunta é se o dono da empresa decide melhor depois dela. Isso ninguém mediu ainda, pelo menos em público. A opinião é nossa."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
