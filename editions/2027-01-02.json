@@ -1,0 +1,2480 @@
+{
+ "date": "2027-01-02",
+ "n": 11,
+ "lead": "Uma guerra que recomeçou no feriado, um exame que olhava para o lugar errado e cem anos de um maestro.",
+ "sections": [
+  {
+   "id": "mundo",
+   "name": "Brasil e mundo",
+   "intro": "O Irã volta a ser atacado, o mínimo sobe e Tom Jobim puxa a leitura longa do sábado.",
+   "items": [
+    {
+     "kind": "Giro Brasil",
+     "title": "Cinco notas do país para o primeiro sábado do ano",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "O salário mínimo agora é R$ 1.743. O dinheiro chega em fevereiro",
+         "t": "O aumento é de R$ 122. Ele também mexe em aposentadorias e benefícios.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/minimo.png",
+          "alt": "Ilustração de duas pilhas de moedas, a segunda um pouco mais alta",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "O valor novo vale desde ontem, mas quem olhar a conta na semana que vem vai encontrar o antigo. Não é erro.",
+           {
+            "nums": [
+             [
+              "R$ 1.743",
+              "é o novo salário mínimo"
+             ],
+             [
+              "7,53%",
+              "de reajuste, ou R$ 122 a mais"
+             ],
+             [
+              "R$ 58,10",
+              "é o valor de um dia de trabalho"
+             ]
+            ]
+           },
+           {
+            "h": "Por que só em fevereiro"
+           },
+           "O pagamento feito em janeiro é pelo trabalho de **dezembro**, quando o mínimo ainda era de R$ 1.621. O mês de janeiro, já com o valor novo, é pago em fevereiro.",
+           {
+            "h": "Quem mais sente"
+           },
+           "O piso não vale só para quem tem carteira assinada. Ele serve de régua para vários pagamentos:",
+           {
+            "list": [
+             "Aposentadorias e pensões do INSS.",
+             "Benefício de Prestação Continuada, o BPC.",
+             "Abono salarial do PIS/Pasep.",
+             "Seguro-desemprego e seguro-defeso.",
+             "Trabalho intermitente."
+            ]
+           },
+           {
+            "h": "Um detalhe da hora"
+           },
+           "Para uma jornada de 42 horas por semana, a hora vale **R$ 8,30**. Em 16 de dezembro de 2027, o limite normal passa a ser de 40 horas, e a mesma hora sobe para **R$ 8,72**. O salário do mês é igual. O que muda é quanto tempo ele compra.",
+           {
+            "h": "Os dois lados"
+           },
+           "Para milhões de famílias, R$ 122 são compra de mercado. Para as contas públicas e para o pequeno empregador, são despesa a mais. As duas coisas são verdade ao mesmo tempo. A análise é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A reportagem não traz o impacto total no orçamento do governo."
+          ]
+         }
+        },
+        {
+         "h": "O Rio começou o ano com quase 40 mil clientes sem luz e 40 graus",
+         "t": "A Fiocruz calculou o que o calor faz com a rede, e o que a falta de luz faz com o corpo.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc"
+          },
+          {
+           "t": "Agência Brasil, estudo da Fiocruz",
+           "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/calor.png",
+          "alt": "Ilustração de prédios apagados sob um sol enorme, com uma única janela acesa",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil e Fiocruz.",
+          "body": [
+           "Ventilador parado, geladeira descongelando e 40 graus lá fora. Para 39,8 mil clientes da Light, o primeiro dia do ano foi assim.",
+           {
+            "h": "O que aconteceu"
+           },
+           "Mais de 130 bairros tinham pontos sem energia na manhã de ontem, alguns havia mais de dois dias. Copacabana, Ipanema, Barra da Tijuca e Grajaú estão na lista.",
+           {
+            "h": "A versão da empresa"
+           },
+           "A Light vinha culpando a sobrecarga e as ligações clandestinas. Nesta semana, **reconheceu que não se preparou** como deveria para o aumento da demanda. Diz ter 174 equipes na rua, 350 geradores instalados e um plano de R$ 10 bilhões para a rede de alta tensão.",
+           {
+            "h": "A conta da Fiocruz"
+           },
+           {
+            "bars": [
+             [
+              "Média de 2026",
+              6065,
+              "6.065 por dia"
+             ],
+             [
+              "Dezembro",
+              12776,
+              "12.776 por dia"
+             ],
+             [
+              "21 a 28 de dezembro",
+              21606,
+              "21.606 por dia"
+             ]
+            ]
+           },
+           "São unidades sem luz por dia na cidade do Rio. Para cada grau a mais na temperatura média, as interrupções do dia seguinte sobem cerca de **20%**, segundo o modelo dos pesquisadores.",
+           {
+            "h": "Por que uma coisa puxa a outra"
+           },
+           "O calor faz todo mundo ligar o ar. De noite, a rede não esfria. Sem energia, as bombas de água também param.",
+           {
+            "h": "Quem corre mais risco"
+           },
+           "Idosos, crianças, gestantes, pessoas com deficiência e com doenças crônicas. O corpo precisa de uma noite fresca para se recuperar.",
+           {
+            "h": "Se teve prejuízo"
+           },
+           "A empresa orienta a procurar os canais de atendimento e pedir ressarcimento. Anotar data e hora da queda ajuda. A última dica é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Um prazo para a normalização."
+          ]
+         }
+        },
+        {
+         "h": "Hoje tem aviso de tempestade para 21 estados",
+         "t": "Santa Catarina, Paraná e o litoral sul de São Paulo pedem mais atenção.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
+          },
+          {
+           "t": "Agência Brasil, previsão de janeiro",
+           "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/chuva.jpg",
+          "alt": "Pessoas com guarda-chuva atravessam a rua em São Paulo",
+          "credit": "Paulo Pinto/Agência Brasil",
+          "cap": "Chuva em São Paulo, em setembro de 2026"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil, com dados do Inmet.",
+          "body": [
+           "Antes de estender a roupa ou pegar a estrada, vale olhar o céu. O Instituto Nacional de Meteorologia colocou 21 estados em aviso amarelo neste sábado.",
+           {
+            "h": "O que pode acontecer"
+           },
+           {
+            "defs": [
+             [
+              "Aviso amarelo, perigo potencial",
+              "Chuva de até 50 milímetros no dia, vento de até 40 km/h e chance de granizo."
+             ],
+             [
+              "Alerta laranja, perigo",
+              "Litoral de Santa Catarina, do Paraná e sul de São Paulo. Até 100 milímetros, com solo já encharcado."
+             ],
+             [
+              "Alerta vermelho, calor",
+              "24 cidades do Norte, até o dia 5, com até 40 graus."
+             ]
+            ]
+           },
+           "Ficaram fora do aviso amarelo Rio Grande do Sul, Espírito Santo, Distrito Federal, Acre, Roraima e Amapá.",
+           {
+            "h": "O que fazer"
+           },
+           {
+            "list": [
+             "Não se abrigue debaixo de árvore.",
+             "Não estacione perto de torre de transmissão ou de placa.",
+             "Evite aparelhos ligados na tomada.",
+             "Em encosta, observe rachaduras em paredes e muros. Elas podem indicar que a terra está se movendo."
+            ]
+           },
+           {
+            "h": "E o resto de janeiro"
+           },
+           "A previsão é de chuva **acima da média** no Nordeste, em Minas, no Rio, no Espírito Santo, em Goiás, no Tocantins e em Mato Grosso do Sul. No Norte, deve chover menos. Em São Paulo, varia: mais no centro-oeste do estado, menos no restante.",
+           {
+            "h": "Calor junto"
+           },
+           "As temperaturas podem passar de 2 graus acima da média em partes do Norte e do Nordeste.",
+           {
+            "h": "Como ler um aviso"
+           },
+           "Amarelo não quer dizer que vai acontecer na sua rua. Quer dizer que há condição para isso. O custo de se prevenir é pequeno perto do outro. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Previsão de mês inteiro mostra tendência, e não o tempo de um dia. Para hoje, confira o aviso da sua cidade."
+          ]
+         }
+        },
+        {
+         "h": "A multa de trânsito agora chega pelo celular",
+         "t": "A carta deixou de ser o padrão. Quem prefere papel precisa pedir.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/transito.jpg",
+          "alt": "Fila de carros com faróis acesos no fim da tarde",
+          "credit": "Rafa Neddermeyer/Agência Brasil",
+          "cap": "Trânsito em Brasília, em julho de 2026"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Agência Brasil, com informações do Ministério dos Transportes.",
+          "body": [
+           "Se você espera a cartinha para descobrir que passou no radar, a cartinha pode não vir mais. Desde ontem, o aviso é digital.",
+           {
+            "h": "O que mudou"
+           },
+           "Donos de veículos e motoristas entram **automaticamente** no Sistema de Notificação Eletrônica. Ele fica no aplicativo CNH do Brasil e no portal da Senatran, com a conta Gov.br. Vale até para quem nunca baixou o aplicativo.",
+           {
+            "h": "De onde vem"
+           },
+           "Da Lei 14.440, de 2022, que já tinha marcado a data de 1º de janeiro de 2027. O governo diz que a mudança dá agilidade e reduz custo.",
+           {
+            "h": "Quero continuar com a carta"
+           },
+           {
+            "steps": [
+             "Entre no aplicativo CNH do Brasil ou no portal da Senatran.",
+             "Cancele a adesão ao sistema eletrônico.",
+             "As próximas voltam a chegar pelos Correios. As digitais recebidas até ali continuam válidas."
+            ]
+           },
+           "Quem cancelou até 31 de dezembro não precisa repetir.",
+           {
+            "h": "O que não muda"
+           },
+           "O direito de se defender continua. O desconto de **40%** também, para quem reconhece a infração, não recorre e paga até o vencimento.",
+           {
+            "h": "O ponto de atenção"
+           },
+           "Adesão automática funciona bem para quem olha o celular. Para quem não usa o aplicativo ou tem um e-mail antigo no Gov.br, o prazo pode correr sem a pessoa saber. A observação é nossa.",
+           {
+            "h": "Dois minutos que valem a pena"
+           },
+           "Abra o Gov.br e veja qual e-mail está cadastrado. Ajude alguém da família a fazer o mesmo. A sugestão é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A reportagem não diz o que acontece com quem não tem acesso à internet e não sabe da mudança."
+          ]
+         }
+        },
+        {
+         "h": "Byanca Brasil pensou em parar. Um ano depois, é Rainha da América",
+         "t": "A atacante do Cruzeiro foi eleita a melhor do continente por jornalistas.",
+         "src": [
+          {
+           "t": "Agência Brasil",
+           "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/coroa.png",
+          "alt": "Ilustração de uma bola de futebol com uma coroa amarela",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Agência Brasil.",
+          "body": [
+           "Em 2025, ela teve crises de ansiedade e cogitou largar o futebol. Em 2026, levantou a Libertadores como capitã e artilheira. Ontem veio a coroa.",
+           {
+            "nums": [
+             [
+              "66",
+              "dos 250 votos foram para ela"
+             ],
+             [
+              "17",
+              "gols em 33 jogos na temporada"
+             ],
+             [
+              "6",
+              "deles na Libertadores"
+             ]
+            ]
+           },
+           {
+            "h": "O prêmio"
+           },
+           "O Rainha da América é organizado pelo jornal uruguaio El País, com votos de jornalistas do continente. Existe desde 2021. O dos homens tem mais de cinquenta anos.",
+           {
+            "h": "A disputa"
+           },
+           "A segunda colocada foi **Vic Albuquerque**, do Corinthians, com 40 votos. Em seis edições, cinco vencedoras são brasileiras. Só em 2022 a escolhida foi de outro país, a colombiana Linda Caicedo.",
+           {
+            "h": "Por que esta é diferente"
+           },
+           "As outras brasileiras, Tamires, Millene e Gabi Zanotti, ganharam jogando pelo Corinthians. Byanca é a primeira a vencer por outro clube. O Cruzeiro também nunca tinha conquistado a Libertadores feminina.",
+           {
+            "h": "Por que importa"
+           },
+           "Falar de ansiedade no esporte ainda é raro. Contar que pensou em parar, e mostrar o que veio depois, ajuda quem está no meio do caminho. Não é receita: cada história é uma. A leitura é nossa.",
+           {
+            "h": "E entre os homens"
+           },
+           "O Rei da América é o argentino **Leandro Paredes**, do Boca Juniors, com 70 votos. Entre os técnicos, venceu Abel Ferreira, do Palmeiras.",
+           {
+            "h": "O que falta"
+           },
+           "A reportagem não traz fala dela sobre o prêmio. E não achamos foto com uso autorizado, por isso a ilustração."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Manchete",
+     "lead": true,
+     "capa": true,
+     "title": "EUA e Israel voltam a bombardear o Irã, e ninguém confirma se o líder do país está vivo",
+     "img": {
+      "src": "img/2027-01-02/ira-cidade.png",
+      "alt": "Ilustração de uma cidade à noite, com janelas apagadas e três clarões ao longe",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Na quinta-feira, o presidente Donald Trump disse que não havia nada iminente. Na noite de ontem, às 19h de Brasília, as explosões começaram em **Teerã** e em várias outras cidades do Irã.",
+      "É o maior bombardeio desde julho. O alvo mais importante seria o próprio líder supremo, **Mojtaba Khamenei**. Trump disse que a chance de ele ter morrido é de “50-50, talvez 70-30”. O Irã não informou.",
+      "No texto completo: o que está confirmado, o que ainda é versão e o que pode chegar até aqui."
+     ],
+     "src": [
+      {
+       "t": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      },
+      {
+       "t": "CBS News",
+       "u": "https://cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran"
+      },
+      {
+       "t": "Exame",
+       "u": "https://exame.com/mundo/ataques-dos-eua-e-de-israel-contra-o-ira-o-que-se-sabe-ate-agora/"
+      },
+      {
+       "t": "InfoMoney",
+       "u": "https://www.infomoney.com.br/mundo/ataques-ao-ira-o-que-se-sabe-ate-agora-sobre-a-nova-ofensiva-de-eua-e-israel/"
+      },
+      {
+       "t": "InfoMoney, cronologia",
+       "u": "https://www.infomoney.com.br/mundo/guerra-no-ira-veja-a-cronologia-do-conflito-do-ataque-de-fevereiro-a-nova-ofensiva/"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2027-01/eua-e-israel-lancam-novos-ataques-aereos-contra-ira-apos-longa-pausa"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Al Jazeera, CBS News, Exame, InfoMoney e Agência Brasil.",
+      "body": [
+       "Este texto foi fechado de madrugada, com a situação mudando a cada hora. Separamos o que tem confirmação do que é versão de um dos lados.",
+       {
+        "h": "O que está confirmado"
+       },
+       {
+        "list": [
+         "Estados Unidos e Israel anunciaram uma operação conjunta, com mísseis, aviões e drones.",
+         "A TV estatal iraniana confirmou a morte de **Saeed Jalili**, conselheiro do líder supremo.",
+         "O Irã respondeu com mísseis contra Israel e contra alvos em países do Golfo. A Arábia Saudita disse ter derrubado cinco.",
+         "Em Dubai, um cidadão indiano morreu atingido por destroços de um míssil interceptado, segundo o governo local."
+        ]
+       },
+       {
+        "h": "O que ainda não se sabe"
+       },
+       "**Quantas pessoas morreram.** A mídia iraniana fala em pelo menos 14, entre elas uma criança de 2 anos, mas o governo não divulgou um total. E o **paradeiro de Khamenei**. Autoridades dos Estados Unidos disseram à CBS que ele era alvo.",
+       {
+        "h": "O que diz cada lado"
+       },
+       {
+        "defs": [
+         [
+          "Estados Unidos e Israel",
+          "Dizem que querem enfraquecer o programa nuclear e impedir que seja reconstruído."
+         ],
+         [
+          "Irã",
+          "Nega buscar a bomba e promete resposta “esmagadora”."
+         ],
+         [
+          "Oposição nos Estados Unidos",
+          "Os democratas, que assumem o Congresso amanhã, prometem votar o fim da guerra."
+         ]
+        ]
+       },
+       {
+        "h": "Como se chegou aqui"
+       },
+       {
+        "steps": [
+         "28 de fevereiro de 2026: começa a guerra. Ali Khamenei, pai de Mojtaba, é morto.",
+         "Abril: trégua.",
+         "Junho: memorando com 60 dias para negociar.",
+         "Julho: o cessar-fogo acaba.",
+         "Dezembro: uma proposta americana de conversa fica sem resposta concreta."
+        ]
+       },
+       {
+        "h": "E no Brasil?"
+       },
+       "O caminho mais curto é o **petróleo**. Ele já tinha subido 7,1% na quinta-feira, com os rumores. O mercado está fechado e reabre amanhã à noite. Explicamos em Cash management o que olhar.",
+       {
+        "h": "Como acompanhar sem se perder"
+       },
+       "Em guerra, a primeira notícia costuma ser corrigida. Desconfie de vídeo sem origem e de número redondo demais. Procure quem diz **quem informou**. O conselho é nosso.",
+       {
+        "h": "O que falta"
+       },
+       "Até o fechamento, não encontramos manifestação do governo brasileiro sobre este ataque."
+      ]
+     }
+    },
+    {
+     "kind": "Economia",
+     "title": "O cartão de crédito tem regra nova. O corte de limite só começa em julho",
+     "img": {
+      "src": "img/2027-01-02/cartoes.jpg",
+      "alt": "Cartões de crédito empilhados",
+      "credit": "Marcello Casal Jr/Agência Brasil",
+      "cap": "Foto de arquivo"
+     },
+     "body": [
+      "Três cartões, três bancos, três faturas roladas. Até aqui, cada banco podia olhar só para o seu pedaço. Desde ontem, **precisa olhar o conjunto**.",
+      "É a primeira parte de um pacote do Banco Central contra o endividamento. A segunda, que mexe no limite, vale a partir de **1º de julho**."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Agência Brasil.",
+      "body": [
+       "Primeiro, um alívio: ninguém perde limite em janeiro por causa desta regra. Nem por atrasar uma fatura.",
+       {
+        "h": "O que vale desde ontem"
+       },
+       "Bancos e instituições de pagamento devem considerar as dívidas do cliente em todo o sistema, inclusive o **rotativo**, aquele crédito caro que aparece quando a gente não paga a fatura inteira. Podem usar três fontes: o sistema de crédito do Banco Central, o SCR, os dados do Open Finance e outras bases com acesso legal.",
+       {
+        "h": "O que vem em julho"
+       },
+       {
+        "steps": [
+         "Quem financiou no rotativo três ou mais faturas vencidas, em meses diferentes, dentro de seis meses, entra na regra.",
+         "O banco não pode aumentar o limite e deve reduzi-lo aos poucos.",
+         "O cliente precisa ser avisado antes.",
+         "A restrição acaba com seis faturas seguidas pagas por inteiro, ou com a quitação do rotativo."
+        ]
+       },
+       "Vale para pessoas e para empresas.",
+       {
+        "h": "Os dois lados"
+       },
+       "A intenção é parar a bola de neve antes que ela cresça. O risco é outro: quem usa o cartão para fechar o mês pode ficar sem ele justamente na hora do aperto, e procurar um crédito pior. A análise é nossa.",
+       {
+        "h": "O que dá para fazer até lá"
+       },
+       {
+        "list": [
+         "Veja se a fatura de dezembro foi paga inteira. Se não, conte de quantos meses vem o rotativo.",
+         "Pergunte ao banco quanto custa trocar o rotativo por um parcelamento. Compare o total, e não só a parcela."
+        ]
+       },
+       "As duas sugestões são nossas.",
+       {
+        "h": "Olhar de produto"
+       },
+       "O aviso de redução de limite será lido por alguém já preocupado. Dizer o motivo, a data e **como sair** da regra pode mudar tudo nessa tela. A ideia é nossa.",
+       {
+        "h": "O que falta"
+       },
+       "A reportagem não diz de quanto será cada redução."
+      ]
+     }
+    },
+    {
+     "kind": "Leitura de sábado",
+     "capa": true,
+     "title": "Tom Jobim faria 100 anos neste mês. Dá para começar a festa hoje",
+     "img": {
+      "src": "img/2027-01-02/jobim.jpg",
+      "alt": "Estátua de Tom Jobim com o violão no ombro, em frente ao mar de Ipanema",
+      "credit": "Tomaz Silva/Agência Brasil",
+      "cap": "Estátua de Tom Jobim na orla de Ipanema"
+     },
+     "body": [
+      "Em 25 de janeiro de 1927, nascia no Rio um menino que, ainda jovem, tocaria piano em casas noturnas. **Antônio Carlos Jobim** virou o som que o mundo associa ao Brasil.",
+      "O centenário cai daqui a três semanas, no mesmo dia em que se comemora a Bossa Nova. Separamos a história e um pequeno roteiro de escuta para este sábado."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/hoje-e-dia-datas-fatos-e-feriados-de-janeiro-de-2027"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil, especial Hoje é Dia, com acervo das rádios Nacional e MEC.",
+      "body": [
+       "Tem música que a gente conhece sem lembrar de ter aprendido. Boa parte delas saiu da mesma cabeça.",
+       {
+        "h": "Antes da fama"
+       },
+       "Tom tocava piano na noite carioca. A primeira composição dele a ser gravada foi **Incerteza**, em 1953, feita com um amigo de infância, Newton Mendonça.",
+       {
+        "h": "O encontro"
+       },
+       "Em 1956, ele se juntou a **Vinicius de Moraes** na peça Orfeu da Conceição. Dois anos depois, os dois assinaram Chega de Saudade.",
+       "A música saiu na voz de **Elizeth Cardoso**, no disco Canção do Amor Demais. No violão, um baiano que pouca gente conhecia: João Gilberto. É ali que costuma ser marcada a largada da bossa nova.",
+       {
+        "h": "O que veio depois"
+       },
+       "Desafinado, Corcovado, Águas de Março e Garota de Ipanema, uma das canções brasileiras mais gravadas no mundo. Chico Buarque deu a ele um apelido que ficou: **maestro soberano**. Tom morreu em Nova York, em 8 de dezembro de 1994, aos 67 anos.",
+       {
+        "h": "Um roteiro para hoje"
+       },
+       {
+        "steps": [
+         "Comece por Chega de Saudade, com Elizeth Cardoso. Preste atenção só no violão.",
+         "Passe para Desafinado.",
+         "Termine em Águas de Março. Repare em como a letra é uma lista de coisas pequenas: pau, pedra, caco de vidro."
+        ]
+       },
+       "A ordem é nossa.",
+       {
+        "h": "Se quiser ir fundo"
+       },
+       "A Rádio MEC tem a série **Tom Jobim, o Ouvidor do Brasil**. Nela, o escritor Ruy Castro passa por mais de cem composições, em oito episódios.",
+       {
+        "h": "O que fica"
+       },
+       "Um pianista da noite, um poeta, uma cantora e um violonista desconhecido. Nenhum deles fez aquilo sozinho. A história costuma guardar um nome, e o trabalho quase sempre foi de um grupo. A leitura é nossa.",
+       {
+        "h": "Outra data curiosa"
+       },
+       "Neste mês, no dia 9, o primeiro iPhone completa 20 anos da apresentação de Steve Jobs."
+      ]
+     }
+    },
+    {
+     "kind": "Giro mundo",
+     "title": "Cinco notas de fora, em poucos minutos",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Uma tempestade deixa 550 mil casas sem luz na França",
+         "t": "Duas regiões estão em alerta vermelho, e o governo pede que ninguém dirija.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/eric.jpg",
+          "alt": "Ondas fortes e espuma em um mar cinzento",
+          "credit": "Tom Verdoot/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/ocean-waves-crashing-on-shore-during-daytime-6JCgK8geWdo"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Al Jazeera, com agências.",
+          "body": [
+           "O Rio está sem luz por causa do calor. A França, por causa do vento. No mesmo fim de semana, a rede elétrica vira notícia nos dois lados do oceano.",
+           {
+            "h": "O que aconteceu"
+           },
+           "A tempestade **Eric** deixou mais de 550 mil casas sem energia, segundo o primeiro-ministro Sebastien Lecornu. Ele pediu “a máxima cautela”, em tradução nossa. Pelo menos três pessoas ficaram feridas, duas com gravidade.",
+           {
+            "h": "Onde é pior"
+           },
+           {
+            "defs": [
+             [
+              "Landes e Gironde",
+              "Alerta vermelho, o mais alto, por chuva e inundação, até a manhã de hoje."
+             ],
+             [
+              "Outras 25 áreas",
+              "Alerta laranja, com rajadas previstas acima de 100 km/h."
+             ],
+             [
+              "Alpes",
+              "Até 60 centímetros de neve em Oisans."
+             ]
+            ]
+           },
+           "As autoridades da Gironde chamaram de “sem precedentes” a combinação de chuva, vento e mar avançando sobre a costa.",
+           {
+            "h": "Estradas e trens"
+           },
+           "Cerca de 40 vias foram alagadas, fechadas ou restritas. Os trens têm cancelamentos e velocidade reduzida em todo o país. A orientação é não dirigir até domingo.",
+           {
+            "h": "Abrigo"
+           },
+           "Bordeaux abriu um centro de emergência para moradores e pessoas vulneráveis.",
+           {
+            "h": "Por que importa"
+           },
+           "Alerta bom diz o que fazer, e não só que vai chover. “Não dirija até domingo” é uma frase curta, com ação e prazo. Serve de modelo para muito aviso de aplicativo. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A reportagem não traz a velocidade medida do vento nem o prazo para a energia voltar."
+          ]
+         }
+        },
+        {
+         "h": "Depois de 48 anos, a força da ONU começa a sair do Líbano",
+         "t": "O mandato acabou na quinta-feira. A retirada vai até o fim de 2027.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/capacete.png",
+          "alt": "Ilustração de um capacete azul sobre uma mala, ao lado de uma cerca",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Os capacetes azuis chegaram ao sul do Líbano em 1978. Muita gente que mora ali nunca viveu sem eles por perto.",
+           {
+            "h": "O que aconteceu"
+           },
+           "O mandato da **Unifil** terminou na quinta-feira. A missão anunciou uma retirada “ordenada”, em etapas, que deve acabar até o fim deste ano. São cerca de **7.500 pessoas**. Ao longo da história, 72 países enviaram gente para lá.",
+           {
+            "h": "O que ela fazia"
+           },
+           "Ficava entre os dois lados, como uma almofada entre Israel e Líbano, e mantinha um canal de contato entre os militares.",
+           {
+            "h": "O que continua até dezembro"
+           },
+           {
+            "list": [
+             "Ajudar o exército libanês a retirar minas.",
+             "Apoiar a marinha do país.",
+             "Informar o Conselho de Segurança.",
+             "Manter a conversa entre os dois exércitos, para evitar acidentes."
+            ]
+           },
+           {
+            "h": "O momento é difícil"
+           },
+           "Mesmo com um acordo de cessar-fogo, ataques israelenses atingiram o sul do Líbano ontem, segundo a reportagem. E a guerra entre Estados Unidos, Israel e Irã recomeçou horas depois.",
+           {
+            "h": "O que a ONU pede"
+           },
+           "Que os dois países cumpram a **Resolução 1701** por inteiro, “na letra e no espírito”, em tradução nossa. Ela proíbe presença militar estrangeira ilegal no Líbano.",
+           {
+            "h": "Por que importa"
+           },
+           "Uma força de paz não resolve uma guerra, mas é mais um par de olhos. Quando sai, cada incidente passa a ter só duas versões. A análise é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "O texto não traz a posição oficial dos governos de Israel e do Líbano sobre a saída."
+          ]
+         }
+        },
+        {
+         "h": "Duas avalanches matam 72 pessoas na Caxemira",
+         "t": "Uma das vilas estava sem contato desde 26 de dezembro.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/caxemira.jpg",
+          "alt": "Montanhas com neve e pinheiros em um vale",
+          "credit": "RAHUL KUMAR/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/a-view-of-a-mountain-range-with-snow-on-the-mountains-ojGIFcwJg04"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "A neve chegou a quase quatro metros em alguns pontos. Ela isolou vilas inteiras no alto das montanhas, na parte da Caxemira administrada pela Índia.",
+           {
+            "h": "O que aconteceu"
+           },
+           {
+            "defs": [
+             [
+              "Gund Gul Sheikh",
+              "Pelo menos 59 mortos. Um ministro do governo indiano fala em 65."
+             ],
+             [
+              "Abdulahan",
+              "13 mortos e uma pessoa desaparecida. A polícia ainda não sabe o dia exato, porque ninguém conseguia contato com a vila desde 26 de dezembro."
+             ]
+            ]
+           },
+           "As duas ficam no vale de Gurez, a poucos quilômetros uma da outra. Um morador disse ter perdido 28 parentes.",
+           {
+            "h": "O resgate"
+           },
+           "A polícia retirou 120 moradores. Dez pessoas continuam desaparecidas. Equipes do exército trabalham com a população local, e as buscas pararam ontem à noite.",
+           {
+            "h": "Por que nevou tanto"
+           },
+           "O serviço de meteorologia diz que um sistema vindo do oeste puxou umidade quente do Mar da Arábia. Na terça-feira, a região recebeu mais de 37 centímetros de neve e chuva, o maior volume em 56 anos.",
+           {
+            "h": "E o clima?"
+           },
+           "Cientistas alertam que o aquecimento causado por atividades humanas torna eventos extremos mais frequentes e intensos. A reportagem não atribui esta avalanche, sozinha, a isso.",
+           {
+            "h": "Por que importa"
+           },
+           "Seis dias de silêncio em uma vila já eram um sinal. Em lugares isolados, a falta de notícia também é uma informação. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Os números oficiais variaram e podem mudar. Há previsão de mais neve para a semana que vem."
+          ]
+         }
+        },
+        {
+         "h": "A trégua de Ano Novo na Ucrânia acabou com seis civis mortos",
+         "t": "Os dois lados se acusam de milhares de violações. A próxima pausa começa na terça-feira.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/kiev.jpg",
+          "alt": "Avenida de Kiev com carros, ao entardecer",
+          "credit": "Oleksandr Zhabin/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/cars-on-road-during-sunset-juFAuf8-DBo"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Ontem contamos que a trégua tinha começado. Ela terminou, e o saldo depende de para quem se pergunta.",
+           {
+            "h": "O que diz a Ucrânia"
+           },
+           "Seis civis mortos e 15 feridos. Uma das vítimas era uma criança, atingida por drones quando estava em um carro na região de Kharkiv. O exército fala em mais de **5 mil violações**, quase 4.700 delas com drones.",
+           {
+            "h": "O que diz a Rússia"
+           },
+           "O governo russo afirma que os disparos diminuíram em toda a linha de frente. E acusa a Ucrânia de **4.007** violações.",
+           {
+            "h": "Então não serviu para nada?"
+           },
+           "Serviu em parte. Segundo a reportagem, as cidades dos dois países foram, em geral, poupadas dos ataques diários de drones e mísseis. Para quem dorme em abrigo, duas noites fazem diferença. A última frase é nossa.",
+           {
+            "h": "O que vem agora"
+           },
+           "Esta foi a segunda de três pausas de dois dias combinadas para as festas. A terceira começa em **5 de janeiro**, antes do Natal ortodoxo.",
+           {
+            "h": "E a paz?"
+           },
+           "A Rússia sinalizou que pode voltar a conversar ainda em janeiro. Encontros anteriores avançaram pouco. O chefe de direitos humanos da ONU, Volker Türk, pediu que os dois lados respeitem o cessar-fogo por completo.",
+           {
+            "h": "Como ler os números"
+           },
+           "Nenhuma das contagens foi confirmada por alguém de fora, pelo que a reportagem informa. Quando cada lado conta as falhas do outro, o total diz pouco. O que dá para acompanhar é se a próxima pausa dura mais. A leitura é nossa."
+          ]
+         }
+        },
+        {
+         "h": "O Congresso dos Estados Unidos troca de mãos amanhã",
+         "t": "Os democratas assumem as duas casas. Trump promete vetar.",
+         "src": [
+          {
+           "t": "Al Jazeera",
+           "u": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/congresso.jpg",
+          "alt": "Prédio do Capitólio, em Washington, sob céu nublado",
+          "credit": "Harold Mendoza/Unsplash",
+          "cap": "Foto ilustrativa",
+          "u": "https://unsplash.com/photos/white-concrete-building-under-cloudy-sky-during-daytime-6xafY_AE1LM"
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Al Jazeera.",
+          "body": [
+           "Trump começa o terceiro ano do mandato com um vizinho novo. A partir de amanhã, quem manda na pauta do Congresso é a oposição.",
+           {
+            "nums": [
+             [
+              "260",
+              "das 435 cadeiras da Câmara são democratas"
+             ],
+             [
+              "56",
+              "das 100 do Senado"
+             ],
+             [
+              "2/3",
+              "é o que se precisa para derrubar um veto"
+             ]
+            ]
+           },
+           {
+            "h": "O que os democratas querem"
+           },
+           "A agenda de cem dias começa por encerrar a guerra no Irã e limitar ações em Cuba. Depois vêm saúde, salário mínimo e o fim de tarifas criadas por Trump.",
+           {
+            "h": "O que Trump diz"
+           },
+           "Que vai vetar. Ele se apelidou de “Mr. Veto”, o senhor veto. Pretende manter a política externa e as deportações.",
+           {
+            "h": "Quem tem mais força?"
+           },
+           "Depende do assunto. O Congresso controla o **dinheiro** e pode travar verba de guerra. Mas, para derrubar um veto, os democratas precisariam de cerca de 30 deputados e 11 senadores republicanos. Em dezembro, isso aconteceu: os dois partidos se juntaram para derrubar o veto à lei que abre documentos do caso Epstein.",
+           {
+            "h": "Os democratas também discordam"
+           },
+           "Parte quer um sistema público de saúde para todos. Os moderados, não.",
+           {
+            "h": "Por que interessa daqui"
+           },
+           "Tarifas e guerra mexem com exportação, petróleo e dólar. Uma regra que muda em Washington pode aparecer no preço de alguma coisa aqui. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Saber quantos republicanos aceitam votar contra o presidente. A primeira pista deve vir no começo da semana, com o projeto sobre o Irã."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Para respirar",
+     "title": "Aos 84, ela quer ir a Belém. Aos 80, ele quer dar aula de disco voador",
+     "img": {
+      "src": "img/2027-01-02/planos.jpg",
+      "alt": "Casais dançam em uma festa na rua",
+      "credit": "Marcello Casal Jr/Agência Brasil",
+      "cap": "Foto de arquivo"
+     },
+     "body": [
+      "Perguntaram a **Wanda Pantoja**, de 84 anos, o que ela espera de 2027. A resposta veio rápida: “ganhar na Mega da Virada”. O plano B é visitar a família em Belém, aonde não vai há oito anos.",
+      "**Gerson Bento**, de 80, está na metade do curso de Ciência Política na Universidade de Brasília. O sonho dele é ensinar ufologia, assunto que estuda há mais de trinta anos."
+     ],
+     "src": [
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Agência Brasil, com dados do IBGE.",
+      "body": [
+       "Lista de metas não tem idade máxima. A Agência Brasil foi ouvir quem já fez muitas.",
+       {
+        "h": "Estudar porque interessa"
+       },
+       "**Marco Meza**, peruano, aposentado, de 59 anos, quer aprender inteligência artificial no Brasil. “Sou aposentado, tenho tempo, quero estudar o que me interessa”, disse.",
+       {
+        "h": "Mudar de cidade aos 72"
+       },
+       "**Regina Chevitarese** morou dez anos em Natal e está de mudança para Brasília com o marido, Renato. A explicação dela é a melhor frase da reportagem:",
+       "“Quando estamos adaptados a um lugar, o raciocínio para. Agora eu preciso colocar a cabeça para funcionar e aprender outras coisas.”",
+       "A mãe de Regina viveu 111 anos e 7 meses. Ela tem motivo para planejar com calma.",
+       {
+        "h": "O país está mais velho"
+       },
+       {
+        "bars": [
+         [
+          "2015",
+          12.3,
+          "12,3%"
+         ],
+         [
+          "2025",
+          16.6,
+          "16,6%"
+         ]
+        ]
+       },
+       "É a parcela de brasileiros com mais de 60 anos. A expectativa de vida ao nascer chegou a 76,9 anos em 2025. Em 1940, era de 45,5.",
+       {
+        "h": "O que isso pede de quem cria produto"
+       },
+       "Uma em cada seis pessoas no país já passou dos 60. Letra pequena, tempo curto para digitar um código e “pergunte ao seu neto” deixam muita gente de fora. Quem faz aplicativo pensando nelas costuma melhorar a vida de todo mundo. A análise é nossa.",
+       {
+        "h": "E o Gerson?"
+       },
+       "Se o curso de ufologia não sair, ele pensa em prestar concurso. “Não sei se vão me aceitar, por causa da idade. Mas acho que vou tentar”, contou, rindo."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA e tecnologia",
+   "intro": "A gordura que avisa antes do infarto, um conto sob suspeita e como desligar uma barra.",
+   "items": [
+    {
+     "kind": "Reportagem",
+     "lead": true,
+     "capa": true,
+     "title": "O exame deu zero, mas o risco existia. Uma IA olhou para a gordura em volta",
+     "img": {
+      "src": "img/2027-01-02/coracao.png",
+      "alt": "Ilustração de um coração com um anel amarelo em volta de uma artéria",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Existe um exame de imagem que procura cálcio nas artérias do coração. Se a nota é baixa, o alívio é grande. Só que **metade dos casos graves** de um estudo britânico aconteceu com quem tinha nota baixa.",
+      "Pesquisadores ligados à Universidade de Oxford treinaram uma IA para olhar outra parte da mesma imagem: a **gordura** em volta das artérias. Ela dá pistas de inflamação que o cálcio não mostra.",
+      "No texto completo, os números, os limites e quem ganha com a tecnologia."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/inteligencia-artificial/nova-ia-identifica-sinais-de-risco-de-infarto-anos-antes-de-um-ataque-cardiaco/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Exame, sobre estudo publicado na JAMA Cardiology em 11 de novembro de 2026.",
+      "body": [
+       "Pense em uma casa com infiltração. O cálcio é a mancha antiga, já seca na parede. A inflamação é a umidade que ainda está andando por dentro. A comparação é nossa.",
+       {
+        "h": "O que eles fizeram"
+       },
+       "A IA mede como a gordura em volta das coronárias aparece na tomografia. Quando há inflamação por perto, essa gordura muda. O exame é o mesmo que já se faz para medir cálcio: **sem contraste** e sem radiação a mais.",
+       {
+        "nums": [
+         [
+          "19.110",
+          "pacientes de dez hospitais britânicos no teste"
+         ],
+         [
+          "6,7 anos",
+          "foi o acompanhamento, no meio da amostra"
+         ],
+         [
+          "51%",
+          "dos casos graves tinham nota de cálcio abaixo de 100"
+         ]
+        ]
+       },
+       "Outras 6.818 pessoas participaram da fase de treino.",
+       {
+        "h": "O que apareceu"
+       },
+       "Entre as pessoas que morreram por causa do coração mesmo com nota **zero** de cálcio, cerca de 45% tinham um índice de inflamação alto. A medida nova ajudou a separar melhor quem tinha mais risco.",
+       {
+        "h": "O que ela não faz"
+       },
+       {
+        "list": [
+         "Não diz quando alguém vai ter um infarto.",
+         "Ainda não provou que usá-la **evita** infartos.",
+         "Foi testada em quem já tinha indicação médica para o exame, e não na população em geral."
+        ]
+       },
+       {
+        "h": "Quem ganha com isso"
+       },
+       "Alguns autores trabalham na **Caristo**, empresa que vende uma tecnologia parecida. O autor principal tem patentes licenciadas para ela. Isso está declarado e não anula o estudo, mas é bom saber.",
+       {
+        "h": "Quando chega aqui"
+       },
+       "Não há confirmação de uso no Brasil. No Reino Unido, uma versão anterior, com contraste, foi recomendada ao sistema público em dezembro.",
+       {
+        "h": "A lição que serve fora do hospital"
+       },
+       "A imagem sempre esteve ali. O que mudou foi a pergunta feita a ela. Antes de pedir um dado novo, vale olhar de novo o que já existe. A leitura é nossa.",
+       {
+        "h": "Um cuidado"
+       },
+       "Este texto não substitui consulta. Dúvida sobre o seu coração é com médico."
+      ]
+     }
+    },
+    {
+     "kind": "Giro da IA",
+     "title": "Quatro notas de tecnologia para ler sem pressa",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Quando dois agentes de IA conversam, quem entende a conversa?",
+         "t": "O registro mostra o que fizeram. Não mostra por que decidiram.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/inteligencia-artificial/como-agentes-de-ia-conversam-entre-si-e-o-que-humanos-conseguem-auditar/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/agentes.png",
+          "alt": "Ilustração de dois robôs trocando um cartão com campos, e uma lupa em cima",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Exame.",
+          "body": [
+           "Um agente de IA pede um preço. Outro procura. Um terceiro compra. Se o valor sair errado, alguém vai perguntar: quem decidiu isso?",
+           {
+            "h": "Duas siglas que ajudam"
+           },
+           {
+            "defs": [
+             [
+              "A2A",
+              "É como um agente fala com outro: manda o pedido e acompanha a tarefa."
+             ],
+             [
+              "MCP",
+              "É como um agente usa uma ferramenta ou consulta uma fonte."
+             ]
+            ]
+           },
+           "As duas organizam a conversa. Nenhuma garante que dê para entender a decisão, diz a reportagem.",
+           {
+            "h": "Eles criaram uma língua secreta?"
+           },
+           "Em setembro, pesquisadores da Emergence AI contaram, em um estudo ainda sem revisão, que alguns agentes passaram a usar **palavras próprias** em um ambiente virtual. Calma: o estudo não mostra intenção de esconder nada, e vale só para aquele ambiente.",
+           {
+            "h": "O que o registro mostra"
+           },
+           {
+            "list": [
+             "Quem recebeu o pedido.",
+             "Onde o preço foi buscado.",
+             "Qual ferramenta foi usada.",
+             "Se uma pessoa aprovou antes da compra."
+            ]
+           },
+           "O que ele não mostra é por que o modelo escolheu aquela opção.",
+           {
+            "h": "O outro lado do registro"
+           },
+           "Guardar tudo também tem custo. Mensagens completas podem expor dados pessoais. Por isso, a recomendação é decidir antes **o que precisa ser conferido** e limitar quem pode ver.",
+           {
+            "h": "Por que isso soa familiar"
+           },
+           "Um pagamento com alçada funciona assim: pouco importa a conversa, importa quem pediu, quem aprovou e quando. O agente de IA vai precisar da mesma disciplina. A comparação é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "A matéria não detalha o método do experimento."
+          ]
+         }
+        },
+        {
+         "h": "A IA chinesa que cobra pouco e fala demais",
+         "t": "O preço por palavra é baixo. O número de palavras, nem tanto.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/inteligencia-artificial/ia-chinesa-mais-barata-o-que-os-lideres-precisam-saber-sobre-o-novo-modelo-da-moonshot-ai/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/tokens.png",
+          "alt": "Ilustração de duas notas de papel, uma curta e outra muito comprida",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fonte: Exame.",
+          "body": [
+           "É como o táxi de bandeira barata que dá a volta no bairro. Antes de comemorar o preço, olhe o trajeto. A comparação é nossa.",
+           {
+            "h": "O que é"
+           },
+           "A chinesa Moonshot lançou o **Kimi K3.2 Flash**, um modelo compacto. Ele custa US$ 0,30 por milhão de tokens de entrada e US$ 1,20 por milhão de saída. **Token** é um pedacinho de palavra, a unidade em que a IA cobra.",
+           {
+            "h": "Onde está a pegadinha"
+           },
+           {
+            "bars": [
+             [
+              "Kimi K3.2 Flash",
+              277,
+              "277 mil tokens"
+             ],
+             [
+              "Modelo mediano",
+              79.7,
+              "79,7 mil tokens"
+             ]
+            ]
+           },
+           "É o gasto médio por tarefa nos testes da Artificial Analysis. São cerca de **três vezes e meia** a mais.",
+           {
+            "h": "O que a própria empresa avisa"
+           },
+           "O modelo pode acessar arquivos além do que foi pedido. Ela recomenda limitar permissões e usar um ambiente isolado. Também diz que a versão maior continua melhor em tarefas difíceis.",
+           {
+            "h": "A acusação"
+           },
+           "A Anthropic afirma que a Moonshot usou os sistemas dela sem autorização para treinar modelos. O governo dos Estados Unidos fez acusação parecida sobre outro modelo da empresa. A China rejeitou, e especialistas contestaram a tese. A matéria não traz resposta da Moonshot.",
+           {
+            "h": "Como comparar direito"
+           },
+           "Pegue uma tarefa simples e sem dado sensível. Meça três coisas: acertou, quanto demorou e **quanto custou no fim**. É o que a reportagem sugere.",
+           {
+            "h": "O que falta"
+           },
+           "Não há testes de acerto na matéria."
+          ]
+         }
+        },
+        {
+         "h": "Os piores ataques digitais de 2026 têm um ponto em comum",
+         "t": "Muitos atingiram quem guarda dados ou serviços de todo mundo.",
+         "src": [
+          {
+           "t": "TechCrunch",
+           "u": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/cadeado.png",
+          "alt": "Ilustração de um cadeado aberto ligado a uma torneira, um cartão e uma moeda",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: TechCrunch, balanço de Zack Whittaker.",
+          "body": [
+           "Você nunca ouviu falar da IDScan. Mas, se um bar americano já conferiu sua idade, ela talvez tenha ouvido falar de você.",
+           {
+            "h": "Alguns casos"
+           },
+           {
+            "defs": [
+             [
+              "Binance",
+              "Cerca de US$ 6,3 bilhões em criptomoedas, em um roubo atribuído à Coreia do Norte. Metade foi congelada. A própria empresa apontou várias falhas suas."
+             ],
+             [
+              "IDScan",
+              "Hackers dizem ter levado mais de 150 milhões de carteiras de motorista."
+             ],
+             [
+              "Companhias de água",
+              "Milhares de fornecedores dos Estados Unidos atingidos, em ataques atribuídos a grupos ligados ao Irã."
+             ],
+             [
+              "Stryker",
+              "Um sistema de gestão invadido permitiu apagar à distância dezenas de milhares de aparelhos de funcionários."
+             ]
+            ]
+           },
+           "Vários desses pontos são acusações ou versões, e não fatos julgados.",
+           {
+            "h": "O ponto em comum"
+           },
+           "Em boa parte deles, o alvo foi um **intermediário**: quem guarda documento, controla acesso ou entrega um serviço básico. A vítima final nem sabia que dependia daquela empresa. A leitura é nossa.",
+           {
+            "h": "O que dá para fazer"
+           },
+           {
+            "list": [
+             "Antes de mandar foto do documento, pergunte se dá para só mostrar.",
+             "Apague o documento de aplicativos que você não usa mais.",
+             "Ative a verificação em duas etapas no e-mail. Quem entra ali entra no resto."
+            ]
+           },
+           "As três dicas são nossas, a partir dos casos.",
+           {
+            "h": "E para quem cria sistemas"
+           },
+           "Guardar menos é uma forma de proteger. Dado que não existe não vaza. Este também é um ponto nosso.",
+           {
+            "h": "O que falta"
+           },
+           "O texto traz poucos detalhes técnicos de como cada invasão começou."
+          ]
+         }
+        },
+        {
+         "h": "Uma máquina de fusão do tamanho de uma mesa, com a IA escolhendo o próximo teste",
+         "t": "Startups querem errar mais rápido, e mais barato.",
+         "src": [
+          {
+           "t": "TechCrunch",
+           "u": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/fusao.png",
+          "alt": "Ilustração de um anel brilhante sobre uma mesa de trabalho",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: TechCrunch, texto de Tim De Chant.",
+          "body": [
+           "Fusão é o que acontece no Sol: átomos leves se juntam e soltam muita energia. Repetir isso na Terra custa bilhões. Um grupo novo de empresas quer tentar com menos.",
+           {
+            "h": "Quem são"
+           },
+           {
+            "defs": [
+             [
+              "Cambridge Heavy Industries",
+              "Aparelho de mesa que faz de 50 a 80 experimentos por dia. A IA ajusta as simulações."
+             ],
+             [
+              "Starforge",
+              "Cofundada por **Ana Koller**, que liderou sistemas de diagnóstico em outra empresa do setor. Planeja um reator de 250 megawatts já pensado para ser fabricado e consertado."
+             ],
+             [
+              "Europa Fusion",
+              "Quer um laboratório que funcione com IA e monte as próprias peças."
+             ]
+            ]
+           },
+           {
+            "h": "Por que é tão caro"
+           },
+           "A Commonwealth Fusion Systems já levantou quase **US$ 4 bilhões** e admite que não bastam para a primeira usina. Um investidor, sem se identificar, diz que o mínimo para começar é ter US$ 100 milhões.",
+           {
+            "h": "A aposta"
+           },
+           "Se cada teste é barato, dá para errar oitenta vezes em um dia, e não uma vez por mês. A IA olha o resultado e sugere o próximo.",
+           {
+            "h": "O pé no chão"
+           },
+           "São promessas. Ímãs, lasers e horas de engenharia continuam caros, com ou sem IA. Nenhuma das empresas mostrou eletricidade saindo da tomada.",
+           {
+            "h": "O que serve para quem faz produto"
+           },
+           "A pergunta deles não é “como acertar?”. É “**quanto custa descobrir que errei?**”. Baixar esse custo muda o ritmo de qualquer equipe. A leitura é nossa.",
+           {
+            "h": "O que falta"
+           },
+           "Prazos. O texto é uma análise de tendência, e não um balanço de resultados."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Debate",
+     "title": "Um conto premiado, uma denúncia anônima e nenhuma prova. Como se demonstra que um texto é seu?",
+     "img": {
+      "src": "img/2027-01-02/maquina.jpg",
+      "alt": "Máquina de escrever verde com um papel onde se lê, em inglês, escreva alguma coisa",
+      "credit": "Markus Winkler/Unsplash",
+      "cap": "Foto ilustrativa",
+      "u": "https://unsplash.com/photos/olympia-typewriter-with-written-paper-_nvKjg0aliA"
+     },
+     "body": [
+      "Em julho, o australiano **Kailum Graves** ganhou 15 mil dólares australianos com um conto sobre pássaros que criam um sindicato. Cinco meses depois, alguém denunciou, sem se identificar: a maior parte teria sido escrita por IA.",
+      "Ele nega. O prêmio investiga. E uma revista já tirou os textos dele de circulação, sem apresentar prova conclusiva."
+     ],
+     "src": [
+      {
+       "t": "Exame",
+       "u": "https://exame.com/inteligencia-artificial/escritor-premiado-na-australia-tem-contos-retirados-de-circulacao-por-suspeita-de-ia/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fonte: Exame.",
+      "body": [
+       "Este é um caso em aberto. Não sabemos como o conto foi escrito, e este texto não vai fingir que sabe.",
+       {
+        "h": "O que se sabe"
+       },
+       {
+        "list": [
+         "O **Furphy Award** proíbe textos gerados por IA. Seis profissionais do mercado editorial escolheram o vencedor.",
+         "Até 31 de dezembro, Graves ainda aparecia como vencedor no site.",
+         "A **Jacaranda Journal**, ligada à Universidade de Queensland, retirou textos dele e diz que ele não colaborou com a apuração.",
+         "O prêmio vai rever o processo de inscrição e julgamento."
+        ]
+       },
+       {
+        "h": "O que ele diz"
+       },
+       "Que escreveu as próprias histórias. Reconhece ter usado o **Grammarly**, um corretor de texto. Diz sofrer assédio na internet, informou ter avisado a polícia e se afastou por um tempo para cuidar da saúde mental.",
+       {
+        "h": "O detector resolve?"
+       },
+       "Não sozinho. Um estudo canadense de 2025 pegou três textos escritos **antes** dos chatbots e passou neles ferramentas comuns de revisão. Depois disso, detectores conhecidos começaram a apontar IA onde não havia. A amostra é pequena, mas o alerta é claro: o resultado é uma probabilidade, e não uma prova.",
+       {
+        "h": "Dois jeitos de ver"
+       },
+       {
+        "defs": [
+         [
+          "Pela regra",
+          "Quem concorre aceita as condições. Um prêmio precisa proteger os outros inscritos."
+         ],
+         [
+          "Pela dúvida",
+          "Uma acusação anônima já custou a reputação de alguém antes do resultado da investigação."
+         ]
+        ]
+       },
+       "As duas preocupações são legítimas. A análise é nossa.",
+       {
+        "h": "Onde fica a linha?"
+       },
+       "Corrigir vírgula pode? Reescrever a frase? Sugerir o final? Muita regra diz “sem IA” e não explica o que isso inclui. Esse vazio prejudica os dois lados. A opinião é nossa.",
+       {
+        "h": "Um hábito que protege"
+       },
+       "Guarde rascunhos e o histórico de versões. Uma ideia que vai mudando, com erros e cortes, conta a história melhor do que qualquer detector. A reportagem também cita esses registros como ajuda."
+      ]
+     }
+    },
+    {
+     "kind": "Guia da semana",
+     "title": "Como tirar a barra do Gemini do seu documento, e o que some junto",
+     "img": {
+      "src": "img/2027-01-02/barra.png",
+      "alt": "Ilustração de um documento com uma barra na parte de baixo e um botão sendo desligado",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Você abre um documento em branco para pensar, e uma barra já oferece escrever por você. Às vezes ajuda. Às vezes atrapalha justamente a parte boa.",
+      "Dá para desligar no Google Docs em três toques. No texto completo, o caminho curto e o caminho completo."
+     ],
+     "src": [
+      {
+       "t": "TechCrunch",
+       "u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: TechCrunch, texto de Amanda Silberling.",
+      "body": [
+       "Os nomes dos menus estão em português por nossa conta. Na sua tela, podem aparecer um pouco diferentes.",
+       {
+        "h": "Caminho curto: só a barra"
+       },
+       {
+        "steps": [
+         "Abra um documento no computador.",
+         "No menu de cima, clique em **Gemini**.",
+         "Escolha **preferências da barra inferior**.",
+         "Desligue."
+        ]
+       },
+       "O restante continua funcionando.",
+       {
+        "h": "Caminho completo: os recursos inteligentes"
+       },
+       {
+        "steps": [
+         "No Gmail, clique na engrenagem e em **ver todas as configurações**.",
+         "Desça até **recursos inteligentes do Google Workspace**.",
+         "Clique em **gerenciar**.",
+         "Há duas chaves. Uma cuida do Workspace, incluindo os avisos do Gemini no Docs. A outra cuida dos demais produtos do Google."
+        ]
+       },
+       {
+        "h": "O que some junto"
+       },
+       "Recursos inteligentes não são só IA que escreve. O Gmail, por exemplo, cria um compromisso na agenda quando chega a confirmação de um voo. Se desligar tudo, isso também para.",
+       {
+        "h": "Qual escolher"
+       },
+       "Comece pelo caminho curto. Se ainda incomodar, vá para o completo e fique uma semana assim antes de decidir. A sugestão é nossa.",
+       {
+        "h": "E se eu gosto do Gemini?"
+       },
+       "Deixe ligado. A ideia não é fugir da IA. É escolher **quando** ela entra na conversa: antes de você pensar ou depois. A opinião é nossa.",
+       {
+        "h": "Um teste para o fim de semana"
+       },
+       "Escreva um parágrafo sem ajuda. Só depois peça uma revisão. Compare as duas versões e veja qual parece mais com você. Também é nosso.",
+       {
+        "h": "O limite"
+       },
+       "Em conta de trabalho, quem decide parte dessas opções pode ser a empresa. A matéria não separa conta pessoal de conta corporativa."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "produto",
+   "name": "Produto, UX e carreira",
+   "intro": "Uma notícia escrita antes do produto, um elevador que não responde e a inventora que poucos conhecem.",
+   "items": [
+    {
+     "kind": "De PO a PM",
+     "lead": true,
+     "capa": true,
+     "title": "Escreva a notícia antes de construir o produto",
+     "img": {
+      "src": "img/2027-01-02/comunicado.png",
+      "alt": "Ilustração de uma folha de jornal com uma manchete, ao lado de um prédio ainda em construção",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Imagine que o produto já foi lançado e deu certo. O que o jornal escreveria na manchete? Na Amazon, equipes respondem a isso **antes de pedir dinheiro**, montar time ou escrever código.",
+      "O método se chama working backwards, trabalhar de trás para a frente. É um ótimo exercício de sábado: só pede uma página e alguma imaginação.",
+      "No texto completo, o passo a passo e um exemplo nosso."
+     ],
+     "src": [
+      {
+       "t": "AWS Executive Insights",
+       "u": "https://aws.amazon.com/executive-insights/content/product-management-at-amazon/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: AWS, artigo de Choong W. Lee, da área de inovação da Amazon.",
+      "body": [
+       "O roteiro comum começa pelo que dá para fazer. Este começa pelo que a pessoa vai sentir de diferente na vida dela.",
+       {
+        "h": "Como funciona"
+       },
+       {
+        "steps": [
+         "Escreva um **comunicado de imprensa** do produto pronto. Uma página, no máximo.",
+         "Depois, responda às perguntas que o **cliente** faria. Exemplo do artigo: o que acontece quando o produto quebra?",
+         "Por fim, às perguntas de **dentro de casa**: dá lucro? Temos gente para fazer?",
+         "Comece pelas mais importantes e pare quando der para decidir."
+        ]
+       },
+       "Chefes e áreas envolvidas participam da leitura.",
+       {
+        "h": "Um exemplo nosso"
+       },
+       {
+        "defs": [
+         [
+          "Manchete",
+          "Empresas agora sabem, em um minuto, por que um salário voltou."
+         ],
+         [
+          "Primeiro parágrafo",
+          "Antes, o RH descobria pelo funcionário. Agora, recebe o nome, o motivo e o botão para corrigir."
+         ],
+         [
+          "Pergunta do cliente",
+          "E se eu corrigir depois do horário?"
+         ],
+         [
+          "Pergunta de dentro",
+          "O motivo da devolução já chega com clareza suficiente para mostrar?"
+         ]
+        ]
+       },
+       "O produto é inventado. Repare que a última pergunta já aponta o primeiro risco.",
+       {
+        "h": "Por que é coisa de PM"
+       },
+       "Quem só recebe a tarefa descreve a tela. Quem cuida do produto precisa explicar **por que alguém se importaria**. Se a manchete sai sem graça, talvez a ideia também seja. A leitura é nossa.",
+       {
+        "h": "Outras ideias do artigo"
+       },
+       "Tratar toda ideia como hipótese, venha de quem vier. E lançar primeiro uma versão pequena que as pessoas **gostem** de usar, e não só que funcione.",
+       {
+        "h": "Com um pé atrás"
+       },
+       "É a Amazon contando o próprio método, sem números que provem o resultado. Texto bonito também engana: uma boa manchete não substitui conversar com cliente. A segunda frase é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "UX na prática",
+     "title": "“Seu pagamento foi enviado.” Enviado para onde?",
+     "img": {
+      "src": "img/2027-01-02/estado.png",
+      "alt": "Ilustração de uma linha com quatro paradas e um ponto amarelo na segunda",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Você aperta o botão do elevador e a luz não acende. Aperta de novo. E de novo. O elevador talvez esteja vindo, mas **ninguém contou para você**.",
+      "A primeira das dez regras clássicas de usabilidade é esta: mostre à pessoa o que está acontecendo. Em pagamento, ela vale em dobro.",
+      "No texto completo, o que mostrar, o que esconder e quatro estados para um pagamento."
+     ],
+     "src": [
+      {
+       "t": "Nielsen Norman Group",
+       "u": "https://www.nngroup.com/articles/visibility-system-status/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Nielsen Norman Group, artigo de Aurora Harley, de junho de 2018.",
+      "body": [
+       "“A falta de informação costuma ser igual à falta de controle”, escreve Aurora Harley, em tradução nossa. É por isso que a gente clica três vezes no mesmo botão.",
+       {
+        "h": "O que a regra pede"
+       },
+       {
+        "list": [
+         "**Resposta a cada ação.** O botão muda de cor, o item aparece marcado.",
+         "**Sinal de progresso** quando demora.",
+         "**Aviso do que mudou nos bastidores**, se afeta a pessoa.",
+         "**Nada de sumir em silêncio.** Uma loja que deixa o item esgotado visível, com a explicação, trata melhor o cliente do que a que só apaga."
+        ]
+       },
+       {
+        "h": "Nem tudo precisa aparecer"
+       },
+       "Mostrar cada etapa interna também confunde. A pergunta é: esta informação ajuda a pessoa a **decidir o que fazer agora**? A pergunta é nossa.",
+       {
+        "h": "Quatro estados para um pagamento"
+       },
+       {
+        "defs": [
+         [
+          "Recebemos o seu pedido",
+          "Ainda dá para cancelar."
+         ],
+         [
+          "Esperando aprovação",
+          "De quem, e até que horas."
+         ],
+         [
+          "A caminho",
+          "Saiu da conta. O outro banco ainda não confirmou."
+         ],
+         [
+          "Chegou",
+          "Com data, hora e comprovante."
+         ]
+        ]
+       },
+       "Os quatro são sugestão nossa. Falta um quinto, o mais esquecido: **voltou**, com o motivo e o que fazer.",
+       {
+        "h": "O teste da sexta-feira"
+       },
+       "Mostre a tela a alguém e pergunte: “o dinheiro já chegou?”. Se a pessoa disser “acho que sim”, o estado não está claro. O teste é nosso.",
+       {
+        "h": "O que se ganha"
+       },
+       "Para a autora, mostrar o estado constrói confiança no sistema e na marca. Também deve poupar telefonema, porque boa parte de quem liga só quer saber onde está o dinheiro. A segunda frase é suposição nossa.",
+       {
+        "h": "O limite"
+       },
+       "O artigo é de 2018 e traz exemplos de lojas e de som, e não de banco. A regra é mais antiga que ele e continua sendo usada."
+      ]
+     }
+    },
+    {
+     "kind": "Mulheres que inspiram",
+     "title": "Evelyn Berezin: ela tirou a secretária da máquina de escrever e colocou o avião no computador",
+     "img": {
+      "src": "img/2027-01-02/escrever.jpg",
+      "alt": "Máquina de escrever antiga sobre uma mesa de madeira escura",
+      "credit": "Patrick Fore/Unsplash",
+      "cap": "Foto ilustrativa: máquina de escrever antiga",
+      "u": "https://unsplash.com/photos/black-corona-typewriter-on-brown-wood-planks-0gkw_9fy0eQ"
+     },
+     "body": [
+      "Errou uma letra na última linha? Nos anos 1960, era preciso bater a página inteira de novo. **Evelyn Berezin** achou que isso não fazia sentido e criou uma máquina que guardava o texto.",
+      "Antes disso, ela já tinha desenhado um sistema de reservas de avião que ligava 60 cidades. Quase ninguém conhece o nome dela."
+     ],
+     "src": [
+      {
+       "t": "Computer History Museum",
+       "u": "https://www.computerhistory.org/fellowawards/hall/evelyn-berezin/"
+      },
+      {
+       "t": "National Inventors Hall of Fame",
+       "u": "https://www.invent.org/inductees/evelyn-berezin"
+      },
+      {
+       "t": "MPR News",
+       "u": "https://www.mprnews.org/story/2018/12/12/word-processor-inventor-berezin-dies"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Computer History Museum, National Inventors Hall of Fame e MPR News.",
+      "body": [
+       "Ela nasceu no Bronx, em Nova York, em 1925. Estudou física e queria trabalhar com isso. Não encontrou vaga. Foi parar em uma empresa que montava computadores.",
+       {
+        "h": "O caminho"
+       },
+       {
+        "steps": [
+         "1945: forma-se em física pela Universidade de Nova York.",
+         "1951: entra na Elecom, fabricante de computadores no Brooklyn.",
+         "1957: assume o projeto de lógica da Teleregister.",
+         "Início dos anos 1960: entrega o sistema de reservas da United Airlines.",
+         "1969: funda a **Redactron** com três colegas.",
+         "1971: entrega o primeiro **Data Secretary**, um dos primeiros processadores de texto com computador.",
+         "1976: a empresa é vendida à Burroughs."
+        ]
+       },
+       {
+        "h": "O sistema que não caía"
+       },
+       "O das reservas respondia em **um segundo**. Segundo os dois museus, a parte central não teve nenhuma falha geral em 11 anos. Ela também desenvolveu um sistema bancário automatizado, conta a MPR News, citando a BBC.",
+       {
+        "h": "Sem peça pronta"
+       },
+       "Para o processador de texto, a equipe precisou criar os próprios chips. Em 1975, a Redactron tinha quase 500 funcionários.",
+       {
+        "h": "Quase sempre a única"
+       },
+       "Nas empresas de computador, muitas vezes ela foi a primeira ou a única mulher na área técnica. Em 1976, entrou na lista da BusinessWeek das cem executivas mais importantes dos Estados Unidos. Registrou 13 patentes e morreu em 2018, aos 93 anos.",
+       {
+        "h": "Uma frase dela"
+       },
+       "“Atingir um objetivo dá satisfação imediata; o processo de atingi-lo é um prazer duradouro.” A tradução é nossa.",
+       {
+        "h": "O que dá para aproveitar"
+       },
+       "Ela não começou pela tecnologia. Começou por um trabalho chato que todo mundo aceitava como normal. Procure, na sua semana, a página que alguém ainda bate inteira de novo por causa de uma letra. A sugestão é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Giro da carreira",
+     "title": "Três notas para pensar no descanso e no ano",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "Chefes dizem que gostam de quem se desliga. Na promoção, escolhem quem não se desliga",
+         "t": "Dezesseis estudos mostram a contradição. Sair do ar faz bem, mas ainda tem custo.",
+         "src": [
+          {
+           "t": "Fortune",
+           "u": "https://fortune.com/2026/12/27/lindsey-vonn-work-life-balance-research-unplugging-promotion/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/desligar.png",
+          "alt": "Ilustração de um celular virado para baixo ao lado de uma rede entre duas árvores",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Fortune, em reportagem de Bilin Lin.",
+          "body": [
+           "“Aproveite o fim de semana, desligue tudo!” Quem nunca ouviu isso e, no domingo, recebeu uma mensagem de trabalho?",
+           {
+            "h": "O que os pesquisadores viram"
+           },
+           "Eva Buechel, da escola de negócios HKUST, e Elisa Solinas juntaram **16 estudos** com cerca de 7.800 pessoas. Os gestores achavam que quem se desliga fora do horário volta mais motivado e produtivo. Mas, na hora de indicar alguém para promoção, preferiam quem continuava conectado.",
+           {
+            "h": "O mais estranho"
+           },
+           "A preferência aparecia até quando os dois funcionários tinham **avaliações iguais**. Bastava um sinal, como uma resposta automática de ausência.",
+           {
+            "h": "Mas descansar funciona"
+           },
+           "Outra análise, com 32 estudos sobre férias, encontrou melhora no estresse, no sono e no cansaço. O efeito durou cerca de três semanas depois da volta. Ganhou mais quem se desligou **de verdade**.",
+           {
+            "h": "O que pode ajudar"
+           },
+           "Resultados iniciais sugerem que a punição diminui quando se desligar é **regra da empresa**, e não escolha de um só. A autora avisa que ainda é cedo para afirmar.",
+           {
+            "h": "Para quem lidera"
+           },
+           "Antes de indicar alguém, escreva os resultados da pessoa. Só depois pense em quem responde rápido. A dica é nossa.",
+           {
+            "h": "Para quem não lidera"
+           },
+           "Combine o que é urgente e por qual canal. Assim, o silêncio deixa de parecer desinteresse. Também é nossa.",
+           {
+            "h": "O limite"
+           },
+           "São decisões simuladas em experimentos, e não promoções reais."
+          ]
+         }
+        },
+        {
+         "h": "Para quem está começando, 2027 promete ser um pouco melhor",
+         "t": "Nos Estados Unidos, um terço das empresas quer contratar mais recém-formados.",
+         "src": [
+          {
+           "t": "Fortune",
+           "u": "https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/entrada.png",
+          "alt": "Ilustração de três portas, uma delas aberta com luz amarela",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Fortune, com dados da associação NACE.",
+          "body": [
+           "No ano passado, a conversa era “a IA vai acabar com a vaga de entrada”. A pesquisa nova conta uma história menos dramática.",
+           {
+            "bars": [
+             [
+              "Vão contratar mais",
+              34,
+              "34%"
+             ],
+             [
+              "Vão manter",
+              56,
+              "56%"
+             ],
+             [
+              "Vão contratar menos",
+              10,
+              "10%"
+             ]
+            ]
+           },
+           "São as respostas de 311 organizações dos Estados Unidos sobre recém-formados em 2027.",
+           {
+            "h": "E a IA?"
+           },
+           "Só **1%** planeja trocar essas vagas por IA. Um ano antes, eram 11%. Para a associação, os cortes feitos antes por esse motivo não foram bons para os negócios.",
+           {
+            "h": "O que mais pedem"
+           },
+           "Comunicação, pensamento crítico e profissionalismo ficaram no topo. Habilidade com IA está entre as cinco características **menos** procuradas.",
+           {
+            "h": "Isso quer dizer que IA não importa?"
+           },
+           "Não. Pode querer dizer que as empresas esperam ensinar a ferramenta, mas não conseguem ensinar tão fácil a pensar e a explicar. A leitura é nossa.",
+           {
+            "h": "O outro lado"
+           },
+           "O desemprego de quem tem diploma subiu para 5,2% em 2026. Consultorias e empresas de informação estão entre as que recuam. E o presidente da associação lembra que as empresas costumam ser mais otimistas nesta época do que alguns meses depois.",
+           {
+            "h": "Se você conhece alguém procurando"
+           },
+           "Ajude a pessoa a treinar uma coisa: explicar, em um minuto, um problema que resolveu. Serve para entrevista e para a vida. A sugestão é nossa.",
+           {
+            "h": "O limite"
+           },
+           "São planos, e não contratações. E o retrato é dos Estados Unidos, não do Brasil."
+          ]
+         }
+        },
+        {
+         "h": "Ler um livro virou vantagem, porque quase ninguém lê",
+         "t": "Dois em cada cinco americanos não leram nenhum em 2025.",
+         "src": [
+          {
+           "t": "Fortune",
+           "u": "https://fortune.com/2026/01/06/americans-reading-less-books-habit-embraced-by-billionaires-ultra-wealthy-bill-gates-oprah-winfrey-gen-z-consequences"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/livros.png",
+          "alt": "Ilustração de cinco pessoas em fila, três delas com um livro na mão",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Fortune, em reportagem de Preston Fore atualizada em julho de 2026.",
+          "body": [
+           "Não é cobrança. Se você chegou até aqui em um sábado de manhã, já está lendo mais do que muita gente.",
+           {
+            "h": "Os números"
+           },
+           {
+            "list": [
+             "**Dois em cada cinco** americanos não leram um livro sequer em 2025, segundo o instituto YouGov.",
+             "Entre 18 e 29 anos, a média foi de **5,8 livros** no ano, a menor de todas as idades.",
+             "O hábito diário de ler por prazer caiu cerca de 40% em duas décadas."
+            ]
+           },
+           {
+            "h": "Por que isso interessa à carreira"
+           },
+           "A reportagem lembra um estudo do sociólogo **Ronald Burt** com gestores de uma grande empresa. As ideias mais bem avaliadas vinham de quem tinha contato com gente de **fora** do próprio grupo. A ponte com a leitura: livro também é uma conversa com alguém de fora.",
+           {
+            "h": "O que diz uma professora"
+           },
+           "“É um jeito simples, prazeroso e barato de expandir a mente”, afirma Brooke Vuckovic, da escola de negócios Kellogg, em tradução nossa.",
+           {
+            "h": "Cuidado com a lista dos bilionários"
+           },
+           "O texto conta que ler é o hábito mais citado por cem bilionários. Isso não prova que ler enriquece. Quem tem tempo livre também lê mais. A ressalva é nossa.",
+           {
+            "h": "Um jeito leve de começar"
+           },
+           "Deixe o livro no lugar onde o celular costuma dormir. Dez páginas antes de olhar as mensagens. A sugestão é nossa.",
+           {
+            "h": "O limite"
+           },
+           "A matéria não informa como cada pesquisa foi feita, e os dados são dos Estados Unidos."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "name": "Cash management",
+   "intro": "Semana de salário: o caminho da folha, o quinto dia útil e a portabilidade que vai ficar mais rápida.",
+   "items": [
+    {
+     "kind": "Aula de cash out",
+     "lead": true,
+     "capa": true,
+     "title": "Folha de pagamento: um arquivo, centenas de salários e uma conta que não é bem uma conta",
+     "img": {
+      "src": "img/2027-01-02/folha.png",
+      "alt": "Ilustração de uma folha com uma lista de nomes e setas para várias carteiras",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Para a empresa, a folha é um pagamento. Para quem recebe, é **o** pagamento. Se o fornecedor atrasa um dia, alguém reclama. Se o salário atrasa um dia, a empresa inteira para.",
+      "A próxima leva é na semana que vem. O quinto dia útil de janeiro cai na **quinta-feira, dia 7**.",
+      "No texto completo: o caminho do dinheiro, as regras da conta-salário e onde a folha costuma dar trabalho."
+     ],
+     "src": [
+      {
+       "t": "Resolução CMN 5.058",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5058"
+      },
+      {
+       "t": "Exame",
+       "u": "https://exame.com/invest/minhas-financas/quinto-dia-util-de-janeiro-de-2027-veja-quando-cai-o-primeiro-salario-do-ano/"
+      },
+      {
+       "t": "Agência Brasil",
+       "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resolução CMN 5.058, de 2022, Exame e Agência Brasil.",
+      "body": [
+       "Parece um pagamento em lote como outro qualquer. Não é. A lei trabalhista marca o prazo, e o Banco Central diz em que conta o dinheiro entra.",
+       {
+        "h": "O caminho, em cinco passos"
+       },
+       {
+        "steps": [
+         "A empresa manda ao banco a lista de quem recebe e quanto.",
+         "O banco confere os dados e pede a aprovação de quem tem alçada.",
+         "O valor total sai da conta da empresa.",
+         "Cada pessoa recebe na **conta-salário**.",
+         "Quem pediu portabilidade tem o dinheiro levado para outra conta."
+        ]
+       },
+       "O desenho é nosso e simplificado. Cada banco tem o seu.",
+       {
+        "h": "O que é a conta-salário"
+       },
+       "Uma conta com uma porta de entrada só. Nela **só entra dinheiro do empregador**. Ninguém faz Pix para ela, e ela não tem cheque. Dá para sacar, pagar no débito, pagar contas e transferir. Não existe conta-salário para empresa.",
+       {
+        "h": "Quem paga o serviço"
+       },
+       "A empresa. O banco **não pode** cobrar do trabalhador pelo crédito, pelo cartão de débito, pela portabilidade nem pela manutenção da conta.",
+       {
+        "h": "O que o contrato precisa dizer"
+       },
+       {
+        "list": [
+         "Como e quando os pagamentos são feitos.",
+         "Que a empresa responde por identificar as pessoas.",
+         "Que a empresa avisa o banco quando alguém sai.",
+         "Quanto a empresa paga pelo serviço."
+        ]
+       },
+       {
+        "h": "Onde costuma dar trabalho"
+       },
+       {
+        "defs": [
+         [
+          "Cadastro",
+          "Um CPF errado devolve um salário, e não a folha inteira. Alguém precisa saber qual."
+         ],
+         [
+          "Desligamento",
+          "Depois do aviso de saída, aquela conta não pode receber novos créditos."
+         ],
+         [
+          "Calendário",
+          "Para salário, o **sábado conta** como dia útil, e por isso a contagem começa hoje. Para o sistema bancário, não conta."
+         ],
+         [
+          "Saldo",
+          "O total precisa estar na conta antes. A folha não cai aos pedaços sem que alguém decida a ordem."
+         ]
+        ]
+       },
+       "Os quatro alertas são nossos, a partir da norma e do calendário.",
+       {
+        "h": "Preste atenção em fevereiro"
+       },
+       "O pagamento de fevereiro é o primeiro com o mínimo de R$ 1.743. Folha com valor antigo passa em qualquer validação de formato, porque o arquivo está certo. Errado está o número. A observação é nossa."
+      ]
+     }
+    },
+    {
+     "kind": "Normas da semana",
+     "title": "O que o Banco Central publicou de 27 de dezembro a 2 de janeiro",
+     "img": {
+      "src": "img/2027-01-02/limite.png",
+      "alt": "Ilustração de dois potes de moedas, um cheio com o ano 2026 e outro quase vazio com 2027",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Semana de feriado, mesa limpa. Desde quinta-feira, **nada de norma nova**. Os últimos atos foram comunicados de rotina do dia 31.",
+      "A explicada de hoje ficou para trás na leva do dia 30 e traz um número que chama a atenção: a **Resolução CMN 5.362** abre 2027 com um limite de crédito para o setor público bem menor que o de 2026.",
+      {
+       "h": "De quarta-feira, 30/12"
+      },
+      {
+       "defs": [
+        [
+         "Resolução CMN 5.362",
+         "Limites de crédito para estados, municípios e União em 2027. É a explicada de hoje."
+        ],
+        [
+         "Resolução CMN 5.366",
+         "O BNDES pode destinar ao crédito à inovação até 2,5% ao ano dos recursos que recebe do FAT, até 2030."
+        ],
+        [
+         "Resolução CMN 5.365",
+         "Capital de giro para companhias aéreas."
+        ],
+        [
+         "Resolução CMN 5.364",
+         "Crédito rural e desmatamento."
+        ],
+        [
+         "Resolução CMN 5.363",
+         "Financiamento habitacional com o Fundo Social."
+        ],
+        [
+         "Instrução Normativa 804",
+         "Testes do “fluxo desacoplado” no Open Finance."
+        ]
+       ]
+      },
+      {
+       "h": "As outras da janela"
+      },
+      {
+       "defs": [
+        [
+         "Instrução Normativa 803, 29/12",
+         "Mais prazo para um demonstrativo do crédito rural: 29 de janeiro. O motivo foi um problema no sistema do próprio Banco Central."
+        ],
+        [
+         "Instrução Normativa 802, 29/12",
+         "Relatório mensal de risco da carteira de negociação."
+        ],
+        [
+         "Instrução Normativa 801, 28/12",
+         "Manual de experiência do Pix, versão 8.0, a partir de 1º de julho de 2027."
+        ]
+       ]
+      }
+     ],
+     "src": [
+      {
+       "t": "Resolução CMN 5.362",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5362"
+      },
+      {
+       "t": "Resolução CMN 5.366",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5366"
+      },
+      {
+       "t": "Resolução CMN 5.365",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5365"
+      },
+      {
+       "t": "Resolução CMN 5.364",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5364"
+      },
+      {
+       "t": "Resolução CMN 5.363",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5363"
+      },
+      {
+       "t": "Instrução Normativa BCB 804",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=804"
+      },
+      {
+       "t": "Instrução Normativa BCB 803",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=803"
+      },
+      {
+       "t": "Instrução Normativa BCB 802",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=802"
+      },
+      {
+       "t": "Instrução Normativa BCB 801",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=801"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resolução CMN 5.362, de 30 de dezembro de 2026, que atualiza o anexo da Resolução CMN 4.995.",
+      "body": [
+       "Uma prefeitura quer pegar um empréstimo para asfaltar ruas. Mesmo que ela tenha como pagar e o banco queira emprestar, existe um teto para o país inteiro. Quando ele acaba, acabou.",
+       {
+        "h": "O que a norma faz"
+       },
+       "Define quanto as instituições financeiras podem contratar de **crédito novo** com o setor público em cada ano. O anexo é uma tabela, e a linha de 2027 entrou agora.",
+       {
+        "bars": [
+         [
+          "2025",
+          39.43,
+          "R$ 39,4 bi"
+         ],
+         [
+          "2026",
+          32.63,
+          "R$ 32,6 bi"
+         ],
+         [
+          "2027",
+          2.88,
+          "R$ 2,9 bi"
+         ]
+        ]
+       },
+       {
+        "h": "Como se divide em 2027"
+       },
+       {
+        "defs": [
+         [
+          "Com garantia da União",
+          "Até R$ 1 bilhão para estados, Distrito Federal e municípios."
+         ],
+         [
+          "Sem garantia",
+          "Até R$ 1 bilhão para o mesmo grupo, mais R$ 250 milhões só para municípios de até 50 mil habitantes."
+         ],
+         [
+          "União",
+          "Até R$ 625 milhões para órgãos e entidades federais."
+         ]
+        ]
+       },
+       {
+        "h": "Por que caiu tanto?"
+       },
+       "A norma não explica. Uma possibilidade é que seja só o **valor de largada**, que aumenta ao longo do ano com novas resoluções. Os valores de 2026 têm até centavos, o que sugere ajustes pelo caminho. É uma leitura nossa, e não uma informação do Banco Central.",
+       {
+        "h": "O que não está ali"
+       },
+       "Linhas que existiam em 2026, como a dos Correios, de R$ 8 bilhões, e as do Novo PAC, não aparecem na linha de 2027.",
+       {
+        "h": "Para quem interessa"
+       },
+       "Para quem empresta a governos e para quem tem prefeitura como cliente. Um município sem crédito pode adiar obra, e a obra adiada vira pagamento adiado a fornecedor. A cadeia é nossa.",
+       {
+        "h": "Um hábito de leitura"
+       },
+       "Em norma que só troca uma tabela, a notícia está na comparação com a linha de cima. Ler só o número novo não conta nada. O conselho é nosso."
+      ]
+     }
+    },
+    {
+     "kind": "Regra em vigor",
+     "title": "Portabilidade de salário: hoje o banco tem dez dias úteis. Em julho, terá cinco",
+     "img": {
+      "src": "img/2027-01-02/portab.png",
+      "alt": "Ilustração de uma carteira passando de um prédio para outro, com os números dez e cinco",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Você começa em um emprego e recebe por um banco que não escolheu. Pode levar o salário para outro, **de graça**. Essa regra já vale.",
+      "O que pouca gente notou: a norma de hoje tem data para sair de cena. Em **1º de julho de 2027** entra a **Resolução BCB 566**, com prazos mais curtos e mais deveres para o banco."
+     ],
+     "src": [
+      {
+       "t": "Resolução CMN 5.058",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5058"
+      },
+      {
+       "t": "Resolução BCB 284",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=284"
+      },
+      {
+       "t": "Resolução BCB 566",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=566"
+      },
+      {
+       "t": "Resolução CMN 5.299",
+       "u": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5299"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Resolução CMN 5.058, de 2022, Resolução BCB 284, de 2023, Resolução BCB 566 e Resolução CMN 5.299, ambas de maio de 2026.",
+      "body": [
+       "Colocamos as regras de hoje e a nova lado a lado. Parecem iguais na primeira leitura. As diferenças estão nos detalhes que mais doem na operação.",
+       {
+        "h": "O que muda"
+       },
+       {
+        "defs": [
+         [
+          "Prazo para atender o pedido",
+          "De **10** para **5** dias úteis."
+         ],
+         [
+          "Prazo para o dinheiro sair",
+          "Hoje, até o **meio-dia** do dia do crédito. Em julho, até **2 horas** depois de o salário cair."
+         ],
+         [
+          "Recusa",
+          "Só com motivo claro. A pessoa precisa ser avisada em até 2 dias úteis."
+         ],
+         [
+          "Onde pedir",
+          "Nos canais digitais dos **dois** bancos, o que paga e o que vai receber. Na agência também, sem criar dificuldade."
+         ],
+         [
+          "Conta-salário no aplicativo",
+          "Ela precisa aparecer no aplicativo principal do banco."
+         ],
+         [
+          "Saques grátis",
+          "De cinco por crédito para cinco por **mês**."
+         ],
+         [
+          "Estorno",
+          "Devolução de um pagamento feito pela conta-salário passa a poder voltar para ela."
+         ]
+        ]
+       },
+       {
+        "h": "O que continua"
+       },
+       {
+        "list": [
+         "Vai o valor total. Só pode descontar parcela de empréstimo contratado pela própria pessoa.",
+         "O pedido vale até ser cancelado.",
+         "O cancelamento precisa de cinco dias úteis de antecedência."
+        ]
+       },
+       {
+        "h": "Quem entra na roda"
+       },
+       "A regra nova cita também as **instituições de pagamento**. A de hoje fala em instituições financeiras.",
+       {
+        "h": "Um dado novo na conversa"
+       },
+       "Com autorização da pessoa, o banco que paga informa os salários líquidos dos últimos doze meses. Para quem recebe o cliente, é um retrato de renda. Para a pessoa, é uma informação sensível: o consentimento precisa ser fácil de entender. A análise é nossa.",
+       {
+        "h": "O que as duas horas pedem"
+       },
+       "Hoje, todo mundo mira o mesmo horário, o meio-dia. Em julho, o relógio passa a correr **por crédito**: salário que cai às 15h precisa sair até as 17h. A exceção tem de aparecer na hora, e não no relatório do dia seguinte. A leitura é nossa.",
+       {
+        "h": "Quem guarda a prova"
+       },
+       "Pedidos e justificativas de recusa ficam guardados por pelo menos **cinco anos**."
+      ]
+     }
+    },
+    {
+     "kind": "Giro do setor",
+     "title": "Duas notas para a primeira semana útil",
+     "body": [
+      {
+       "giro": [
+        {
+         "h": "O petróleo reabre amanhã à noite. O que olhar na segunda",
+         "t": "O barril fechou o ano em US$ 90,33, antes do novo ataque ao Irã.",
+         "src": [
+          {
+           "t": "InfoMoney",
+           "u": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/"
+          },
+          {
+           "t": "Exame",
+           "u": "https://exame.com/mundo/ataques-dos-eua-e-de-israel-contra-o-ira-o-que-se-sabe-ate-agora/"
+          },
+          {
+           "t": "InfoMoney, cronologia",
+           "u": "https://www.infomoney.com.br/mundo/guerra-no-ira-veja-a-cronologia-do-conflito-do-ataque-de-fevereiro-a-nova-ofensiva/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/petroleo.png",
+          "alt": "Ilustração de um barril ao lado de um relógio marcando oito horas",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: InfoMoney e Exame.",
+          "body": [
+           "O ataque veio na noite de feriado, com quase tudo fechado. O preço que você vê hoje é de **antes**. Ele ainda não sabe da notícia.",
+           {
+            "nums": [
+             [
+              "US$ 90,33",
+              "fechou o barril do tipo Brent na quinta-feira"
+             ],
+             [
+              "7,1%",
+              "foi a alta só naquele dia"
+             ],
+             [
+              "48%",
+              "foi a alta de 2026"
+             ]
+            ]
+           },
+           {
+            "h": "Quando reabre"
+           },
+           "Amanhã, domingo, por volta das **20h de Brasília**. O Bitcoin, que não fecha, caiu mais de 4% logo depois da confirmação.",
+           {
+            "h": "O que pode pesar"
+           },
+           {
+            "defs": [
+             [
+              "Estreito de Ormuz",
+              "Passagem estreita por onde sai boa parte do petróleo do Golfo. O Irã vem atacando navios ali."
+             ],
+             [
+              "Arábia Saudita",
+              "Aliados do Irã atacam instalações de energia, inclusive perto do porto de Yanbu."
+             ],
+             [
+              "Diesel",
+              "As exportações do Oriente Médio caminham para o menor nível em vários anos."
+             ]
+            ]
+           },
+           {
+            "h": "O que dizem os analistas"
+           },
+           "Priyanka Sachdeva, da Phillip Nova, acredita que a tensão pode manter o preço mais alto pelo menos no primeiro semestre. É projeção, e não certeza. Em abril, o barril chegou a passar de US$ 126 em um dia e recuou no mesmo pregão.",
+           {
+            "h": "Como isso chega a uma empresa"
+           },
+           "Frete, combustível e dólar. Quem paga fornecedor de fora pode antecipar ou adiar. Quem transporta pode pedir reajuste. Na tesouraria, aparece como **mudança de data** nos pagamentos antes de aparecer como prejuízo. A leitura é nossa.",
+           {
+            "h": "O que não fazer"
+           },
+           "Decidir com o primeiro preço de domingo. A abertura depois de um susto costuma ser agitada. O conselho é nosso, e não é recomendação de investimento."
+          ]
+         }
+        },
+        {
+         "h": "Quinto dia útil: por que é na quinta, e não na sexta",
+         "t": "O sábado entra na conta do salário, mesmo com o banco fechado.",
+         "src": [
+          {
+           "t": "Exame",
+           "u": "https://exame.com/invest/minhas-financas/quinto-dia-util-de-janeiro-de-2027-veja-quando-cai-o-primeiro-salario-do-ano/"
+          }
+         ],
+         "img": {
+          "src": "img/2027-01-02/quinto.png",
+          "alt": "Ilustração de um calendário com os dias 2, 4, 5, 6 e 7 marcados e o dia 3 em branco",
+          "credit": "Ilustração da revista",
+          "cap": ""
+         },
+         "full": {
+          "integral": false,
+          "by": "Texto da revista. Fontes: Exame, com base no artigo 459 da CLT.",
+          "body": [
+           "Duas pessoas olham o mesmo calendário e chegam a datas diferentes. As duas acham que estão certas. A diferença é o sábado.",
+           {
+            "h": "A contagem"
+           },
+           {
+            "steps": [
+             "Sexta, dia 1º: feriado. Não conta.",
+             "Sábado, dia 2: **primeiro** dia útil.",
+             "Domingo, dia 3: não conta.",
+             "Segunda, 4, terça, 5, e quarta, 6: segundo, terceiro e quarto.",
+             "Quinta, dia 7: **quinto**. É o limite."
+            ]
+           },
+           {
+            "h": "De onde vem"
+           },
+           "O artigo 459 da CLT manda pagar quem recebe por mês até o quinto dia útil do mês seguinte. Para esse fim, o sábado conta, mesmo que a empresa não abra. Feriado estadual e municipal não conta.",
+           {
+            "h": "Onde mora a confusão"
+           },
+           "No banco, dia útil é outra coisa: sábado fica de fora. Um sistema com **um calendário só** vai errar em uma das duas contas. Precisa haver o calendário do trabalho e o calendário bancário. A análise é nossa.",
+           {
+            "h": "O que fazer na prática"
+           },
+           "Programar a folha para antes do limite. Se um crédito voltar na quinta, não sobra dia para corrigir. A dica é nossa.",
+           {
+            "h": "E se atrasar?"
+           },
+           "O trabalhador pode procurar o RH, o sindicato ou a Justiça do Trabalho. Dependendo do acordo da categoria, há multa.",
+           {
+            "h": "Para guardar"
+           },
+           "Antes de discutir uma data, pergunte: dia útil **de quem**? A pergunta é nossa e resolve metade das reuniões sobre prazo."
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "src": []
+    },
+    {
+     "kind": "Outros bancos",
+     "title": "O C6 comprou uma empresa de vale-refeição. O alvo maior é a folha",
+     "img": {
+      "src": "img/2027-01-02/beneficio.png",
+      "alt": "Ilustração de um cartão ao lado de um prato, com uma folha de pagamento atrás",
+      "credit": "Ilustração da revista",
+      "cap": ""
+     },
+     "body": [
+      "Não é notícia de ontem, e sim de setembro. Mas conversa com a aula de hoje: por que um banco compraria uma empresa de **vale-refeição**?",
+      "Porque o benefício e o salário saem da mesma mesa, a do RH. Quem cuida de um tem motivo para oferecer o outro."
+     ],
+     "src": [
+      {
+       "t": "Forbes Brasil e Reuters",
+       "u": "https://forbes.com.br/forbes-money/2026/09/c6-bank-entra-no-mercado-de-beneficios-com-aquisicao-da-alymente/"
+      }
+     ],
+     "full": {
+      "integral": false,
+      "by": "Texto da revista. Fontes: Forbes Brasil, com texto da Reuters de 3 de setembro de 2026.",
+      "body": [
+       "Todo mês, o RH abre vários sistemas: um para a folha, outro para o vale, outro para o plano de saúde. Cada um com sua senha e seu boleto. A cena é nossa.",
+       {
+        "h": "O que aconteceu"
+       },
+       "O C6 Bank fechou acordo para comprar a **Alymente**, startup criada em 2017, com mais de 100 mil pessoas atendidas. Heineken e Nissan estão entre os clientes. O nome passa a ser C6 Benefícios. O preço não foi divulgado, e o negócio dependia do aval do Banco Central.",
+       {
+        "h": "O tamanho do mercado"
+       },
+       {
+        "nums": [
+         [
+          "R$ 150 bi",
+          "por ano em vale-alimentação e refeição, segundo o C6"
+         ],
+         [
+          "22 milhões",
+          "de trabalhadores"
+         ],
+         [
+          "80%",
+          "nas mãos de quatro empresas"
+         ]
+        ]
+       },
+       {
+        "h": "O detalhe mais importante"
+       },
+       "A reportagem conta que o banco preparava, para os meses seguintes, uma solução de **folha de pagamento**. O BTG também lançou um cartão de benefícios, um mês antes.",
+       {
+        "h": "O que diz o banco"
+       },
+       "“Nossa ambição sempre foi ser um banco completo para as empresas”, afirmou Ricardo Botelho, que cuida de pessoa jurídica no C6.",
+       {
+        "h": "Por que todo mundo quer a folha"
+       },
+       {
+        "list": [
+         "Ela se repete todo mês, com data certa.",
+         "Traz o saldo da empresa para perto.",
+         "Apresenta o banco a cada funcionário."
+        ]
+       },
+       "Os três motivos são nossos.",
+       {
+        "h": "O contrapeso"
+       },
+       "Com a portabilidade mais rápida a partir de julho, ganhar a folha deixa de significar ganhar o funcionário. O banco terá de ser escolhido de novo, uma pessoa por vez. A leitura é nossa.",
+       {
+        "h": "O que falta"
+       },
+       "Não verificamos se a compra já foi aprovada e concluída."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
